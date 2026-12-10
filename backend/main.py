@@ -1,0 +1,95 @@
+"""
+SiteSense FastAPI Application Entry Point.
+"""
+from contextlib import asynccontextmanager
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+from backend.database import create_tables, get_db_session
+from backend.seed_data import seed_database
+from backend.ml.trainer import ProjectModelTrainer
+from backend.ml.predictor import ProjectPredictor
+from backend.api import projects, dashboard, ingestion, predictions, simulation, insights, shap_api
+
+# Global predictor instance
+predictor = ProjectPredictor()
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    # Setup SQLite database and tables
+    create_tables()
+
+    # Seed data if empty
+    db = get_db_session()
+    seed_database(db)
+    db.close()
+
+    # Train or load ML models
+    trainer = ProjectModelTrainer()
+    if not trainer.models_exist():
+        db = get_db_session()
+        from backend.models_db import Project
+        projects_list = [
+            {
+                "name": p.name,
+                "planned_progress": p.planned_progress,
+                "actual_progress": p.actual_progress,
+                "total_workforce": p.total_workforce,
+                "available_workforce": p.available_workforce,
+                "equipment_availability": p.equipment_availability,
+                "material_availability": p.material_availability,
+                "weather_condition": p.weather_condition,
+                "planned_start": p.planned_start,
+                "planned_completion": p.planned_completion,
+            }
+            for p in db.query(Project).all()
+        ]
+        db.close()
+        trainer.train_and_save(projects_list)
+
+    predictor.load_models()
+    app.state.predictor = predictor
+    yield
+
+
+app = FastAPI(
+    title="SiteSense API",
+    description="AI-powered Construction Delay & Risk Prediction Backend",
+    version="1.0.0",
+    lifespan=lifespan
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+app.include_router(projects.router, prefix="/api")
+app.include_router(dashboard.router, prefix="/api")
+app.include_router(ingestion.router, prefix="/api/ingestion")
+app.include_router(predictions.router, prefix="/api/predictions")
+app.include_router(simulation.router, prefix="/api/simulation")
+app.include_router(insights.router, prefix="/api/insights")
+app.include_router(shap_api.router, prefix="/api/shap")
+
+
+@app.get("/")
+def root():
+    return {
+        "message": "SiteSense API v1.0",
+        "status": "online",
+        "docs": "/docs",
+        "health": "/health"
+    }
+
+
+@app.get("/health")
+def health():
+    return {
+        "status": "healthy",
+        "database": "connected",
+        "models_ready": predictor.ready
+    }

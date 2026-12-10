@@ -1,0 +1,1801 @@
+Project_Name,Site_Location,Project_Manager,Planned_Progress_Pct,Current_Progress_Pct,Total_Workers,Workers_Available,Equipment_Status_Pct,Materials_Status_Pct,Weather,Expected_Delay_Days
+Tower A - Floor 1 (Day 1),Mumbai High-Tech Zone,Rajesh Sharma,0.83,0.75,18,14,95.0,76.7,Good,0.1
+Tower A - Floor 1 (Day 2),Mumbai High-Tech Zone,Rajesh Sharma,1.73,1.73,18,14,82.5,90.3,Good,0.0
+Tower A - Floor 1 (Day 3),Mumbai High-Tech Zone,Rajesh Sharma,2.5,2.41,19,15,82.5,60.7,Fair,0.11
+Tower A - Floor 1 (Day 4),Mumbai High-Tech Zone,Rajesh Sharma,3.33,3.2,15,12,57.5,71.2,Good,0.16
+Tower A - Floor 1 (Day 5),Mumbai High-Tech Zone,Rajesh Sharma,4.16,4.13,22,18,82.5,78.2,Good,0.04
+Tower A - Floor 1 (Day 6),Mumbai High-Tech Zone,Rajesh Sharma,5.0,4.95,12,10,95.0,78.3,Good,0.06
+Tower A - Floor 1 (Day 7),Mumbai High-Tech Zone,Rajesh Sharma,5.83,5.63,12,10,82.5,80.4,Fair,0.25
+Tower A - Floor 1 (Day 8),Mumbai High-Tech Zone,Rajesh Sharma,6.66,6.52,15,12,70.0,100.0,Good,0.17
+Tower A - Floor 1 (Day 9),Mumbai High-Tech Zone,Rajesh Sharma,7.49,7.27,24,19,57.5,53.8,Good,0.27
+Tower A - Floor 1 (Day 10),Mumbai High-Tech Zone,Rajesh Sharma,8.32,8.04,16,13,70.0,84.9,Fair,0.35
+Tower A - Floor 1 (Day 11),Mumbai High-Tech Zone,Rajesh Sharma,9.15,8.81,24,19,70.0,74.3,Good,0.43
+Tower A - Floor 1 (Day 12),Mumbai High-Tech Zone,Rajesh Sharma,9.98,9.43,11,9,82.5,88.2,Fair,0.69
+Tower A - Floor 1 (Day 13),Mumbai High-Tech Zone,Rajesh Sharma,10.81,10.26,24,19,95.0,82.2,Good,0.69
+Tower A - Floor 1 (Day 14),Mumbai High-Tech Zone,Rajesh Sharma,11.64,11.07,10,8,95.0,83.8,Good,0.71
+Tower A - Floor 1 (Day 15),Mumbai High-Tech Zone,Rajesh Sharma,12.48,11.7,19,15,82.5,91.1,Fair,0.97
+Tower A - Floor 1 (Day 16),Mumbai High-Tech Zone,Rajesh Sharma,13.3,12.6,18,14,82.5,96.4,Good,0.88
+Tower A - Floor 1 (Day 17),Mumbai High-Tech Zone,Rajesh Sharma,14.13,13.26,22,18,82.5,100.0,Fair,1.09
+Tower A - Floor 1 (Day 18),Mumbai High-Tech Zone,Rajesh Sharma,14.96,14.14,18,14,82.5,74.3,Good,1.03
+Tower A - Floor 1 (Day 19),Mumbai High-Tech Zone,Rajesh Sharma,15.8,15.1,24,19,57.5,79.9,Good,0.88
+Tower A - Floor 1 (Day 20),Mumbai High-Tech Zone,Rajesh Sharma,16.64,15.97,15,12,82.5,91.6,Good,0.84
+Tower A - Floor 1 (Day 21),Mumbai High-Tech Zone,Rajesh Sharma,17.47,16.76,14,11,57.5,94.8,Good,0.89
+Tower A - Floor 1 (Day 22),Mumbai High-Tech Zone,Rajesh Sharma,18.3,17.57,24,19,95.0,70.3,Good,0.91
+Tower A - Floor 1 (Day 23),Mumbai High-Tech Zone,Rajesh Sharma,19.14,18.49,21,17,82.5,100.0,Good,0.81
+Tower A - Floor 1 (Day 24),Mumbai High-Tech Zone,Rajesh Sharma,19.97,19.31,20,16,82.5,89.7,Good,0.83
+Tower A - Floor 1 (Day 25),Mumbai High-Tech Zone,Rajesh Sharma,20.8,20.0,15,12,57.5,75.7,Good,1.0
+Tower A - Floor 1 (Day 26),Mumbai High-Tech Zone,Rajesh Sharma,21.64,20.78,10,8,70.0,74.7,Fair,1.07
+Tower A - Floor 1 (Day 27),Mumbai High-Tech Zone,Rajesh Sharma,22.47,21.69,22,18,57.5,99.4,Good,0.97
+Tower A - Floor 1 (Day 28),Mumbai High-Tech Zone,Rajesh Sharma,23.29,22.43,11,9,57.5,97.2,Good,1.08
+Tower A - Floor 1 (Day 29),Mumbai High-Tech Zone,Rajesh Sharma,24.12,23.21,18,14,95.0,63.3,Good,1.14
+Tower A - Floor 1 (Day 30),Mumbai High-Tech Zone,Rajesh Sharma,24.96,24.14,14,11,70.0,74.4,Good,1.03
+Tower A - Floor 1 (Day 31),Mumbai High-Tech Zone,Rajesh Sharma,25.8,24.94,10,8,57.5,79.3,Good,1.07
+Tower A - Floor 1 (Day 32),Mumbai High-Tech Zone,Rajesh Sharma,26.63,25.83,14,11,82.5,100.0,Good,1.0
+Tower A - Floor 1 (Day 33),Mumbai High-Tech Zone,Rajesh Sharma,27.47,26.62,18,14,95.0,100.0,Good,1.06
+Tower A - Floor 1 (Day 34),Mumbai High-Tech Zone,Rajesh Sharma,28.3,27.43,18,14,82.5,66.8,Good,1.09
+Tower A - Floor 1 (Day 35),Mumbai High-Tech Zone,Rajesh Sharma,29.12,28.14,21,17,95.0,80.4,Fair,1.23
+Tower A - Floor 1 (Day 36),Mumbai High-Tech Zone,Rajesh Sharma,29.96,28.88,22,18,82.5,85.0,Fair,1.35
+Tower A - Floor 1 (Day 37),Mumbai High-Tech Zone,Rajesh Sharma,30.78,29.62,19,15,70.0,91.2,Fair,1.45
+Tower A - Floor 1 (Day 38),Mumbai High-Tech Zone,Rajesh Sharma,31.61,30.39,12,10,95.0,60.5,Fair,1.53
+Tower A - Floor 1 (Day 39),Mumbai High-Tech Zone,Rajesh Sharma,32.45,31.15,11,9,95.0,71.0,Good,1.62
+Tower A - Floor 1 (Day 40),Mumbai High-Tech Zone,Rajesh Sharma,33.28,32.02,10,8,95.0,65.9,Good,1.57
+Tower A - Floor 1 (Day 41),Mumbai High-Tech Zone,Rajesh Sharma,34.11,32.84,19,15,95.0,65.9,Good,1.59
+Tower A - Floor 1 (Day 42),Mumbai High-Tech Zone,Rajesh Sharma,34.94,33.62,18,14,70.0,89.0,Good,1.65
+Tower A - Floor 1 (Day 43),Mumbai High-Tech Zone,Rajesh Sharma,35.77,34.33,19,15,82.5,50.7,Fair,1.8
+Tower A - Floor 1 (Day 44),Mumbai High-Tech Zone,Rajesh Sharma,36.6,35.06,14,11,82.5,63.5,Good,1.93
+Tower A - Floor 1 (Day 45),Mumbai High-Tech Zone,Rajesh Sharma,37.43,35.86,15,12,70.0,80.2,Good,1.96
+Tower A - Floor 1 (Day 46),Mumbai High-Tech Zone,Rajesh Sharma,38.27,36.75,15,12,95.0,81.0,Good,1.9
+Tower A - Floor 1 (Day 47),Mumbai High-Tech Zone,Rajesh Sharma,39.09,37.39,11,9,57.5,83.3,Fair,2.13
+Tower A - Floor 1 (Day 48),Mumbai High-Tech Zone,Rajesh Sharma,39.94,38.32,22,18,70.0,63.6,Good,2.02
+Tower A - Floor 1 (Day 49),Mumbai High-Tech Zone,Rajesh Sharma,40.76,39.04,22,18,70.0,98.7,Fair,2.15
+Tower A - Floor 1 (Day 50),Mumbai High-Tech Zone,Rajesh Sharma,41.59,39.89,24,19,70.0,66.8,Good,2.13
+Tower A - Floor 1 (Day 51),Mumbai High-Tech Zone,Rajesh Sharma,42.43,40.54,19,15,95.0,75.4,Fair,2.36
+Tower A - Floor 1 (Day 52),Mumbai High-Tech Zone,Rajesh Sharma,43.25,41.27,11,9,95.0,56.7,Good,2.48
+Tower A - Floor 1 (Day 53),Mumbai High-Tech Zone,Rajesh Sharma,44.09,42.13,16,13,70.0,90.1,Good,2.45
+Tower A - Floor 1 (Day 54),Mumbai High-Tech Zone,Rajesh Sharma,44.91,42.73,15,12,57.5,76.2,Fair,2.73
+Tower A - Floor 1 (Day 55),Mumbai High-Tech Zone,Rajesh Sharma,45.75,43.71,18,14,95.0,64.1,Good,2.55
+Tower A - Floor 1 (Day 56),Mumbai High-Tech Zone,Rajesh Sharma,46.58,44.58,14,11,95.0,79.2,Good,2.5
+Tower A - Floor 1 (Day 57),Mumbai High-Tech Zone,Rajesh Sharma,47.42,45.37,10,8,95.0,75.2,Good,2.56
+Tower A - Floor 1 (Day 58),Mumbai High-Tech Zone,Rajesh Sharma,48.25,46.16,18,14,82.5,82.6,Good,2.61
+Tower A - Floor 1 (Day 59),Mumbai High-Tech Zone,Rajesh Sharma,49.08,47.01,21,17,57.5,72.8,Good,2.59
+Tower A - Floor 1 (Day 60),Mumbai High-Tech Zone,Rajesh Sharma,49.92,47.88,18,14,95.0,79.5,Good,2.55
+Tower A - Floor 1 (Day 61),Mumbai High-Tech Zone,Rajesh Sharma,50.75,48.76,21,17,95.0,69.5,Good,2.49
+Tower A - Floor 1 (Day 62),Mumbai High-Tech Zone,Rajesh Sharma,51.58,49.63,14,11,57.5,95.7,Good,2.44
+Tower A - Floor 1 (Day 63),Mumbai High-Tech Zone,Rajesh Sharma,52.42,50.49,21,17,70.0,91.5,Good,2.41
+Tower A - Floor 1 (Day 64),Mumbai High-Tech Zone,Rajesh Sharma,53.25,51.25,14,11,95.0,74.6,Fair,2.5
+Tower A - Floor 1 (Day 65),Mumbai High-Tech Zone,Rajesh Sharma,54.08,52.02,24,19,95.0,70.7,Good,2.58
+Tower A - Floor 1 (Day 66),Mumbai High-Tech Zone,Rajesh Sharma,54.92,52.86,12,10,82.5,91.0,Good,2.57
+Tower A - Floor 1 (Day 67),Mumbai High-Tech Zone,Rajesh Sharma,55.74,53.66,22,18,95.0,93.3,Good,2.6
+Tower A - Floor 1 (Day 68),Mumbai High-Tech Zone,Rajesh Sharma,56.58,54.51,19,15,57.5,68.5,Good,2.59
+Tower A - Floor 1 (Day 69),Mumbai High-Tech Zone,Rajesh Sharma,57.4,55.21,14,11,70.0,82.1,Fair,2.74
+Tower A - Floor 1 (Day 70),Mumbai High-Tech Zone,Rajesh Sharma,58.23,55.89,20,16,95.0,93.2,Fair,2.93
+Tower A - Floor 1 (Day 71),Mumbai High-Tech Zone,Rajesh Sharma,59.07,56.8,10,8,82.5,87.5,Good,2.84
+Tower A - Floor 1 (Day 72),Mumbai High-Tech Zone,Rajesh Sharma,59.9,57.64,15,12,95.0,73.4,Good,2.83
+Tower A - Floor 1 (Day 73),Mumbai High-Tech Zone,Rajesh Sharma,60.74,58.46,20,16,70.0,84.3,Good,2.85
+Tower A - Floor 1 (Day 74),Mumbai High-Tech Zone,Rajesh Sharma,61.57,59.35,24,19,57.5,77.2,Good,2.78
+Tower A - Floor 1 (Day 75),Mumbai High-Tech Zone,Rajesh Sharma,62.41,60.26,14,11,82.5,75.6,Good,2.69
+Tower A - Floor 1 (Day 76),Mumbai High-Tech Zone,Rajesh Sharma,63.26,61.24,15,12,95.0,71.1,Good,2.52
+Tower A - Floor 1 (Day 77),Mumbai High-Tech Zone,Rajesh Sharma,64.08,62.09,15,12,70.0,97.9,Good,2.49
+Tower A - Floor 1 (Day 78),Mumbai High-Tech Zone,Rajesh Sharma,64.93,63.04,22,18,70.0,82.6,Good,2.36
+Tower A - Floor 1 (Day 79),Mumbai High-Tech Zone,Rajesh Sharma,65.76,63.91,16,13,82.5,74.6,Good,2.31
+Tower A - Floor 1 (Day 80),Mumbai High-Tech Zone,Rajesh Sharma,66.59,64.8,15,12,57.5,94.1,Good,2.24
+Tower A - Floor 1 (Day 81),Mumbai High-Tech Zone,Rajesh Sharma,67.42,65.41,10,8,70.0,80.7,Fair,2.51
+Tower A - Floor 1 (Day 82),Mumbai High-Tech Zone,Rajesh Sharma,68.25,66.31,24,19,82.5,81.7,Good,2.42
+Tower A - Floor 1 (Day 83),Mumbai High-Tech Zone,Rajesh Sharma,69.09,67.24,22,18,70.0,69.3,Good,2.31
+Tower A - Floor 1 (Day 84),Mumbai High-Tech Zone,Rajesh Sharma,69.92,67.95,14,11,95.0,73.2,Good,2.46
+Tower A - Floor 1 (Day 85),Mumbai High-Tech Zone,Rajesh Sharma,70.75,68.76,10,8,82.5,58.4,Good,2.49
+Tower A - Floor 1 (Day 86),Mumbai High-Tech Zone,Rajesh Sharma,71.58,69.62,16,13,70.0,62.5,Good,2.45
+Tower A - Floor 1 (Day 87),Mumbai High-Tech Zone,Rajesh Sharma,72.42,70.41,16,13,57.5,75.3,Good,2.51
+Tower A - Floor 1 (Day 88),Mumbai High-Tech Zone,Rajesh Sharma,73.25,71.18,10,8,57.5,89.7,Good,2.59
+Tower A - Floor 1 (Day 89),Mumbai High-Tech Zone,Rajesh Sharma,74.09,71.95,24,19,70.0,68.1,Good,2.67
+Tower A - Floor 1 (Day 90),Mumbai High-Tech Zone,Rajesh Sharma,74.91,72.75,14,11,70.0,78.9,Good,2.7
+Tower A - Floor 1 (Day 91),Mumbai High-Tech Zone,Rajesh Sharma,75.75,73.62,20,16,95.0,91.8,Good,2.66
+Tower A - Floor 1 (Day 92),Mumbai High-Tech Zone,Rajesh Sharma,76.58,74.52,12,10,57.5,85.0,Good,2.58
+Tower A - Floor 1 (Day 93),Mumbai High-Tech Zone,Rajesh Sharma,77.41,75.29,20,16,70.0,71.5,Fair,2.65
+Tower A - Floor 1 (Day 94),Mumbai High-Tech Zone,Rajesh Sharma,78.23,75.97,10,8,82.5,81.6,Fair,2.83
+Tower A - Floor 1 (Day 95),Mumbai High-Tech Zone,Rajesh Sharma,79.07,76.8,22,18,57.5,75.0,Good,2.84
+Tower A - Floor 1 (Day 96),Mumbai High-Tech Zone,Rajesh Sharma,79.9,77.5,16,13,95.0,79.5,Fair,3.0
+Tower A - Floor 1 (Day 97),Mumbai High-Tech Zone,Rajesh Sharma,80.73,78.19,15,12,82.5,100.0,Fair,3.17
+Tower A - Floor 1 (Day 98),Mumbai High-Tech Zone,Rajesh Sharma,81.55,78.81,10,8,82.5,82.5,Fair,3.43
+Tower A - Floor 1 (Day 99),Mumbai High-Tech Zone,Rajesh Sharma,82.39,79.75,19,15,95.0,76.3,Good,3.3
+Tower A - Floor 1 (Day 100),Mumbai High-Tech Zone,Rajesh Sharma,83.21,80.46,22,18,70.0,74.9,Fair,3.44
+Tower A - Floor 1 (Day 101),Mumbai High-Tech Zone,Rajesh Sharma,84.05,81.34,22,18,57.5,73.9,Good,3.39
+Tower A - Floor 1 (Day 102),Mumbai High-Tech Zone,Rajesh Sharma,84.89,82.13,11,9,82.5,93.9,Fair,3.45
+Tower A - Floor 1 (Day 103),Mumbai High-Tech Zone,Rajesh Sharma,85.72,82.94,11,9,70.0,95.1,Good,3.47
+Tower A - Floor 1 (Day 104),Mumbai High-Tech Zone,Rajesh Sharma,86.55,83.82,16,13,57.5,94.3,Good,3.41
+Tower A - Floor 1 (Day 105),Mumbai High-Tech Zone,Rajesh Sharma,87.37,84.43,12,10,57.5,52.2,Fair,3.68
+Tower A - Floor 1 (Day 106),Mumbai High-Tech Zone,Rajesh Sharma,88.2,85.26,19,15,57.5,100.0,Good,3.68
+Tower A - Floor 1 (Day 107),Mumbai High-Tech Zone,Rajesh Sharma,89.04,85.98,22,18,82.5,68.8,Good,3.82
+Tower A - Floor 1 (Day 108),Mumbai High-Tech Zone,Rajesh Sharma,89.87,86.77,19,15,95.0,81.3,Fair,3.87
+Tower A - Floor 1 (Day 109),Mumbai High-Tech Zone,Rajesh Sharma,90.7,87.55,22,18,57.5,78.6,Good,3.94
+Tower A - Floor 1 (Day 110),Mumbai High-Tech Zone,Rajesh Sharma,91.53,88.23,15,12,70.0,70.6,Fair,4.13
+Tower A - Floor 1 (Day 111),Mumbai High-Tech Zone,Rajesh Sharma,92.37,89.07,10,8,70.0,93.6,Good,4.12
+Tower A - Floor 1 (Day 112),Mumbai High-Tech Zone,Rajesh Sharma,93.19,89.89,22,18,82.5,74.8,Fair,4.13
+Tower A - Floor 1 (Day 113),Mumbai High-Tech Zone,Rajesh Sharma,94.02,90.72,19,15,57.5,71.3,Good,4.13
+Tower A - Floor 1 (Day 114),Mumbai High-Tech Zone,Rajesh Sharma,94.86,91.56,24,19,82.5,67.4,Good,4.13
+Tower A - Floor 1 (Day 115),Mumbai High-Tech Zone,Rajesh Sharma,95.7,92.33,12,10,82.5,72.6,Good,4.21
+Tower A - Floor 1 (Day 116),Mumbai High-Tech Zone,Rajesh Sharma,96.53,93.17,21,17,70.0,89.7,Good,4.2
+Tower A - Floor 1 (Day 117),Mumbai High-Tech Zone,Rajesh Sharma,97.36,93.88,18,14,57.5,81.2,Fair,4.35
+Tower A - Floor 1 (Day 118),Mumbai High-Tech Zone,Rajesh Sharma,98.19,94.65,20,16,57.5,76.1,Good,4.42
+Tower A - Floor 1 (Day 119),Mumbai High-Tech Zone,Rajesh Sharma,99.03,95.63,20,16,57.5,100.0,Good,4.25
+Tower A - Floor 1 (Day 120),Mumbai High-Tech Zone,Rajesh Sharma,99.85,96.41,24,19,82.5,97.4,Fair,4.3
+Tower A - Floor 2 (Day 1),Mumbai High-Tech Zone,Rajesh Sharma,0.83,0.7,11,9,82.5,77.8,Fair,0.16
+Tower A - Floor 2 (Day 2),Mumbai High-Tech Zone,Rajesh Sharma,1.66,1.38,22,18,70.0,83.1,Good,0.35
+Tower A - Floor 2 (Day 3),Mumbai High-Tech Zone,Rajesh Sharma,2.48,2.1,12,10,82.5,54.1,Fair,0.48
+Tower A - Floor 2 (Day 4),Mumbai High-Tech Zone,Rajesh Sharma,3.32,2.99,22,18,95.0,60.6,Good,0.41
+Tower A - Floor 2 (Day 5),Mumbai High-Tech Zone,Rajesh Sharma,4.16,3.91,19,15,70.0,58.0,Good,0.31
+Tower A - Floor 2 (Day 6),Mumbai High-Tech Zone,Rajesh Sharma,4.99,4.73,15,12,70.0,100.0,Good,0.32
+Tower A - Floor 2 (Day 7),Mumbai High-Tech Zone,Rajesh Sharma,5.83,5.61,14,11,57.5,69.1,Good,0.27
+Tower A - Floor 2 (Day 8),Mumbai High-Tech Zone,Rajesh Sharma,6.65,6.33,22,18,82.5,94.2,Good,0.4
+Tower A - Floor 2 (Day 9),Mumbai High-Tech Zone,Rajesh Sharma,7.48,7.1,19,15,70.0,66.2,Fair,0.48
+Tower A - Floor 2 (Day 10),Mumbai High-Tech Zone,Rajesh Sharma,8.31,7.89,10,8,82.5,83.9,Good,0.53
+Tower A - Floor 2 (Day 11),Mumbai High-Tech Zone,Rajesh Sharma,9.15,8.61,16,13,82.5,65.7,Fair,0.67
+Tower A - Floor 2 (Day 12),Mumbai High-Tech Zone,Rajesh Sharma,9.98,9.45,24,19,82.5,100.0,Good,0.66
+Tower A - Floor 2 (Day 13),Mumbai High-Tech Zone,Rajesh Sharma,10.81,10.26,24,19,95.0,66.8,Good,0.69
+Tower A - Floor 2 (Day 14),Mumbai High-Tech Zone,Rajesh Sharma,11.64,11.07,15,12,82.5,69.9,Good,0.71
+Tower A - Floor 2 (Day 15),Mumbai High-Tech Zone,Rajesh Sharma,12.47,11.82,21,17,57.5,85.2,Fair,0.81
+Tower A - Floor 2 (Day 16),Mumbai High-Tech Zone,Rajesh Sharma,13.31,12.8,10,8,57.5,70.1,Good,0.64
+Tower A - Floor 2 (Day 17),Mumbai High-Tech Zone,Rajesh Sharma,14.14,13.43,15,12,95.0,69.9,Fair,0.89
+Tower A - Floor 2 (Day 18),Mumbai High-Tech Zone,Rajesh Sharma,14.98,14.34,14,11,82.5,94.7,Good,0.8
+Tower A - Floor 2 (Day 19),Mumbai High-Tech Zone,Rajesh Sharma,15.82,15.24,18,14,82.5,73.5,Good,0.72
+Tower A - Floor 2 (Day 20),Mumbai High-Tech Zone,Rajesh Sharma,16.65,16.12,10,8,70.0,79.8,Good,0.66
+Tower A - Floor 2 (Day 21),Mumbai High-Tech Zone,Rajesh Sharma,17.49,17.04,22,18,70.0,88.7,Good,0.56
+Tower A - Floor 2 (Day 22),Mumbai High-Tech Zone,Rajesh Sharma,18.31,17.84,15,12,57.5,91.2,Good,0.59
+Tower A - Floor 2 (Day 23),Mumbai High-Tech Zone,Rajesh Sharma,19.14,18.54,12,10,82.5,68.4,Fair,0.75
+Tower A - Floor 2 (Day 24),Mumbai High-Tech Zone,Rajesh Sharma,19.97,19.27,16,13,95.0,64.0,Fair,0.88
+Tower A - Floor 2 (Day 25),Mumbai High-Tech Zone,Rajesh Sharma,20.8,19.98,24,19,70.0,75.9,Fair,1.02
+Tower A - Floor 2 (Day 26),Mumbai High-Tech Zone,Rajesh Sharma,21.63,20.86,14,11,57.5,68.1,Good,0.96
+Tower A - Floor 2 (Day 27),Mumbai High-Tech Zone,Rajesh Sharma,22.46,21.63,24,19,82.5,82.6,Good,1.04
+Tower A - Floor 2 (Day 28),Mumbai High-Tech Zone,Rajesh Sharma,23.29,22.33,15,12,70.0,73.4,Fair,1.2
+Tower A - Floor 2 (Day 29),Mumbai High-Tech Zone,Rajesh Sharma,24.13,23.26,10,8,82.5,76.5,Good,1.09
+Tower A - Floor 2 (Day 30),Mumbai High-Tech Zone,Rajesh Sharma,24.96,24.05,21,17,95.0,78.2,Good,1.14
+Tower A - Floor 2 (Day 31),Mumbai High-Tech Zone,Rajesh Sharma,25.8,24.94,14,11,57.5,66.0,Good,1.08
+Tower A - Floor 2 (Day 32),Mumbai High-Tech Zone,Rajesh Sharma,26.63,25.77,22,18,82.5,82.3,Good,1.08
+Tower A - Floor 2 (Day 33),Mumbai High-Tech Zone,Rajesh Sharma,27.47,26.54,20,16,82.5,74.9,Fair,1.16
+Tower A - Floor 2 (Day 34),Mumbai High-Tech Zone,Rajesh Sharma,28.28,27.14,16,13,70.0,84.5,Fair,1.43
+Tower A - Floor 2 (Day 35),Mumbai High-Tech Zone,Rajesh Sharma,29.12,27.99,10,8,95.0,73.9,Fair,1.41
+Tower A - Floor 2 (Day 36),Mumbai High-Tech Zone,Rajesh Sharma,29.95,28.83,18,14,82.5,72.2,Good,1.4
+Tower A - Floor 2 (Day 37),Mumbai High-Tech Zone,Rajesh Sharma,30.79,29.73,10,8,57.5,81.8,Good,1.32
+Tower A - Floor 2 (Day 38),Mumbai High-Tech Zone,Rajesh Sharma,31.62,30.5,11,9,70.0,88.8,Good,1.4
+Tower A - Floor 2 (Day 39),Mumbai High-Tech Zone,Rajesh Sharma,32.45,31.2,16,13,82.5,85.8,Fair,1.56
+Tower A - Floor 2 (Day 40),Mumbai High-Tech Zone,Rajesh Sharma,33.29,32.07,21,17,82.5,77.1,Good,1.52
+Tower A - Floor 2 (Day 41),Mumbai High-Tech Zone,Rajesh Sharma,34.11,32.9,11,9,82.5,55.4,Good,1.51
+Tower A - Floor 2 (Day 42),Mumbai High-Tech Zone,Rajesh Sharma,34.94,33.64,19,15,70.0,90.5,Good,1.63
+Tower A - Floor 2 (Day 43),Mumbai High-Tech Zone,Rajesh Sharma,35.77,34.33,11,9,82.5,60.7,Fair,1.8
+Tower A - Floor 2 (Day 44),Mumbai High-Tech Zone,Rajesh Sharma,36.61,35.11,15,12,70.0,68.3,Fair,1.87
+Tower A - Floor 2 (Day 45),Mumbai High-Tech Zone,Rajesh Sharma,37.44,35.96,18,14,70.0,98.7,Good,1.85
+Tower A - Floor 2 (Day 46),Mumbai High-Tech Zone,Rajesh Sharma,38.27,36.71,24,19,70.0,97.0,Good,1.95
+Tower A - Floor 2 (Day 47),Mumbai High-Tech Zone,Rajesh Sharma,39.11,37.63,11,9,82.5,60.6,Good,1.85
+Tower A - Floor 2 (Day 48),Mumbai High-Tech Zone,Rajesh Sharma,39.93,38.21,11,9,57.5,100.0,Fair,2.15
+Tower A - Floor 2 (Day 49),Mumbai High-Tech Zone,Rajesh Sharma,40.77,39.2,24,19,95.0,85.7,Good,1.96
+Tower A - Floor 2 (Day 50),Mumbai High-Tech Zone,Rajesh Sharma,41.6,39.85,20,16,95.0,56.4,Good,2.19
+Tower A - Floor 2 (Day 51),Mumbai High-Tech Zone,Rajesh Sharma,42.43,40.62,16,13,70.0,67.9,Fair,2.26
+Tower A - Floor 2 (Day 52),Mumbai High-Tech Zone,Rajesh Sharma,43.27,41.53,16,13,70.0,61.6,Good,2.17
+Tower A - Floor 2 (Day 53),Mumbai High-Tech Zone,Rajesh Sharma,44.1,42.42,20,16,70.0,63.3,Good,2.1
+Tower A - Floor 2 (Day 54),Mumbai High-Tech Zone,Rajesh Sharma,44.93,43.19,11,9,95.0,86.3,Good,2.17
+Tower A - Floor 2 (Day 55),Mumbai High-Tech Zone,Rajesh Sharma,45.76,44.05,10,8,70.0,64.8,Good,2.14
+Tower A - Floor 2 (Day 56),Mumbai High-Tech Zone,Rajesh Sharma,46.6,44.88,10,8,82.5,86.7,Good,2.15
+Tower A - Floor 2 (Day 57),Mumbai High-Tech Zone,Rajesh Sharma,47.44,45.75,22,18,95.0,91.9,Good,2.11
+Tower A - Floor 2 (Day 58),Mumbai High-Tech Zone,Rajesh Sharma,48.26,46.59,18,14,82.5,72.6,Good,2.09
+Tower A - Floor 2 (Day 59),Mumbai High-Tech Zone,Rajesh Sharma,49.1,47.32,10,8,70.0,73.7,Fair,2.22
+Tower A - Floor 2 (Day 60),Mumbai High-Tech Zone,Rajesh Sharma,49.92,48.08,11,9,57.5,82.8,Good,2.3
+Tower A - Floor 2 (Day 61),Mumbai High-Tech Zone,Rajesh Sharma,50.76,48.95,20,16,57.5,97.5,Good,2.26
+Tower A - Floor 2 (Day 62),Mumbai High-Tech Zone,Rajesh Sharma,51.6,49.82,24,19,82.5,58.2,Good,2.22
+Tower A - Floor 2 (Day 63),Mumbai High-Tech Zone,Rajesh Sharma,52.42,50.59,22,18,82.5,68.4,Good,2.29
+Tower A - Floor 2 (Day 64),Mumbai High-Tech Zone,Rajesh Sharma,53.26,51.43,19,15,82.5,95.9,Good,2.29
+Tower A - Floor 2 (Day 65),Mumbai High-Tech Zone,Rajesh Sharma,54.09,52.24,16,13,95.0,97.3,Good,2.31
+Tower A - Floor 2 (Day 66),Mumbai High-Tech Zone,Rajesh Sharma,54.92,52.96,21,17,82.5,82.8,Fair,2.45
+Tower A - Floor 2 (Day 67),Mumbai High-Tech Zone,Rajesh Sharma,55.75,53.72,21,17,57.5,50.1,Good,2.54
+Tower A - Floor 2 (Day 68),Mumbai High-Tech Zone,Rajesh Sharma,56.58,54.62,19,15,70.0,75.8,Good,2.45
+Tower A - Floor 2 (Day 69),Mumbai High-Tech Zone,Rajesh Sharma,57.42,55.34,14,11,82.5,56.2,Fair,2.6
+Tower A - Floor 2 (Day 70),Mumbai High-Tech Zone,Rajesh Sharma,58.24,56.14,12,10,95.0,71.1,Good,2.63
+Tower A - Floor 2 (Day 71),Mumbai High-Tech Zone,Rajesh Sharma,59.09,57.07,19,15,70.0,52.8,Good,2.52
+Tower A - Floor 2 (Day 72),Mumbai High-Tech Zone,Rajesh Sharma,59.92,57.92,20,16,57.5,81.0,Good,2.5
+Tower A - Floor 2 (Day 73),Mumbai High-Tech Zone,Rajesh Sharma,60.75,58.72,18,14,82.5,62.7,Good,2.54
+Tower A - Floor 2 (Day 74),Mumbai High-Tech Zone,Rajesh Sharma,61.57,59.47,12,10,82.5,83.6,Good,2.63
+Tower A - Floor 2 (Day 75),Mumbai High-Tech Zone,Rajesh Sharma,62.41,60.29,15,12,95.0,62.6,Good,2.65
+Tower A - Floor 2 (Day 76),Mumbai High-Tech Zone,Rajesh Sharma,63.25,61.08,14,11,57.5,84.8,Good,2.71
+Tower A - Floor 2 (Day 77),Mumbai High-Tech Zone,Rajesh Sharma,64.07,61.78,11,9,95.0,78.4,Good,2.86
+Tower A - Floor 2 (Day 78),Mumbai High-Tech Zone,Rajesh Sharma,64.91,62.54,19,15,95.0,82.8,Good,2.96
+Tower A - Floor 2 (Day 79),Mumbai High-Tech Zone,Rajesh Sharma,65.73,63.29,16,13,82.5,92.4,Good,3.05
+Tower A - Floor 2 (Day 80),Mumbai High-Tech Zone,Rajesh Sharma,66.57,64.15,14,11,95.0,93.8,Good,3.02
+Tower A - Floor 2 (Day 81),Mumbai High-Tech Zone,Rajesh Sharma,67.4,64.94,21,17,82.5,67.9,Good,3.07
+Tower A - Floor 2 (Day 82),Mumbai High-Tech Zone,Rajesh Sharma,68.24,65.86,15,12,70.0,76.5,Good,2.97
+Tower A - Floor 2 (Day 83),Mumbai High-Tech Zone,Rajesh Sharma,69.06,66.63,14,11,70.0,94.8,Good,3.04
+Tower A - Floor 2 (Day 84),Mumbai High-Tech Zone,Rajesh Sharma,69.9,67.5,12,10,70.0,68.9,Good,3.0
+Tower A - Floor 2 (Day 85),Mumbai High-Tech Zone,Rajesh Sharma,70.74,68.32,14,11,70.0,62.1,Good,3.02
+Tower A - Floor 2 (Day 86),Mumbai High-Tech Zone,Rajesh Sharma,71.56,68.93,12,10,57.5,89.1,Fair,3.29
+Tower A - Floor 2 (Day 87),Mumbai High-Tech Zone,Rajesh Sharma,72.38,69.76,19,15,57.5,77.5,Good,3.28
+Tower A - Floor 2 (Day 88),Mumbai High-Tech Zone,Rajesh Sharma,73.22,70.44,15,12,95.0,90.2,Fair,3.48
+Tower A - Floor 2 (Day 89),Mumbai High-Tech Zone,Rajesh Sharma,74.05,71.24,11,9,95.0,88.3,Good,3.51
+Tower A - Floor 2 (Day 90),Mumbai High-Tech Zone,Rajesh Sharma,74.88,72.14,11,9,95.0,95.2,Good,3.43
+Tower A - Floor 2 (Day 91),Mumbai High-Tech Zone,Rajesh Sharma,75.73,73.0,19,15,82.5,74.1,Good,3.41
+Tower A - Floor 2 (Day 92),Mumbai High-Tech Zone,Rajesh Sharma,76.56,73.79,24,19,82.5,60.1,Good,3.46
+Tower A - Floor 2 (Day 93),Mumbai High-Tech Zone,Rajesh Sharma,77.38,74.64,18,14,70.0,100.0,Good,3.43
+Tower A - Floor 2 (Day 94),Mumbai High-Tech Zone,Rajesh Sharma,78.22,75.45,24,19,82.5,81.9,Good,3.46
+Tower A - Floor 2 (Day 95),Mumbai High-Tech Zone,Rajesh Sharma,79.04,76.26,20,16,57.5,83.7,Good,3.48
+Tower A - Floor 2 (Day 96),Mumbai High-Tech Zone,Rajesh Sharma,79.88,77.11,18,14,70.0,87.5,Good,3.46
+Tower A - Floor 2 (Day 97),Mumbai High-Tech Zone,Rajesh Sharma,80.72,77.98,24,19,82.5,100.0,Good,3.42
+Tower A - Floor 2 (Day 98),Mumbai High-Tech Zone,Rajesh Sharma,81.55,78.77,14,11,82.5,71.6,Good,3.47
+Tower A - Floor 2 (Day 99),Mumbai High-Tech Zone,Rajesh Sharma,82.38,79.63,16,13,57.5,78.5,Good,3.44
+Tower A - Floor 2 (Day 100),Mumbai High-Tech Zone,Rajesh Sharma,83.22,80.43,18,14,57.5,100.0,Good,3.49
+Tower A - Floor 2 (Day 101),Mumbai High-Tech Zone,Rajesh Sharma,84.05,81.21,21,17,82.5,85.8,Fair,3.55
+Tower A - Floor 2 (Day 102),Mumbai High-Tech Zone,Rajesh Sharma,84.88,82.05,22,18,95.0,83.0,Good,3.54
+Tower A - Floor 2 (Day 103),Mumbai High-Tech Zone,Rajesh Sharma,85.72,82.93,22,18,82.5,93.6,Good,3.49
+Tower A - Floor 2 (Day 104),Mumbai High-Tech Zone,Rajesh Sharma,86.54,83.75,15,12,82.5,90.9,Good,3.49
+Tower A - Floor 2 (Day 105),Mumbai High-Tech Zone,Rajesh Sharma,87.38,84.49,21,17,95.0,69.2,Fair,3.61
+Tower A - Floor 2 (Day 106),Mumbai High-Tech Zone,Rajesh Sharma,88.22,85.44,24,19,95.0,87.1,Good,3.47
+Tower A - Floor 2 (Day 107),Mumbai High-Tech Zone,Rajesh Sharma,89.05,86.25,10,8,57.5,54.5,Good,3.5
+Tower A - Floor 2 (Day 108),Mumbai High-Tech Zone,Rajesh Sharma,89.88,87.08,24,19,57.5,69.5,Good,3.5
+Tower A - Floor 2 (Day 109),Mumbai High-Tech Zone,Rajesh Sharma,90.72,87.87,20,16,70.0,63.4,Good,3.56
+Tower A - Floor 2 (Day 110),Mumbai High-Tech Zone,Rajesh Sharma,91.55,88.7,16,13,57.5,87.9,Good,3.56
+Tower A - Floor 2 (Day 111),Mumbai High-Tech Zone,Rajesh Sharma,92.38,89.61,10,8,95.0,100.0,Good,3.46
+Tower A - Floor 2 (Day 112),Mumbai High-Tech Zone,Rajesh Sharma,93.22,90.5,24,19,70.0,65.2,Good,3.4
+Tower A - Floor 2 (Day 113),Mumbai High-Tech Zone,Rajesh Sharma,94.06,91.49,19,15,57.5,100.0,Good,3.21
+Tower A - Floor 2 (Day 114),Mumbai High-Tech Zone,Rajesh Sharma,94.89,92.32,14,11,57.5,90.3,Good,3.21
+Tower A - Floor 2 (Day 115),Mumbai High-Tech Zone,Rajesh Sharma,95.73,93.22,11,9,57.5,74.7,Good,3.14
+Tower A - Floor 2 (Day 116),Mumbai High-Tech Zone,Rajesh Sharma,96.57,94.09,21,17,82.5,82.9,Good,3.1
+Tower A - Floor 2 (Day 117),Mumbai High-Tech Zone,Rajesh Sharma,97.4,95.04,12,10,82.5,78.4,Good,2.95
+Tower A - Floor 2 (Day 118),Mumbai High-Tech Zone,Rajesh Sharma,98.24,95.9,19,15,95.0,98.9,Good,2.92
+Tower A - Floor 2 (Day 119),Mumbai High-Tech Zone,Rajesh Sharma,99.07,96.72,22,18,82.5,51.3,Good,2.94
+Tower A - Floor 2 (Day 120),Mumbai High-Tech Zone,Rajesh Sharma,99.9,97.64,12,10,82.5,78.0,Good,2.83
+Tower A - Floor 3 (Day 1),Mumbai High-Tech Zone,Rajesh Sharma,0.87,0.87,16,13,95.0,61.2,Good,0.0
+Tower A - Floor 3 (Day 2),Mumbai High-Tech Zone,Rajesh Sharma,1.66,1.66,18,14,95.0,62.3,Good,0.0
+Tower A - Floor 3 (Day 3),Mumbai High-Tech Zone,Rajesh Sharma,2.5,2.47,19,15,57.5,100.0,Good,0.04
+Tower A - Floor 3 (Day 4),Mumbai High-Tech Zone,Rajesh Sharma,3.33,3.21,10,8,82.5,75.4,Good,0.15
+Tower A - Floor 3 (Day 5),Mumbai High-Tech Zone,Rajesh Sharma,4.16,4.06,19,15,95.0,94.6,Good,0.13
+Tower A - Floor 3 (Day 6),Mumbai High-Tech Zone,Rajesh Sharma,4.99,4.82,14,11,70.0,90.9,Fair,0.21
+Tower A - Floor 3 (Day 7),Mumbai High-Tech Zone,Rajesh Sharma,5.82,5.61,16,13,82.5,50.0,Good,0.26
+Tower A - Floor 3 (Day 8),Mumbai High-Tech Zone,Rajesh Sharma,6.65,6.29,15,12,82.5,100.0,Good,0.45
+Tower A - Floor 3 (Day 9),Mumbai High-Tech Zone,Rajesh Sharma,7.49,7.13,18,14,70.0,67.3,Good,0.45
+Tower A - Floor 3 (Day 10),Mumbai High-Tech Zone,Rajesh Sharma,8.33,8.04,16,13,95.0,62.3,Good,0.36
+Tower A - Floor 3 (Day 11),Mumbai High-Tech Zone,Rajesh Sharma,9.15,8.78,14,11,70.0,70.7,Good,0.46
+Tower A - Floor 3 (Day 12),Mumbai High-Tech Zone,Rajesh Sharma,9.98,9.56,19,15,95.0,96.5,Fair,0.53
+Tower A - Floor 3 (Day 13),Mumbai High-Tech Zone,Rajesh Sharma,10.81,10.18,16,13,70.0,84.7,Fair,0.79
+Tower A - Floor 3 (Day 14),Mumbai High-Tech Zone,Rajesh Sharma,11.64,10.98,22,18,95.0,82.8,Good,0.82
+Tower A - Floor 3 (Day 15),Mumbai High-Tech Zone,Rajesh Sharma,12.48,11.9,24,19,57.5,78.8,Good,0.72
+Tower A - Floor 3 (Day 16),Mumbai High-Tech Zone,Rajesh Sharma,13.3,12.72,24,19,95.0,65.8,Good,0.73
+Tower A - Floor 3 (Day 17),Mumbai High-Tech Zone,Rajesh Sharma,14.14,13.55,22,18,57.5,72.2,Good,0.74
+Tower A - Floor 3 (Day 18),Mumbai High-Tech Zone,Rajesh Sharma,14.97,14.31,15,12,82.5,73.1,Good,0.82
+Tower A - Floor 3 (Day 19),Mumbai High-Tech Zone,Rajesh Sharma,15.8,15.07,24,19,70.0,99.3,Fair,0.91
+Tower A - Floor 3 (Day 20),Mumbai High-Tech Zone,Rajesh Sharma,16.63,15.93,19,15,82.5,88.7,Good,0.88
+Tower A - Floor 3 (Day 21),Mumbai High-Tech Zone,Rajesh Sharma,17.46,16.72,14,11,95.0,76.3,Good,0.93
+Tower A - Floor 3 (Day 22),Mumbai High-Tech Zone,Rajesh Sharma,18.3,17.54,15,12,82.5,89.0,Fair,0.95
+Tower A - Floor 3 (Day 23),Mumbai High-Tech Zone,Rajesh Sharma,19.14,18.39,21,17,70.0,74.8,Good,0.94
+Tower A - Floor 3 (Day 24),Mumbai High-Tech Zone,Rajesh Sharma,19.97,19.25,10,8,57.5,82.9,Good,0.9
+Tower A - Floor 3 (Day 25),Mumbai High-Tech Zone,Rajesh Sharma,20.79,20.01,24,19,70.0,61.0,Fair,0.98
+Tower A - Floor 3 (Day 26),Mumbai High-Tech Zone,Rajesh Sharma,21.63,20.83,20,16,57.5,57.1,Good,1.0
+Tower A - Floor 3 (Day 27),Mumbai High-Tech Zone,Rajesh Sharma,22.46,21.58,16,13,70.0,77.5,Fair,1.1
+Tower A - Floor 3 (Day 28),Mumbai High-Tech Zone,Rajesh Sharma,23.3,22.46,12,10,57.5,70.1,Good,1.05
+Tower A - Floor 3 (Day 29),Mumbai High-Tech Zone,Rajesh Sharma,24.12,23.22,15,12,82.5,73.9,Good,1.13
+Tower A - Floor 3 (Day 30),Mumbai High-Tech Zone,Rajesh Sharma,24.96,23.91,10,8,95.0,91.2,Good,1.31
+Tower A - Floor 3 (Day 31),Mumbai High-Tech Zone,Rajesh Sharma,25.79,24.63,21,17,70.0,73.4,Fair,1.45
+Tower A - Floor 3 (Day 32),Mumbai High-Tech Zone,Rajesh Sharma,26.61,25.27,24,19,95.0,80.0,Fair,1.68
+Tower A - Floor 3 (Day 33),Mumbai High-Tech Zone,Rajesh Sharma,27.44,26.08,11,9,95.0,65.7,Good,1.7
+Tower A - Floor 3 (Day 34),Mumbai High-Tech Zone,Rajesh Sharma,28.28,26.94,22,18,82.5,64.4,Good,1.67
+Tower A - Floor 3 (Day 35),Mumbai High-Tech Zone,Rajesh Sharma,29.11,27.79,14,11,95.0,100.0,Fair,1.65
+Tower A - Floor 3 (Day 36),Mumbai High-Tech Zone,Rajesh Sharma,29.93,28.55,21,17,95.0,81.5,Fair,1.73
+Tower A - Floor 3 (Day 37),Mumbai High-Tech Zone,Rajesh Sharma,30.78,29.51,21,17,57.5,77.0,Good,1.59
+Tower A - Floor 3 (Day 38),Mumbai High-Tech Zone,Rajesh Sharma,31.61,30.23,19,15,57.5,86.1,Fair,1.72
+Tower A - Floor 3 (Day 39),Mumbai High-Tech Zone,Rajesh Sharma,32.44,31.0,14,11,70.0,68.1,Good,1.8
+Tower A - Floor 3 (Day 40),Mumbai High-Tech Zone,Rajesh Sharma,33.28,31.84,18,14,70.0,76.2,Good,1.8
+Tower A - Floor 3 (Day 41),Mumbai High-Tech Zone,Rajesh Sharma,34.1,32.68,20,16,82.5,58.6,Good,1.78
+Tower A - Floor 3 (Day 42),Mumbai High-Tech Zone,Rajesh Sharma,34.94,33.53,10,8,70.0,76.4,Good,1.76
+Tower A - Floor 3 (Day 43),Mumbai High-Tech Zone,Rajesh Sharma,35.77,34.35,14,11,95.0,77.7,Good,1.78
+Tower A - Floor 3 (Day 44),Mumbai High-Tech Zone,Rajesh Sharma,36.6,34.99,15,12,82.5,82.7,Fair,2.01
+Tower A - Floor 3 (Day 45),Mumbai High-Tech Zone,Rajesh Sharma,37.42,35.72,18,14,57.5,100.0,Good,2.13
+Tower A - Floor 3 (Day 46),Mumbai High-Tech Zone,Rajesh Sharma,38.27,36.58,20,16,70.0,64.9,Good,2.11
+Tower A - Floor 3 (Day 47),Mumbai High-Tech Zone,Rajesh Sharma,39.09,37.43,15,12,70.0,100.0,Good,2.08
+Tower A - Floor 3 (Day 48),Mumbai High-Tech Zone,Rajesh Sharma,39.93,38.23,21,17,95.0,100.0,Good,2.13
+Tower A - Floor 3 (Day 49),Mumbai High-Tech Zone,Rajesh Sharma,40.76,39.02,15,12,57.5,79.1,Good,2.18
+Tower A - Floor 3 (Day 50),Mumbai High-Tech Zone,Rajesh Sharma,41.59,39.77,14,11,57.5,100.0,Good,2.28
+Tower A - Floor 3 (Day 51),Mumbai High-Tech Zone,Rajesh Sharma,42.42,40.5,24,19,82.5,84.7,Fair,2.4
+Tower A - Floor 3 (Day 52),Mumbai High-Tech Zone,Rajesh Sharma,43.26,41.48,21,17,82.5,84.7,Good,2.23
+Tower A - Floor 3 (Day 53),Mumbai High-Tech Zone,Rajesh Sharma,44.1,42.32,16,13,57.5,79.9,Good,2.22
+Tower A - Floor 3 (Day 54),Mumbai High-Tech Zone,Rajesh Sharma,44.93,43.11,14,11,57.5,76.8,Good,2.27
+Tower A - Floor 3 (Day 55),Mumbai High-Tech Zone,Rajesh Sharma,45.76,43.9,20,16,82.5,77.1,Good,2.32
+Tower A - Floor 3 (Day 56),Mumbai High-Tech Zone,Rajesh Sharma,46.58,44.64,19,15,70.0,100.0,Good,2.43
+Tower A - Floor 3 (Day 57),Mumbai High-Tech Zone,Rajesh Sharma,47.42,45.49,10,8,57.5,62.8,Good,2.41
+Tower A - Floor 3 (Day 58),Mumbai High-Tech Zone,Rajesh Sharma,48.25,46.3,10,8,57.5,100.0,Good,2.44
+Tower A - Floor 3 (Day 59),Mumbai High-Tech Zone,Rajesh Sharma,49.08,47.05,10,8,82.5,91.0,Good,2.54
+Tower A - Floor 3 (Day 60),Mumbai High-Tech Zone,Rajesh Sharma,49.91,47.84,10,8,82.5,77.4,Good,2.59
+Tower A - Floor 3 (Day 61),Mumbai High-Tech Zone,Rajesh Sharma,50.75,48.53,18,14,70.0,55.2,Fair,2.77
+Tower A - Floor 3 (Day 62),Mumbai High-Tech Zone,Rajesh Sharma,51.57,49.39,10,8,70.0,84.4,Good,2.73
+Tower A - Floor 3 (Day 63),Mumbai High-Tech Zone,Rajesh Sharma,52.41,50.19,21,17,70.0,73.0,Good,2.77
+Tower A - Floor 3 (Day 64),Mumbai High-Tech Zone,Rajesh Sharma,53.24,51.01,15,12,82.5,100.0,Good,2.79
+Tower A - Floor 3 (Day 65),Mumbai High-Tech Zone,Rajesh Sharma,54.08,51.9,14,11,70.0,77.1,Good,2.72
+Tower A - Floor 3 (Day 66),Mumbai High-Tech Zone,Rajesh Sharma,54.9,52.52,10,8,70.0,66.1,Fair,2.98
+Tower A - Floor 3 (Day 67),Mumbai High-Tech Zone,Rajesh Sharma,55.74,53.39,16,13,57.5,92.9,Good,2.94
+Tower A - Floor 3 (Day 68),Mumbai High-Tech Zone,Rajesh Sharma,56.56,54.22,24,19,57.5,85.7,Good,2.93
+Tower A - Floor 3 (Day 69),Mumbai High-Tech Zone,Rajesh Sharma,57.4,54.99,24,19,82.5,83.1,Good,3.01
+Tower A - Floor 3 (Day 70),Mumbai High-Tech Zone,Rajesh Sharma,58.23,55.85,12,10,57.5,78.6,Good,2.98
+Tower A - Floor 3 (Day 71),Mumbai High-Tech Zone,Rajesh Sharma,59.07,56.64,19,15,82.5,80.3,Good,3.04
+Tower A - Floor 3 (Day 72),Mumbai High-Tech Zone,Rajesh Sharma,59.89,57.43,24,19,57.5,68.0,Good,3.08
+Tower A - Floor 3 (Day 73),Mumbai High-Tech Zone,Rajesh Sharma,60.73,58.19,14,11,57.5,84.6,Fair,3.17
+Tower A - Floor 3 (Day 74),Mumbai High-Tech Zone,Rajesh Sharma,61.57,59.07,12,10,82.5,76.0,Good,3.12
+Tower A - Floor 3 (Day 75),Mumbai High-Tech Zone,Rajesh Sharma,62.4,60.02,15,12,70.0,76.5,Good,2.98
+Tower A - Floor 3 (Day 76),Mumbai High-Tech Zone,Rajesh Sharma,63.24,60.9,19,15,82.5,97.8,Good,2.92
+Tower A - Floor 3 (Day 77),Mumbai High-Tech Zone,Rajesh Sharma,64.06,61.64,11,9,57.5,100.0,Good,3.03
+Tower A - Floor 3 (Day 78),Mumbai High-Tech Zone,Rajesh Sharma,64.9,62.43,22,18,82.5,100.0,Good,3.09
+Tower A - Floor 3 (Day 79),Mumbai High-Tech Zone,Rajesh Sharma,65.73,63.33,21,17,70.0,83.9,Good,3.0
+Tower A - Floor 3 (Day 80),Mumbai High-Tech Zone,Rajesh Sharma,66.57,64.2,14,11,57.5,85.3,Good,2.96
+Tower A - Floor 3 (Day 81),Mumbai High-Tech Zone,Rajesh Sharma,67.4,65.06,10,8,95.0,50.0,Good,2.93
+Tower A - Floor 3 (Day 82),Mumbai High-Tech Zone,Rajesh Sharma,68.23,65.88,24,19,95.0,90.5,Good,2.94
+Tower A - Floor 3 (Day 83),Mumbai High-Tech Zone,Rajesh Sharma,69.06,66.64,22,18,70.0,75.6,Fair,3.03
+Tower A - Floor 3 (Day 84),Mumbai High-Tech Zone,Rajesh Sharma,69.9,67.47,15,12,95.0,92.4,Good,3.04
+Tower A - Floor 3 (Day 85),Mumbai High-Tech Zone,Rajesh Sharma,70.72,68.14,19,15,57.5,62.9,Good,3.23
+Tower A - Floor 3 (Day 86),Mumbai High-Tech Zone,Rajesh Sharma,71.57,68.99,14,11,82.5,77.4,Good,3.22
+Tower A - Floor 3 (Day 87),Mumbai High-Tech Zone,Rajesh Sharma,72.4,69.89,24,19,82.5,95.9,Good,3.14
+Tower A - Floor 3 (Day 88),Mumbai High-Tech Zone,Rajesh Sharma,73.23,70.67,20,16,57.5,85.4,Good,3.2
+Tower A - Floor 3 (Day 89),Mumbai High-Tech Zone,Rajesh Sharma,74.05,71.46,14,11,70.0,80.4,Good,3.24
+Tower A - Floor 3 (Day 90),Mumbai High-Tech Zone,Rajesh Sharma,74.88,72.17,11,9,70.0,76.7,Fair,3.39
+Tower A - Floor 3 (Day 91),Mumbai High-Tech Zone,Rajesh Sharma,75.71,72.83,16,13,57.5,100.0,Fair,3.6
+Tower A - Floor 3 (Day 92),Mumbai High-Tech Zone,Rajesh Sharma,76.55,73.69,10,8,95.0,99.3,Good,3.57
+Tower A - Floor 3 (Day 93),Mumbai High-Tech Zone,Rajesh Sharma,77.38,74.51,22,18,70.0,100.0,Good,3.59
+Tower A - Floor 3 (Day 94),Mumbai High-Tech Zone,Rajesh Sharma,78.21,75.2,10,8,95.0,76.8,Fair,3.76
+Tower A - Floor 3 (Day 95),Mumbai High-Tech Zone,Rajesh Sharma,79.04,75.95,20,16,82.5,96.7,Good,3.86
+Tower A - Floor 3 (Day 96),Mumbai High-Tech Zone,Rajesh Sharma,79.87,76.8,22,18,95.0,87.1,Good,3.84
+Tower A - Floor 3 (Day 97),Mumbai High-Tech Zone,Rajesh Sharma,80.7,77.6,24,19,57.5,74.1,Good,3.88
+Tower A - Floor 3 (Day 98),Mumbai High-Tech Zone,Rajesh Sharma,81.54,78.47,12,10,82.5,61.9,Good,3.84
+Tower A - Floor 3 (Day 99),Mumbai High-Tech Zone,Rajesh Sharma,82.37,79.42,15,12,57.5,72.5,Good,3.69
+Tower A - Floor 3 (Day 100),Mumbai High-Tech Zone,Rajesh Sharma,83.21,80.3,18,14,95.0,76.4,Good,3.64
+Tower A - Floor 3 (Day 101),Mumbai High-Tech Zone,Rajesh Sharma,84.04,80.99,19,15,57.5,69.3,Fair,3.81
+Tower A - Floor 3 (Day 102),Mumbai High-Tech Zone,Rajesh Sharma,84.86,81.65,21,17,70.0,76.9,Fair,4.01
+Tower A - Floor 3 (Day 103),Mumbai High-Tech Zone,Rajesh Sharma,85.69,82.39,22,18,82.5,78.6,Good,4.13
+Tower A - Floor 3 (Day 104),Mumbai High-Tech Zone,Rajesh Sharma,86.53,83.15,12,10,82.5,79.9,Good,4.22
+Tower A - Floor 3 (Day 105),Mumbai High-Tech Zone,Rajesh Sharma,87.36,83.95,21,17,95.0,79.9,Good,4.26
+Tower A - Floor 3 (Day 106),Mumbai High-Tech Zone,Rajesh Sharma,88.18,84.76,16,13,57.5,62.9,Good,4.28
+Tower A - Floor 3 (Day 107),Mumbai High-Tech Zone,Rajesh Sharma,89.03,85.74,14,11,95.0,60.6,Good,4.11
+Tower A - Floor 3 (Day 108),Mumbai High-Tech Zone,Rajesh Sharma,89.86,86.56,19,15,57.5,100.0,Good,4.13
+Tower A - Floor 3 (Day 109),Mumbai High-Tech Zone,Rajesh Sharma,90.69,87.22,19,15,70.0,58.6,Fair,4.34
+Tower A - Floor 3 (Day 110),Mumbai High-Tech Zone,Rajesh Sharma,91.52,87.93,16,13,95.0,76.3,Fair,4.49
+Tower A - Floor 3 (Day 111),Mumbai High-Tech Zone,Rajesh Sharma,92.36,88.79,15,12,82.5,63.6,Good,4.46
+Tower A - Floor 3 (Day 112),Mumbai High-Tech Zone,Rajesh Sharma,93.18,89.58,10,8,70.0,62.2,Good,4.5
+Tower A - Floor 3 (Day 113),Mumbai High-Tech Zone,Rajesh Sharma,94.02,90.41,22,18,82.5,60.4,Good,4.51
+Tower A - Floor 3 (Day 114),Mumbai High-Tech Zone,Rajesh Sharma,94.85,91.39,22,18,82.5,68.3,Good,4.33
+Tower A - Floor 3 (Day 115),Mumbai High-Tech Zone,Rajesh Sharma,95.69,92.27,18,14,57.5,80.5,Good,4.27
+Tower A - Floor 3 (Day 116),Mumbai High-Tech Zone,Rajesh Sharma,96.53,93.08,16,13,57.5,76.6,Fair,4.31
+Tower A - Floor 3 (Day 117),Mumbai High-Tech Zone,Rajesh Sharma,97.35,93.73,21,17,82.5,81.2,Good,4.52
+Tower A - Floor 3 (Day 118),Mumbai High-Tech Zone,Rajesh Sharma,98.17,94.39,15,12,95.0,93.0,Fair,4.73
+Tower A - Floor 3 (Day 119),Mumbai High-Tech Zone,Rajesh Sharma,99.0,95.22,19,15,57.5,77.9,Good,4.73
+Tower A - Floor 3 (Day 120),Mumbai High-Tech Zone,Rajesh Sharma,99.85,96.11,15,12,70.0,71.4,Good,4.67
+Tower A - Floor 4 (Day 1),Mumbai High-Tech Zone,Rajesh Sharma,0.84,0.83,24,19,82.5,73.4,Good,0.01
+Tower A - Floor 4 (Day 2),Mumbai High-Tech Zone,Rajesh Sharma,1.68,1.68,21,17,57.5,69.3,Good,0.0
+Tower A - Floor 4 (Day 3),Mumbai High-Tech Zone,Rajesh Sharma,2.49,2.35,14,11,95.0,72.8,Good,0.18
+Tower A - Floor 4 (Day 4),Mumbai High-Tech Zone,Rajesh Sharma,3.33,3.24,18,14,70.0,87.3,Good,0.11
+Tower A - Floor 4 (Day 5),Mumbai High-Tech Zone,Rajesh Sharma,4.16,3.98,14,11,95.0,92.1,Fair,0.22
+Tower A - Floor 4 (Day 6),Mumbai High-Tech Zone,Rajesh Sharma,5.0,4.9,15,12,70.0,81.8,Good,0.12
+Tower A - Floor 4 (Day 7),Mumbai High-Tech Zone,Rajesh Sharma,5.82,5.56,21,17,57.5,73.0,Fair,0.33
+Tower A - Floor 4 (Day 8),Mumbai High-Tech Zone,Rajesh Sharma,6.65,6.38,16,13,82.5,57.4,Good,0.34
+Tower A - Floor 4 (Day 9),Mumbai High-Tech Zone,Rajesh Sharma,7.5,7.36,11,9,95.0,100.0,Good,0.17
+Tower A - Floor 4 (Day 10),Mumbai High-Tech Zone,Rajesh Sharma,8.33,8.26,16,13,70.0,99.9,Good,0.09
+Tower A - Floor 4 (Day 11),Mumbai High-Tech Zone,Rajesh Sharma,9.16,9.06,16,13,95.0,76.9,Fair,0.13
+Tower A - Floor 4 (Day 12),Mumbai High-Tech Zone,Rajesh Sharma,9.99,9.87,24,19,95.0,93.9,Good,0.15
+Tower A - Floor 4 (Day 13),Mumbai High-Tech Zone,Rajesh Sharma,10.83,10.78,12,10,82.5,83.3,Good,0.06
+Tower A - Floor 4 (Day 14),Mumbai High-Tech Zone,Rajesh Sharma,11.67,11.57,16,13,82.5,92.3,Good,0.12
+Tower A - Floor 4 (Day 15),Mumbai High-Tech Zone,Rajesh Sharma,12.5,12.46,22,18,57.5,95.2,Good,0.05
+Tower A - Floor 4 (Day 16),Mumbai High-Tech Zone,Rajesh Sharma,13.34,13.29,10,8,70.0,100.0,Good,0.06
+Tower A - Floor 4 (Day 17),Mumbai High-Tech Zone,Rajesh Sharma,14.16,14.0,18,14,57.5,81.3,Good,0.2
+Tower A - Floor 4 (Day 18),Mumbai High-Tech Zone,Rajesh Sharma,14.99,14.84,24,19,57.5,100.0,Good,0.19
+Tower A - Floor 4 (Day 19),Mumbai High-Tech Zone,Rajesh Sharma,15.83,15.73,19,15,70.0,76.6,Good,0.12
+Tower A - Floor 4 (Day 20),Mumbai High-Tech Zone,Rajesh Sharma,16.66,16.54,12,10,82.5,56.0,Good,0.15
+Tower A - Floor 4 (Day 21),Mumbai High-Tech Zone,Rajesh Sharma,17.51,17.51,18,14,95.0,73.8,Good,0.0
+Tower A - Floor 4 (Day 22),Mumbai High-Tech Zone,Rajesh Sharma,18.33,18.27,16,13,82.5,98.1,Good,0.07
+Tower A - Floor 4 (Day 23),Mumbai High-Tech Zone,Rajesh Sharma,19.16,19.04,18,14,95.0,65.9,Good,0.15
+Tower A - Floor 4 (Day 24),Mumbai High-Tech Zone,Rajesh Sharma,20.0,19.96,24,19,70.0,67.2,Good,0.05
+Tower A - Floor 4 (Day 25),Mumbai High-Tech Zone,Rajesh Sharma,20.82,20.75,22,18,57.5,97.2,Good,0.09
+Tower A - Floor 4 (Day 26),Mumbai High-Tech Zone,Rajesh Sharma,21.67,21.63,15,12,82.5,68.7,Good,0.05
+Tower A - Floor 4 (Day 27),Mumbai High-Tech Zone,Rajesh Sharma,22.48,22.21,12,10,95.0,97.3,Fair,0.34
+Tower A - Floor 4 (Day 28),Mumbai High-Tech Zone,Rajesh Sharma,23.32,23.01,11,9,70.0,88.8,Good,0.39
+Tower A - Floor 4 (Day 29),Mumbai High-Tech Zone,Rajesh Sharma,24.16,23.9,15,12,95.0,61.6,Good,0.32
+Tower A - Floor 4 (Day 30),Mumbai High-Tech Zone,Rajesh Sharma,24.99,24.72,12,10,82.5,73.9,Good,0.34
+Tower A - Floor 4 (Day 31),Mumbai High-Tech Zone,Rajesh Sharma,25.82,25.4,16,13,57.5,91.8,Fair,0.52
+Tower A - Floor 4 (Day 32),Mumbai High-Tech Zone,Rajesh Sharma,26.65,26.25,12,10,95.0,57.9,Good,0.5
+Tower A - Floor 4 (Day 33),Mumbai High-Tech Zone,Rajesh Sharma,27.49,27.18,14,11,95.0,81.1,Good,0.39
+Tower A - Floor 4 (Day 34),Mumbai High-Tech Zone,Rajesh Sharma,28.33,28.08,20,16,82.5,97.1,Good,0.31
+Tower A - Floor 4 (Day 35),Mumbai High-Tech Zone,Rajesh Sharma,29.15,28.93,15,12,57.5,82.7,Good,0.28
+Tower A - Floor 4 (Day 36),Mumbai High-Tech Zone,Rajesh Sharma,29.99,29.81,16,13,82.5,87.0,Good,0.22
+Tower A - Floor 4 (Day 37),Mumbai High-Tech Zone,Rajesh Sharma,30.82,30.63,19,15,70.0,57.6,Good,0.24
+Tower A - Floor 4 (Day 38),Mumbai High-Tech Zone,Rajesh Sharma,31.65,31.28,22,18,95.0,83.8,Fair,0.46
+Tower A - Floor 4 (Day 39),Mumbai High-Tech Zone,Rajesh Sharma,32.48,32.17,18,14,70.0,56.5,Good,0.39
+Tower A - Floor 4 (Day 40),Mumbai High-Tech Zone,Rajesh Sharma,33.31,32.97,24,19,82.5,54.6,Good,0.43
+Tower A - Floor 4 (Day 41),Mumbai High-Tech Zone,Rajesh Sharma,34.16,33.86,14,11,95.0,51.4,Good,0.37
+Tower A - Floor 4 (Day 42),Mumbai High-Tech Zone,Rajesh Sharma,34.98,34.54,15,12,82.5,56.2,Fair,0.55
+Tower A - Floor 4 (Day 43),Mumbai High-Tech Zone,Rajesh Sharma,35.82,35.28,11,9,57.5,93.2,Fair,0.67
+Tower A - Floor 4 (Day 44),Mumbai High-Tech Zone,Rajesh Sharma,36.65,36.26,10,8,95.0,100.0,Good,0.49
+Tower A - Floor 4 (Day 45),Mumbai High-Tech Zone,Rajesh Sharma,37.48,36.92,11,9,57.5,77.6,Fair,0.7
+Tower A - Floor 4 (Day 46),Mumbai High-Tech Zone,Rajesh Sharma,38.3,37.64,20,16,57.5,92.8,Fair,0.83
+Tower A - Floor 4 (Day 47),Mumbai High-Tech Zone,Rajesh Sharma,39.14,38.57,10,8,95.0,67.3,Good,0.71
+Tower A - Floor 4 (Day 48),Mumbai High-Tech Zone,Rajesh Sharma,39.97,39.38,20,16,82.5,66.6,Good,0.74
+Tower A - Floor 4 (Day 49),Mumbai High-Tech Zone,Rajesh Sharma,40.81,40.2,12,10,95.0,68.7,Good,0.76
+Tower A - Floor 4 (Day 50),Mumbai High-Tech Zone,Rajesh Sharma,41.64,40.87,16,13,95.0,64.5,Good,0.96
+Tower A - Floor 4 (Day 51),Mumbai High-Tech Zone,Rajesh Sharma,42.47,41.71,20,16,57.5,100.0,Good,0.95
+Tower A - Floor 4 (Day 52),Mumbai High-Tech Zone,Rajesh Sharma,43.29,42.51,22,18,95.0,70.5,Good,0.98
+Tower A - Floor 4 (Day 53),Mumbai High-Tech Zone,Rajesh Sharma,44.13,43.35,10,8,82.5,80.0,Good,0.98
+Tower A - Floor 4 (Day 54),Mumbai High-Tech Zone,Rajesh Sharma,44.96,43.98,16,13,57.5,55.6,Fair,1.23
+Tower A - Floor 4 (Day 55),Mumbai High-Tech Zone,Rajesh Sharma,45.8,44.78,14,11,95.0,70.9,Good,1.27
+Tower A - Floor 4 (Day 56),Mumbai High-Tech Zone,Rajesh Sharma,46.62,45.52,16,13,70.0,97.8,Good,1.37
+Tower A - Floor 4 (Day 57),Mumbai High-Tech Zone,Rajesh Sharma,47.45,46.21,20,16,57.5,71.7,Fair,1.55
+Tower A - Floor 4 (Day 58),Mumbai High-Tech Zone,Rajesh Sharma,48.28,47.04,22,18,70.0,74.8,Good,1.55
+Tower A - Floor 4 (Day 59),Mumbai High-Tech Zone,Rajesh Sharma,49.11,47.93,10,8,95.0,85.7,Good,1.48
+Tower A - Floor 4 (Day 60),Mumbai High-Tech Zone,Rajesh Sharma,49.95,48.69,10,8,57.5,79.3,Good,1.57
+Tower A - Floor 4 (Day 61),Mumbai High-Tech Zone,Rajesh Sharma,50.78,49.53,20,16,82.5,90.8,Good,1.56
+Tower A - Floor 4 (Day 62),Mumbai High-Tech Zone,Rajesh Sharma,51.61,50.21,11,9,70.0,66.9,Fair,1.75
+Tower A - Floor 4 (Day 63),Mumbai High-Tech Zone,Rajesh Sharma,52.44,51.07,14,11,70.0,72.4,Good,1.71
+Tower A - Floor 4 (Day 64),Mumbai High-Tech Zone,Rajesh Sharma,53.27,51.89,20,16,70.0,71.9,Good,1.73
+Tower A - Floor 4 (Day 65),Mumbai High-Tech Zone,Rajesh Sharma,54.11,52.73,11,9,82.5,77.5,Good,1.72
+Tower A - Floor 4 (Day 66),Mumbai High-Tech Zone,Rajesh Sharma,54.94,53.52,19,15,70.0,61.8,Good,1.78
+Tower A - Floor 4 (Day 67),Mumbai High-Tech Zone,Rajesh Sharma,55.76,54.21,18,14,57.5,62.9,Fair,1.94
+Tower A - Floor 4 (Day 68),Mumbai High-Tech Zone,Rajesh Sharma,56.6,54.95,19,15,57.5,87.0,Good,2.06
+Tower A - Floor 4 (Day 69),Mumbai High-Tech Zone,Rajesh Sharma,57.42,55.76,11,9,95.0,57.8,Good,2.08
+Tower A - Floor 4 (Day 70),Mumbai High-Tech Zone,Rajesh Sharma,58.27,56.69,11,9,95.0,88.6,Good,1.97
+Tower A - Floor 4 (Day 71),Mumbai High-Tech Zone,Rajesh Sharma,59.1,57.52,20,16,82.5,55.8,Good,1.97
+Tower A - Floor 4 (Day 72),Mumbai High-Tech Zone,Rajesh Sharma,59.93,58.33,19,15,82.5,86.1,Good,2.0
+Tower A - Floor 4 (Day 73),Mumbai High-Tech Zone,Rajesh Sharma,60.76,59.01,15,12,95.0,92.6,Good,2.19
+Tower A - Floor 4 (Day 74),Mumbai High-Tech Zone,Rajesh Sharma,61.59,59.86,12,10,82.5,72.8,Good,2.16
+Tower A - Floor 4 (Day 75),Mumbai High-Tech Zone,Rajesh Sharma,62.42,60.51,14,11,95.0,66.2,Fair,2.39
+Tower A - Floor 4 (Day 76),Mumbai High-Tech Zone,Rajesh Sharma,63.25,61.35,21,17,82.5,99.1,Good,2.38
+Tower A - Floor 4 (Day 77),Mumbai High-Tech Zone,Rajesh Sharma,64.09,62.19,21,17,82.5,67.3,Good,2.38
+Tower A - Floor 4 (Day 78),Mumbai High-Tech Zone,Rajesh Sharma,64.91,62.89,15,12,70.0,100.0,Fair,2.53
+Tower A - Floor 4 (Day 79),Mumbai High-Tech Zone,Rajesh Sharma,65.74,63.51,20,16,57.5,80.6,Fair,2.79
+Tower A - Floor 4 (Day 80),Mumbai High-Tech Zone,Rajesh Sharma,66.57,64.25,16,13,95.0,79.6,Good,2.9
+Tower A - Floor 4 (Day 81),Mumbai High-Tech Zone,Rajesh Sharma,67.41,65.12,16,13,57.5,81.7,Good,2.86
+Tower A - Floor 4 (Day 82),Mumbai High-Tech Zone,Rajesh Sharma,68.24,66.01,21,17,57.5,71.8,Good,2.79
+Tower A - Floor 4 (Day 83),Mumbai High-Tech Zone,Rajesh Sharma,69.08,66.86,24,19,82.5,54.0,Good,2.77
+Tower A - Floor 4 (Day 84),Mumbai High-Tech Zone,Rajesh Sharma,69.9,67.55,14,11,82.5,93.9,Fair,2.94
+Tower A - Floor 4 (Day 85),Mumbai High-Tech Zone,Rajesh Sharma,70.74,68.39,19,15,70.0,100.0,Good,2.94
+Tower A - Floor 4 (Day 86),Mumbai High-Tech Zone,Rajesh Sharma,71.56,69.09,15,12,95.0,83.2,Fair,3.09
+Tower A - Floor 4 (Day 87),Mumbai High-Tech Zone,Rajesh Sharma,72.4,69.88,22,18,70.0,82.9,Good,3.15
+Tower A - Floor 4 (Day 88),Mumbai High-Tech Zone,Rajesh Sharma,73.22,70.59,19,15,95.0,71.2,Fair,3.29
+Tower A - Floor 4 (Day 89),Mumbai High-Tech Zone,Rajesh Sharma,74.05,71.3,10,8,82.5,100.0,Good,3.44
+Tower A - Floor 4 (Day 90),Mumbai High-Tech Zone,Rajesh Sharma,74.88,72.12,14,11,70.0,87.6,Good,3.45
+Tower A - Floor 4 (Day 91),Mumbai High-Tech Zone,Rajesh Sharma,75.72,72.95,22,18,95.0,89.0,Good,3.46
+Tower A - Floor 4 (Day 92),Mumbai High-Tech Zone,Rajesh Sharma,76.55,73.85,24,19,82.5,91.6,Good,3.38
+Tower A - Floor 4 (Day 93),Mumbai High-Tech Zone,Rajesh Sharma,77.38,74.55,12,10,95.0,54.1,Fair,3.54
+Tower A - Floor 4 (Day 94),Mumbai High-Tech Zone,Rajesh Sharma,78.22,75.45,18,14,95.0,85.6,Good,3.46
+Tower A - Floor 4 (Day 95),Mumbai High-Tech Zone,Rajesh Sharma,79.05,76.35,22,18,82.5,100.0,Good,3.37
+Tower A - Floor 4 (Day 96),Mumbai High-Tech Zone,Rajesh Sharma,79.89,77.22,20,16,95.0,71.6,Good,3.34
+Tower A - Floor 4 (Day 97),Mumbai High-Tech Zone,Rajesh Sharma,80.72,77.97,12,10,82.5,94.7,Fair,3.44
+Tower A - Floor 4 (Day 98),Mumbai High-Tech Zone,Rajesh Sharma,81.55,78.71,10,8,82.5,61.8,Fair,3.55
+Tower A - Floor 4 (Day 99),Mumbai High-Tech Zone,Rajesh Sharma,82.39,79.53,24,19,95.0,79.1,Good,3.57
+Tower A - Floor 4 (Day 100),Mumbai High-Tech Zone,Rajesh Sharma,83.21,80.3,11,9,70.0,70.5,Good,3.64
+Tower A - Floor 4 (Day 101),Mumbai High-Tech Zone,Rajesh Sharma,84.05,81.09,12,10,95.0,69.0,Good,3.7
+Tower A - Floor 4 (Day 102),Mumbai High-Tech Zone,Rajesh Sharma,84.88,81.94,11,9,70.0,100.0,Good,3.67
+Tower A - Floor 4 (Day 103),Mumbai High-Tech Zone,Rajesh Sharma,85.7,82.72,19,15,82.5,68.6,Good,3.73
+Tower A - Floor 4 (Day 104),Mumbai High-Tech Zone,Rajesh Sharma,86.53,83.4,18,14,82.5,83.9,Fair,3.91
+Tower A - Floor 4 (Day 105),Mumbai High-Tech Zone,Rajesh Sharma,87.38,84.33,10,8,57.5,70.0,Good,3.81
+Tower A - Floor 4 (Day 106),Mumbai High-Tech Zone,Rajesh Sharma,88.21,85.08,16,13,82.5,90.2,Good,3.91
+Tower A - Floor 4 (Day 107),Mumbai High-Tech Zone,Rajesh Sharma,89.04,85.96,14,11,95.0,61.4,Good,3.85
+Tower A - Floor 4 (Day 108),Mumbai High-Tech Zone,Rajesh Sharma,89.87,86.62,14,11,57.5,85.7,Fair,4.06
+Tower A - Floor 4 (Day 109),Mumbai High-Tech Zone,Rajesh Sharma,90.7,87.36,19,15,70.0,100.0,Fair,4.17
+Tower A - Floor 4 (Day 110),Mumbai High-Tech Zone,Rajesh Sharma,91.53,88.24,20,16,95.0,96.2,Good,4.11
+Tower A - Floor 4 (Day 111),Mumbai High-Tech Zone,Rajesh Sharma,92.36,88.94,21,17,70.0,85.9,Good,4.27
+Tower A - Floor 4 (Day 112),Mumbai High-Tech Zone,Rajesh Sharma,93.19,89.74,24,19,57.5,68.8,Good,4.31
+Tower A - Floor 4 (Day 113),Mumbai High-Tech Zone,Rajesh Sharma,94.02,90.59,10,8,82.5,95.1,Good,4.29
+Tower A - Floor 4 (Day 114),Mumbai High-Tech Zone,Rajesh Sharma,94.86,91.44,12,10,57.5,100.0,Good,4.27
+Tower A - Floor 4 (Day 115),Mumbai High-Tech Zone,Rajesh Sharma,95.69,92.31,18,14,70.0,69.8,Good,4.23
+Tower A - Floor 4 (Day 116),Mumbai High-Tech Zone,Rajesh Sharma,96.53,93.09,15,12,57.5,78.8,Good,4.3
+Tower A - Floor 4 (Day 117),Mumbai High-Tech Zone,Rajesh Sharma,97.36,93.91,20,16,70.0,84.5,Good,4.31
+Tower A - Floor 4 (Day 118),Mumbai High-Tech Zone,Rajesh Sharma,98.18,94.71,18,14,95.0,84.8,Good,4.34
+Tower A - Floor 4 (Day 119),Mumbai High-Tech Zone,Rajesh Sharma,99.03,95.53,11,9,95.0,79.8,Good,4.37
+Tower A - Floor 4 (Day 120),Mumbai High-Tech Zone,Rajesh Sharma,99.85,96.26,15,12,57.5,82.2,Fair,4.49
+Tower A - Floor 5 (Day 1),Mumbai High-Tech Zone,Rajesh Sharma,0.84,0.84,10,8,95.0,82.0,Good,0.0
+Tower A - Floor 5 (Day 2),Mumbai High-Tech Zone,Rajesh Sharma,1.67,1.65,16,13,70.0,71.0,Good,0.02
+Tower A - Floor 5 (Day 3),Mumbai High-Tech Zone,Rajesh Sharma,2.49,2.42,12,10,57.5,98.4,Good,0.09
+Tower A - Floor 5 (Day 4),Mumbai High-Tech Zone,Rajesh Sharma,3.32,3.26,21,17,70.0,83.8,Good,0.08
+Tower A - Floor 5 (Day 5),Mumbai High-Tech Zone,Rajesh Sharma,4.16,4.08,14,11,70.0,52.8,Good,0.1
+Tower A - Floor 5 (Day 6),Mumbai High-Tech Zone,Rajesh Sharma,5.0,4.94,22,18,57.5,90.6,Good,0.07
+Tower A - Floor 5 (Day 7),Mumbai High-Tech Zone,Rajesh Sharma,5.83,5.73,10,8,95.0,95.5,Good,0.13
+Tower A - Floor 5 (Day 8),Mumbai High-Tech Zone,Rajesh Sharma,6.67,6.57,20,16,70.0,73.7,Good,0.12
+Tower A - Floor 5 (Day 9),Mumbai High-Tech Zone,Rajesh Sharma,7.49,7.41,18,14,70.0,91.4,Good,0.1
+Tower A - Floor 5 (Day 10),Mumbai High-Tech Zone,Rajesh Sharma,8.33,8.25,12,10,57.5,65.9,Good,0.1
+Tower A - Floor 5 (Day 11),Mumbai High-Tech Zone,Rajesh Sharma,9.16,9.09,19,15,95.0,68.3,Good,0.09
+Tower A - Floor 5 (Day 12),Mumbai High-Tech Zone,Rajesh Sharma,9.99,9.84,24,19,82.5,93.4,Fair,0.19
+Tower A - Floor 5 (Day 13),Mumbai High-Tech Zone,Rajesh Sharma,10.82,10.53,18,14,57.5,81.5,Fair,0.36
+Tower A - Floor 5 (Day 14),Mumbai High-Tech Zone,Rajesh Sharma,11.65,11.32,22,18,70.0,99.1,Good,0.41
+Tower A - Floor 5 (Day 15),Mumbai High-Tech Zone,Rajesh Sharma,12.48,11.96,21,17,82.5,84.0,Fair,0.65
+Tower A - Floor 5 (Day 16),Mumbai High-Tech Zone,Rajesh Sharma,13.32,12.9,24,19,82.5,86.0,Good,0.52
+Tower A - Floor 5 (Day 17),Mumbai High-Tech Zone,Rajesh Sharma,14.15,13.68,24,19,57.5,67.2,Good,0.59
+Tower A - Floor 5 (Day 18),Mumbai High-Tech Zone,Rajesh Sharma,14.99,14.65,16,13,57.5,76.9,Good,0.42
+Tower A - Floor 5 (Day 19),Mumbai High-Tech Zone,Rajesh Sharma,15.82,15.39,15,12,70.0,96.1,Good,0.54
+Tower A - Floor 5 (Day 20),Mumbai High-Tech Zone,Rajesh Sharma,16.65,16.2,22,18,95.0,94.3,Good,0.56
+Tower A - Floor 5 (Day 21),Mumbai High-Tech Zone,Rajesh Sharma,17.47,16.91,24,19,95.0,100.0,Fair,0.7
+Tower A - Floor 5 (Day 22),Mumbai High-Tech Zone,Rajesh Sharma,18.31,17.77,22,18,57.5,81.8,Good,0.68
+Tower A - Floor 5 (Day 23),Mumbai High-Tech Zone,Rajesh Sharma,19.15,18.69,21,17,70.0,73.1,Good,0.57
+Tower A - Floor 5 (Day 24),Mumbai High-Tech Zone,Rajesh Sharma,19.98,19.46,22,18,57.5,75.8,Good,0.65
+Tower A - Floor 5 (Day 25),Mumbai High-Tech Zone,Rajesh Sharma,20.81,20.39,21,17,95.0,88.4,Good,0.53
+Tower A - Floor 5 (Day 26),Mumbai High-Tech Zone,Rajesh Sharma,21.65,21.21,14,11,95.0,76.5,Good,0.55
+Tower A - Floor 5 (Day 27),Mumbai High-Tech Zone,Rajesh Sharma,22.48,22.01,15,12,70.0,80.4,Good,0.59
+Tower A - Floor 5 (Day 28),Mumbai High-Tech Zone,Rajesh Sharma,23.32,22.88,18,14,95.0,91.6,Good,0.55
+Tower A - Floor 5 (Day 29),Mumbai High-Tech Zone,Rajesh Sharma,24.15,23.66,20,16,57.5,80.8,Good,0.61
+Tower A - Floor 5 (Day 30),Mumbai High-Tech Zone,Rajesh Sharma,24.97,24.39,22,18,70.0,61.3,Good,0.73
+Tower A - Floor 5 (Day 31),Mumbai High-Tech Zone,Rajesh Sharma,25.8,25.1,12,10,95.0,57.8,Fair,0.88
+Tower A - Floor 5 (Day 32),Mumbai High-Tech Zone,Rajesh Sharma,26.63,25.97,10,8,70.0,77.6,Good,0.83
+Tower A - Floor 5 (Day 33),Mumbai High-Tech Zone,Rajesh Sharma,27.47,26.71,11,9,95.0,94.6,Good,0.95
+Tower A - Floor 5 (Day 34),Mumbai High-Tech Zone,Rajesh Sharma,28.3,27.54,20,16,57.5,79.9,Good,0.95
+Tower A - Floor 5 (Day 35),Mumbai High-Tech Zone,Rajesh Sharma,29.14,28.25,19,15,57.5,83.2,Good,1.11
+Tower A - Floor 5 (Day 36),Mumbai High-Tech Zone,Rajesh Sharma,29.96,29.05,24,19,70.0,56.9,Fair,1.14
+Tower A - Floor 5 (Day 37),Mumbai High-Tech Zone,Rajesh Sharma,30.8,29.79,19,15,57.5,85.3,Good,1.26
+Tower A - Floor 5 (Day 38),Mumbai High-Tech Zone,Rajesh Sharma,31.63,30.62,19,15,57.5,66.8,Good,1.26
+Tower A - Floor 5 (Day 39),Mumbai High-Tech Zone,Rajesh Sharma,32.45,31.3,20,16,82.5,70.6,Fair,1.44
+Tower A - Floor 5 (Day 40),Mumbai High-Tech Zone,Rajesh Sharma,33.28,32.06,11,9,57.5,92.6,Fair,1.52
+Tower A - Floor 5 (Day 41),Mumbai High-Tech Zone,Rajesh Sharma,34.11,32.82,11,9,57.5,84.7,Fair,1.61
+Tower A - Floor 5 (Day 42),Mumbai High-Tech Zone,Rajesh Sharma,34.94,33.51,20,16,57.5,79.2,Good,1.79
+Tower A - Floor 5 (Day 43),Mumbai High-Tech Zone,Rajesh Sharma,35.77,34.39,21,17,95.0,86.3,Good,1.73
+Tower A - Floor 5 (Day 44),Mumbai High-Tech Zone,Rajesh Sharma,36.6,35.03,20,16,57.5,74.5,Fair,1.96
+Tower A - Floor 5 (Day 45),Mumbai High-Tech Zone,Rajesh Sharma,37.43,35.77,15,12,57.5,78.4,Good,2.07
+Tower A - Floor 5 (Day 46),Mumbai High-Tech Zone,Rajesh Sharma,38.27,36.58,16,13,57.5,97.7,Good,2.11
+Tower A - Floor 5 (Day 47),Mumbai High-Tech Zone,Rajesh Sharma,39.09,37.29,22,18,82.5,88.4,Good,2.25
+Tower A - Floor 5 (Day 48),Mumbai High-Tech Zone,Rajesh Sharma,39.93,38.14,21,17,70.0,85.0,Good,2.24
+Tower A - Floor 5 (Day 49),Mumbai High-Tech Zone,Rajesh Sharma,40.76,39.01,15,12,57.5,88.2,Good,2.19
+Tower A - Floor 5 (Day 50),Mumbai High-Tech Zone,Rajesh Sharma,41.59,39.83,19,15,70.0,82.6,Good,2.2
+Tower A - Floor 5 (Day 51),Mumbai High-Tech Zone,Rajesh Sharma,42.43,40.71,21,17,82.5,72.7,Good,2.15
+Tower A - Floor 5 (Day 52),Mumbai High-Tech Zone,Rajesh Sharma,43.26,41.47,15,12,82.5,57.3,Good,2.24
+Tower A - Floor 5 (Day 53),Mumbai High-Tech Zone,Rajesh Sharma,44.09,42.35,18,14,95.0,81.5,Good,2.18
+Tower A - Floor 5 (Day 54),Mumbai High-Tech Zone,Rajesh Sharma,44.92,43.17,10,8,82.5,95.1,Good,2.19
+Tower A - Floor 5 (Day 55),Mumbai High-Tech Zone,Rajesh Sharma,45.76,44.01,21,17,57.5,69.3,Good,2.19
+Tower A - Floor 5 (Day 56),Mumbai High-Tech Zone,Rajesh Sharma,46.61,45.04,16,13,57.5,63.3,Good,1.96
+Tower A - Floor 5 (Day 57),Mumbai High-Tech Zone,Rajesh Sharma,47.43,45.77,15,12,82.5,69.6,Fair,2.08
+Tower A - Floor 5 (Day 58),Mumbai High-Tech Zone,Rajesh Sharma,48.26,46.58,20,16,95.0,72.5,Good,2.1
+Tower A - Floor 5 (Day 59),Mumbai High-Tech Zone,Rajesh Sharma,49.1,47.44,19,15,70.0,61.1,Good,2.07
+Tower A - Floor 5 (Day 60),Mumbai High-Tech Zone,Rajesh Sharma,49.92,48.26,11,9,95.0,83.4,Good,2.08
+Tower A - Floor 5 (Day 61),Mumbai High-Tech Zone,Rajesh Sharma,50.76,49.07,24,19,57.5,62.9,Good,2.11
+Tower A - Floor 5 (Day 62),Mumbai High-Tech Zone,Rajesh Sharma,51.59,49.82,16,13,57.5,92.4,Good,2.21
+Tower A - Floor 5 (Day 63),Mumbai High-Tech Zone,Rajesh Sharma,52.42,50.64,11,9,95.0,68.4,Good,2.23
+Tower A - Floor 5 (Day 64),Mumbai High-Tech Zone,Rajesh Sharma,53.26,51.44,14,11,57.5,92.5,Good,2.27
+Tower A - Floor 5 (Day 65),Mumbai High-Tech Zone,Rajesh Sharma,54.09,52.3,12,10,95.0,87.5,Good,2.24
+Tower A - Floor 5 (Day 66),Mumbai High-Tech Zone,Rajesh Sharma,54.92,53.0,21,17,70.0,65.4,Fair,2.4
+Tower A - Floor 5 (Day 67),Mumbai High-Tech Zone,Rajesh Sharma,55.75,53.75,15,12,95.0,78.8,Good,2.5
+Tower A - Floor 5 (Day 68),Mumbai High-Tech Zone,Rajesh Sharma,56.58,54.6,10,8,95.0,100.0,Good,2.47
+Tower A - Floor 5 (Day 69),Mumbai High-Tech Zone,Rajesh Sharma,57.42,55.46,12,10,95.0,81.8,Good,2.45
+Tower A - Floor 5 (Day 70),Mumbai High-Tech Zone,Rajesh Sharma,58.25,56.22,22,18,57.5,77.2,Good,2.54
+Tower A - Floor 5 (Day 71),Mumbai High-Tech Zone,Rajesh Sharma,59.08,56.99,24,19,82.5,97.2,Good,2.61
+Tower A - Floor 5 (Day 72),Mumbai High-Tech Zone,Rajesh Sharma,59.91,57.92,22,18,70.0,84.9,Good,2.49
+Tower A - Floor 5 (Day 73),Mumbai High-Tech Zone,Rajesh Sharma,60.76,58.9,22,18,95.0,52.7,Good,2.32
+Tower A - Floor 5 (Day 74),Mumbai High-Tech Zone,Rajesh Sharma,61.59,59.67,22,18,70.0,64.5,Good,2.4
+Tower A - Floor 5 (Day 75),Mumbai High-Tech Zone,Rajesh Sharma,62.42,60.41,16,13,95.0,100.0,Good,2.51
+Tower A - Floor 5 (Day 76),Mumbai High-Tech Zone,Rajesh Sharma,63.25,61.34,18,14,57.5,66.2,Good,2.39
+Tower A - Floor 5 (Day 77),Mumbai High-Tech Zone,Rajesh Sharma,64.09,62.29,20,16,57.5,50.3,Good,2.25
+Tower A - Floor 5 (Day 78),Mumbai High-Tech Zone,Rajesh Sharma,64.92,63.12,11,9,82.5,81.2,Good,2.25
+Tower A - Floor 5 (Day 79),Mumbai High-Tech Zone,Rajesh Sharma,65.76,64.06,14,11,57.5,57.7,Good,2.13
+Tower A - Floor 5 (Day 80),Mumbai High-Tech Zone,Rajesh Sharma,66.6,64.98,21,17,70.0,90.7,Good,2.02
+Tower A - Floor 5 (Day 81),Mumbai High-Tech Zone,Rajesh Sharma,67.43,65.75,14,11,82.5,80.4,Good,2.1
+Tower A - Floor 5 (Day 82),Mumbai High-Tech Zone,Rajesh Sharma,68.26,66.53,19,15,82.5,82.8,Good,2.16
+Tower A - Floor 5 (Day 83),Mumbai High-Tech Zone,Rajesh Sharma,69.08,67.26,10,8,82.5,52.3,Fair,2.28
+Tower A - Floor 5 (Day 84),Mumbai High-Tech Zone,Rajesh Sharma,69.93,68.13,12,10,95.0,99.6,Good,2.25
+Tower A - Floor 5 (Day 85),Mumbai High-Tech Zone,Rajesh Sharma,70.76,68.95,16,13,57.5,63.1,Good,2.26
+Tower A - Floor 5 (Day 86),Mumbai High-Tech Zone,Rajesh Sharma,71.59,69.62,20,16,57.5,85.6,Fair,2.46
+Tower A - Floor 5 (Day 87),Mumbai High-Tech Zone,Rajesh Sharma,72.42,70.52,10,8,70.0,90.7,Good,2.38
+Tower A - Floor 5 (Day 88),Mumbai High-Tech Zone,Rajesh Sharma,73.25,71.34,22,18,95.0,85.9,Good,2.39
+Tower A - Floor 5 (Day 89),Mumbai High-Tech Zone,Rajesh Sharma,74.09,72.15,24,19,82.5,67.2,Good,2.43
+Tower A - Floor 5 (Day 90),Mumbai High-Tech Zone,Rajesh Sharma,74.92,72.98,14,11,70.0,90.7,Good,2.43
+Tower A - Floor 5 (Day 91),Mumbai High-Tech Zone,Rajesh Sharma,75.75,73.73,24,19,82.5,79.2,Good,2.53
+Tower A - Floor 5 (Day 92),Mumbai High-Tech Zone,Rajesh Sharma,76.58,74.61,16,13,57.5,63.7,Good,2.46
+Tower A - Floor 5 (Day 93),Mumbai High-Tech Zone,Rajesh Sharma,77.42,75.4,24,19,57.5,76.5,Fair,2.52
+Tower A - Floor 5 (Day 94),Mumbai High-Tech Zone,Rajesh Sharma,78.25,76.22,10,8,95.0,78.5,Good,2.54
+Tower A - Floor 5 (Day 95),Mumbai High-Tech Zone,Rajesh Sharma,79.09,77.09,20,16,57.5,75.4,Good,2.5
+Tower A - Floor 5 (Day 96),Mumbai High-Tech Zone,Rajesh Sharma,79.91,77.78,15,12,95.0,86.1,Fair,2.66
+Tower A - Floor 5 (Day 97),Mumbai High-Tech Zone,Rajesh Sharma,80.74,78.58,10,8,57.5,93.8,Good,2.7
+Tower A - Floor 5 (Day 98),Mumbai High-Tech Zone,Rajesh Sharma,81.58,79.48,20,16,70.0,77.4,Good,2.62
+Tower A - Floor 5 (Day 99),Mumbai High-Tech Zone,Rajesh Sharma,82.4,80.13,15,12,82.5,89.7,Good,2.84
+Tower A - Floor 5 (Day 100),Mumbai High-Tech Zone,Rajesh Sharma,83.24,80.94,18,14,95.0,50.0,Good,2.87
+Tower A - Floor 5 (Day 101),Mumbai High-Tech Zone,Rajesh Sharma,84.08,81.88,11,9,70.0,77.6,Good,2.75
+Tower A - Floor 5 (Day 102),Mumbai High-Tech Zone,Rajesh Sharma,84.9,82.67,12,10,70.0,81.4,Good,2.79
+Tower A - Floor 5 (Day 103),Mumbai High-Tech Zone,Rajesh Sharma,85.74,83.45,11,9,57.5,90.7,Good,2.86
+Tower A - Floor 5 (Day 104),Mumbai High-Tech Zone,Rajesh Sharma,86.57,84.2,24,19,95.0,100.0,Good,2.96
+Tower A - Floor 5 (Day 105),Mumbai High-Tech Zone,Rajesh Sharma,87.39,84.97,10,8,70.0,57.0,Good,3.03
+Tower A - Floor 5 (Day 106),Mumbai High-Tech Zone,Rajesh Sharma,88.23,85.84,11,9,70.0,62.3,Good,2.99
+Tower A - Floor 5 (Day 107),Mumbai High-Tech Zone,Rajesh Sharma,89.07,86.61,10,8,57.5,100.0,Good,3.07
+Tower A - Floor 5 (Day 108),Mumbai High-Tech Zone,Rajesh Sharma,89.89,87.35,15,12,70.0,68.9,Fair,3.17
+Tower A - Floor 5 (Day 109),Mumbai High-Tech Zone,Rajesh Sharma,90.73,88.32,10,8,57.5,53.8,Good,3.01
+Tower A - Floor 5 (Day 110),Mumbai High-Tech Zone,Rajesh Sharma,91.57,89.22,21,17,95.0,100.0,Good,2.94
+Tower A - Floor 5 (Day 111),Mumbai High-Tech Zone,Rajesh Sharma,92.39,89.81,19,15,95.0,60.3,Fair,3.23
+Tower A - Floor 5 (Day 112),Mumbai High-Tech Zone,Rajesh Sharma,93.22,90.51,20,16,82.5,50.0,Fair,3.39
+Tower A - Floor 5 (Day 113),Mumbai High-Tech Zone,Rajesh Sharma,94.05,91.25,12,10,82.5,99.9,Good,3.5
+Tower A - Floor 5 (Day 114),Mumbai High-Tech Zone,Rajesh Sharma,94.88,91.96,19,15,95.0,67.0,Fair,3.65
+Tower A - Floor 5 (Day 115),Mumbai High-Tech Zone,Rajesh Sharma,95.71,92.74,11,9,70.0,93.0,Good,3.71
+Tower A - Floor 5 (Day 116),Mumbai High-Tech Zone,Rajesh Sharma,96.55,93.57,19,15,82.5,85.5,Good,3.72
+Tower A - Floor 5 (Day 117),Mumbai High-Tech Zone,Rajesh Sharma,97.38,94.36,22,18,95.0,73.1,Fair,3.77
+Tower A - Floor 5 (Day 118),Mumbai High-Tech Zone,Rajesh Sharma,98.2,95.1,11,9,57.5,95.3,Good,3.88
+Tower A - Floor 5 (Day 119),Mumbai High-Tech Zone,Rajesh Sharma,99.04,95.98,21,17,57.5,79.0,Good,3.83
+Tower A - Floor 5 (Day 120),Mumbai High-Tech Zone,Rajesh Sharma,99.86,96.63,22,18,82.5,72.6,Fair,4.04
+Tower B - Floor 1 (Day 1),Bengaluru Outer Ring Road,Ananya Sen,0.85,0.85,21,17,57.5,79.5,Good,0.0
+Tower B - Floor 1 (Day 2),Bengaluru Outer Ring Road,Ananya Sen,1.74,1.74,16,13,70.0,94.6,Good,0.0
+Tower B - Floor 1 (Day 3),Bengaluru Outer Ring Road,Ananya Sen,2.64,2.64,22,18,70.0,73.8,Good,0.0
+Tower B - Floor 1 (Day 4),Bengaluru Outer Ring Road,Ananya Sen,3.5,3.5,24,19,70.0,72.3,Good,0.0
+Tower B - Floor 1 (Day 5),Bengaluru Outer Ring Road,Ananya Sen,4.29,4.29,11,9,95.0,69.2,Good,0.0
+Tower B - Floor 1 (Day 6),Bengaluru Outer Ring Road,Ananya Sen,5.18,5.18,16,13,57.5,63.1,Good,0.0
+Tower B - Floor 1 (Day 7),Bengaluru Outer Ring Road,Ananya Sen,6.04,6.04,10,8,70.0,73.0,Good,0.0
+Tower B - Floor 1 (Day 8),Bengaluru Outer Ring Road,Ananya Sen,6.78,6.78,16,13,70.0,61.3,Good,0.0
+Tower B - Floor 1 (Day 9),Bengaluru Outer Ring Road,Ananya Sen,7.57,7.57,18,14,82.5,78.0,Good,0.0
+Tower B - Floor 1 (Day 10),Bengaluru Outer Ring Road,Ananya Sen,8.44,8.44,19,15,57.5,86.8,Good,0.0
+Tower B - Floor 1 (Day 11),Bengaluru Outer Ring Road,Ananya Sen,9.19,9.19,15,12,95.0,81.8,Good,0.0
+Tower B - Floor 1 (Day 12),Bengaluru Outer Ring Road,Ananya Sen,10.1,10.1,19,15,70.0,82.4,Good,0.0
+Tower B - Floor 1 (Day 13),Bengaluru Outer Ring Road,Ananya Sen,11.01,11.01,11,9,70.0,78.7,Good,0.0
+Tower B - Floor 1 (Day 14),Bengaluru Outer Ring Road,Ananya Sen,11.79,11.79,21,17,82.5,100.0,Good,0.0
+Tower B - Floor 1 (Day 15),Bengaluru Outer Ring Road,Ananya Sen,12.69,12.69,10,8,82.5,54.8,Good,0.0
+Tower B - Floor 1 (Day 16),Bengaluru Outer Ring Road,Ananya Sen,13.44,13.44,12,10,70.0,68.6,Good,0.0
+Tower B - Floor 1 (Day 17),Bengaluru Outer Ring Road,Ananya Sen,14.16,14.05,14,11,95.0,76.2,Fair,0.14
+Tower B - Floor 1 (Day 18),Bengaluru Outer Ring Road,Ananya Sen,14.99,14.78,12,10,57.5,79.7,Good,0.26
+Tower B - Floor 1 (Day 19),Bengaluru Outer Ring Road,Ananya Sen,15.82,15.59,22,18,70.0,94.7,Good,0.29
+Tower B - Floor 1 (Day 20),Bengaluru Outer Ring Road,Ananya Sen,16.66,16.36,11,9,82.5,80.7,Fair,0.37
+Tower B - Floor 1 (Day 21),Bengaluru Outer Ring Road,Ananya Sen,17.48,17.1,24,19,70.0,90.7,Fair,0.48
+Tower B - Floor 1 (Day 22),Bengaluru Outer Ring Road,Ananya Sen,18.32,17.94,11,9,82.5,79.1,Good,0.48
+Tower B - Floor 1 (Day 23),Bengaluru Outer Ring Road,Ananya Sen,19.15,18.72,15,12,82.5,60.2,Good,0.54
+Tower B - Floor 1 (Day 24),Bengaluru Outer Ring Road,Ananya Sen,19.98,19.52,18,14,95.0,74.9,Good,0.58
+Tower B - Floor 1 (Day 25),Bengaluru Outer Ring Road,Ananya Sen,20.81,20.24,16,13,70.0,100.0,Fair,0.71
+Tower B - Floor 1 (Day 26),Bengaluru Outer Ring Road,Ananya Sen,21.63,20.92,10,8,82.5,68.9,Fair,0.89
+Tower B - Floor 1 (Day 27),Bengaluru Outer Ring Road,Ananya Sen,22.48,21.84,16,13,95.0,92.6,Good,0.8
+Tower B - Floor 1 (Day 28),Bengaluru Outer Ring Road,Ananya Sen,23.31,22.69,11,9,95.0,87.8,Good,0.77
+Tower B - Floor 1 (Day 29),Bengaluru Outer Ring Road,Ananya Sen,24.15,23.54,16,13,95.0,87.2,Good,0.76
+Tower B - Floor 1 (Day 30),Bengaluru Outer Ring Road,Ananya Sen,24.98,24.42,18,14,95.0,96.6,Good,0.7
+Tower B - Floor 1 (Day 31),Bengaluru Outer Ring Road,Ananya Sen,25.81,25.31,22,18,82.5,70.6,Good,0.63
+Tower B - Floor 1 (Day 32),Bengaluru Outer Ring Road,Ananya Sen,26.64,26.1,12,10,82.5,68.4,Good,0.68
+Tower B - Floor 1 (Day 33),Bengaluru Outer Ring Road,Ananya Sen,27.47,26.91,18,14,57.5,82.1,Good,0.7
+Tower B - Floor 1 (Day 34),Bengaluru Outer Ring Road,Ananya Sen,28.31,27.69,15,12,82.5,82.2,Good,0.77
+Tower B - Floor 1 (Day 35),Bengaluru Outer Ring Road,Ananya Sen,29.14,28.48,22,18,70.0,75.9,Good,0.83
+Tower B - Floor 1 (Day 36),Bengaluru Outer Ring Road,Ananya Sen,29.97,29.31,19,15,70.0,100.0,Good,0.83
+Tower B - Floor 1 (Day 37),Bengaluru Outer Ring Road,Ananya Sen,30.81,30.11,24,19,95.0,50.0,Good,0.87
+Tower B - Floor 1 (Day 38),Bengaluru Outer Ring Road,Ananya Sen,31.64,31.02,14,11,57.5,50.0,Good,0.78
+Tower B - Floor 1 (Day 39),Bengaluru Outer Ring Road,Ananya Sen,32.47,31.62,14,11,82.5,92.0,Fair,1.06
+Tower B - Floor 1 (Day 40),Bengaluru Outer Ring Road,Ananya Sen,33.3,32.44,24,19,70.0,100.0,Good,1.07
+Tower B - Floor 1 (Day 41),Bengaluru Outer Ring Road,Ananya Sen,34.13,33.17,19,15,82.5,98.0,Fair,1.2
+Tower B - Floor 1 (Day 42),Bengaluru Outer Ring Road,Ananya Sen,34.96,34.0,21,17,57.5,79.0,Good,1.2
+Tower B - Floor 1 (Day 43),Bengaluru Outer Ring Road,Ananya Sen,35.79,34.84,20,16,95.0,71.5,Good,1.19
+Tower B - Floor 1 (Day 44),Bengaluru Outer Ring Road,Ananya Sen,36.63,35.61,20,16,95.0,71.9,Good,1.27
+Tower B - Floor 1 (Day 45),Bengaluru Outer Ring Road,Ananya Sen,37.46,36.42,24,19,95.0,83.0,Good,1.3
+Tower B - Floor 1 (Day 46),Bengaluru Outer Ring Road,Ananya Sen,38.28,37.14,18,14,95.0,76.1,Fair,1.43
+Tower B - Floor 1 (Day 47),Bengaluru Outer Ring Road,Ananya Sen,39.12,38.05,10,8,57.5,78.3,Good,1.34
+Tower B - Floor 1 (Day 48),Bengaluru Outer Ring Road,Ananya Sen,39.95,38.88,16,13,95.0,93.6,Good,1.34
+Tower B - Floor 1 (Day 49),Bengaluru Outer Ring Road,Ananya Sen,40.78,39.71,22,18,70.0,62.4,Good,1.34
+Tower B - Floor 1 (Day 50),Bengaluru Outer Ring Road,Ananya Sen,41.63,40.63,16,13,70.0,53.8,Good,1.25
+Tower B - Floor 1 (Day 51),Bengaluru Outer Ring Road,Ananya Sen,42.46,41.32,20,16,70.0,95.5,Fair,1.42
+Tower B - Floor 1 (Day 52),Bengaluru Outer Ring Road,Ananya Sen,43.29,42.2,22,18,82.5,69.3,Good,1.36
+Tower B - Floor 1 (Day 53),Bengaluru Outer Ring Road,Ananya Sen,44.12,43.05,20,16,82.5,100.0,Good,1.34
+Tower B - Floor 1 (Day 54),Bengaluru Outer Ring Road,Ananya Sen,44.96,43.91,14,11,95.0,72.5,Good,1.31
+Tower B - Floor 1 (Day 55),Bengaluru Outer Ring Road,Ananya Sen,45.78,44.68,10,8,95.0,86.1,Good,1.38
+Tower B - Floor 1 (Day 56),Bengaluru Outer Ring Road,Ananya Sen,46.62,45.47,21,17,82.5,67.2,Good,1.44
+Tower B - Floor 1 (Day 57),Bengaluru Outer Ring Road,Ananya Sen,47.45,46.15,18,14,70.0,63.9,Fair,1.62
+Tower B - Floor 1 (Day 58),Bengaluru Outer Ring Road,Ananya Sen,48.29,47.08,11,9,57.5,71.9,Good,1.51
+Tower B - Floor 1 (Day 59),Bengaluru Outer Ring Road,Ananya Sen,49.12,47.91,20,16,95.0,92.4,Good,1.51
+Tower B - Floor 1 (Day 60),Bengaluru Outer Ring Road,Ananya Sen,49.95,48.71,14,11,57.5,70.4,Good,1.55
+Tower B - Floor 1 (Day 61),Bengaluru Outer Ring Road,Ananya Sen,50.78,49.51,22,18,70.0,78.4,Good,1.59
+Tower B - Floor 1 (Day 62),Bengaluru Outer Ring Road,Ananya Sen,51.62,50.36,20,16,95.0,100.0,Good,1.57
+Tower B - Floor 1 (Day 63),Bengaluru Outer Ring Road,Ananya Sen,52.45,51.15,19,15,70.0,74.8,Good,1.62
+Tower B - Floor 1 (Day 64),Bengaluru Outer Ring Road,Ananya Sen,53.28,52.03,15,12,57.5,97.2,Good,1.56
+Tower B - Floor 1 (Day 65),Bengaluru Outer Ring Road,Ananya Sen,54.12,52.82,16,13,57.5,64.7,Good,1.62
+Tower B - Floor 1 (Day 66),Bengaluru Outer Ring Road,Ananya Sen,54.95,53.7,22,18,95.0,81.9,Good,1.56
+Tower B - Floor 1 (Day 67),Bengaluru Outer Ring Road,Ananya Sen,55.78,54.59,18,14,95.0,85.2,Good,1.49
+Tower B - Floor 1 (Day 68),Bengaluru Outer Ring Road,Ananya Sen,56.6,55.21,15,12,82.5,97.5,Fair,1.74
+Tower B - Floor 1 (Day 69),Bengaluru Outer Ring Road,Ananya Sen,57.44,56.14,14,11,70.0,70.8,Good,1.63
+Tower B - Floor 1 (Day 70),Bengaluru Outer Ring Road,Ananya Sen,58.28,56.95,24,19,82.5,93.1,Good,1.66
+Tower B - Floor 1 (Day 71),Bengaluru Outer Ring Road,Ananya Sen,59.1,57.71,11,9,95.0,85.6,Good,1.74
+Tower B - Floor 1 (Day 72),Bengaluru Outer Ring Road,Ananya Sen,59.95,58.57,20,16,82.5,79.3,Good,1.72
+Tower B - Floor 1 (Day 73),Bengaluru Outer Ring Road,Ananya Sen,60.78,59.36,21,17,57.5,86.1,Good,1.77
+Tower B - Floor 1 (Day 74),Bengaluru Outer Ring Road,Ananya Sen,61.61,60.05,22,18,95.0,70.9,Fair,1.95
+Tower B - Floor 1 (Day 75),Bengaluru Outer Ring Road,Ananya Sen,62.43,60.74,24,19,70.0,99.9,Fair,2.11
+Tower B - Floor 1 (Day 76),Bengaluru Outer Ring Road,Ananya Sen,63.27,61.61,18,14,95.0,67.5,Good,2.07
+Tower B - Floor 1 (Day 77),Bengaluru Outer Ring Road,Ananya Sen,64.1,62.38,12,10,70.0,75.7,Good,2.15
+Tower B - Floor 1 (Day 78),Bengaluru Outer Ring Road,Ananya Sen,64.93,63.21,21,17,70.0,59.6,Good,2.15
+Tower B - Floor 1 (Day 79),Bengaluru Outer Ring Road,Ananya Sen,65.77,63.99,15,12,95.0,100.0,Fair,2.22
+Tower B - Floor 1 (Day 80),Bengaluru Outer Ring Road,Ananya Sen,66.59,64.65,14,11,82.5,85.7,Fair,2.42
+Tower B - Floor 1 (Day 81),Bengaluru Outer Ring Road,Ananya Sen,67.42,65.51,19,15,82.5,97.0,Good,2.39
+Tower B - Floor 1 (Day 82),Bengaluru Outer Ring Road,Ananya Sen,68.25,66.25,15,12,70.0,65.4,Fair,2.5
+Tower B - Floor 1 (Day 83),Bengaluru Outer Ring Road,Ananya Sen,69.08,67.06,15,12,57.5,87.3,Good,2.53
+Tower B - Floor 1 (Day 84),Bengaluru Outer Ring Road,Ananya Sen,69.91,67.79,18,14,70.0,83.4,Fair,2.65
+Tower B - Floor 1 (Day 85),Bengaluru Outer Ring Road,Ananya Sen,70.74,68.58,16,13,95.0,65.5,Good,2.7
+Tower B - Floor 1 (Day 86),Bengaluru Outer Ring Road,Ananya Sen,71.57,69.46,11,9,82.5,79.3,Good,2.64
+Tower B - Floor 1 (Day 87),Bengaluru Outer Ring Road,Ananya Sen,72.4,70.17,16,13,95.0,97.4,Good,2.79
+Tower B - Floor 1 (Day 88),Bengaluru Outer Ring Road,Ananya Sen,73.24,70.94,15,12,82.5,65.7,Fair,2.87
+Tower B - Floor 1 (Day 89),Bengaluru Outer Ring Road,Ananya Sen,74.07,71.79,19,15,70.0,87.2,Good,2.85
+Tower B - Floor 1 (Day 90),Bengaluru Outer Ring Road,Ananya Sen,74.9,72.48,16,13,82.5,68.5,Fair,3.02
+Tower B - Floor 1 (Day 91),Bengaluru Outer Ring Road,Ananya Sen,75.73,73.28,16,13,57.5,69.3,Good,3.06
+Tower B - Floor 1 (Day 92),Bengaluru Outer Ring Road,Ananya Sen,76.56,74.13,18,14,57.5,89.2,Good,3.04
+Tower B - Floor 1 (Day 93),Bengaluru Outer Ring Road,Ananya Sen,77.4,74.94,16,13,70.0,81.6,Fair,3.08
+Tower B - Floor 1 (Day 94),Bengaluru Outer Ring Road,Ananya Sen,78.22,75.67,18,14,95.0,78.5,Fair,3.19
+Tower B - Floor 1 (Day 95),Bengaluru Outer Ring Road,Ananya Sen,79.06,76.53,24,19,82.5,92.3,Good,3.16
+Tower B - Floor 1 (Day 96),Bengaluru Outer Ring Road,Ananya Sen,79.9,77.38,24,19,95.0,71.4,Good,3.15
+Tower B - Floor 1 (Day 97),Bengaluru Outer Ring Road,Ananya Sen,80.73,78.2,10,8,82.5,86.1,Good,3.16
+Tower B - Floor 1 (Day 98),Bengaluru Outer Ring Road,Ananya Sen,81.56,78.87,14,11,95.0,99.7,Fair,3.36
+Tower B - Floor 1 (Day 99),Bengaluru Outer Ring Road,Ananya Sen,82.39,79.7,14,11,57.5,100.0,Good,3.36
+Tower B - Floor 1 (Day 100),Bengaluru Outer Ring Road,Ananya Sen,83.21,80.32,22,18,82.5,67.9,Fair,3.61
+Tower B - Floor 1 (Day 101),Bengaluru Outer Ring Road,Ananya Sen,84.04,81.12,19,15,95.0,50.0,Good,3.65
+Tower B - Floor 1 (Day 102),Bengaluru Outer Ring Road,Ananya Sen,84.88,81.94,16,13,70.0,83.0,Good,3.67
+Tower B - Floor 1 (Day 103),Bengaluru Outer Ring Road,Ananya Sen,85.71,82.79,22,18,70.0,85.1,Good,3.65
+Tower B - Floor 1 (Day 104),Bengaluru Outer Ring Road,Ananya Sen,86.54,83.6,16,13,95.0,70.8,Good,3.68
+Tower B - Floor 1 (Day 105),Bengaluru Outer Ring Road,Ananya Sen,87.38,84.47,21,17,95.0,100.0,Good,3.64
+Tower B - Floor 1 (Day 106),Bengaluru Outer Ring Road,Ananya Sen,88.22,85.36,14,11,82.5,97.6,Good,3.57
+Tower B - Floor 1 (Day 107),Bengaluru Outer Ring Road,Ananya Sen,89.04,86.13,16,13,95.0,88.8,Good,3.64
+Tower B - Floor 1 (Day 108),Bengaluru Outer Ring Road,Ananya Sen,89.89,87.11,21,17,82.5,82.6,Good,3.47
+Tower B - Floor 1 (Day 109),Bengaluru Outer Ring Road,Ananya Sen,90.72,87.9,11,9,57.5,100.0,Good,3.52
+Tower B - Floor 1 (Day 110),Bengaluru Outer Ring Road,Ananya Sen,91.55,88.66,18,14,70.0,77.5,Good,3.61
+Tower B - Floor 1 (Day 111),Bengaluru Outer Ring Road,Ananya Sen,92.39,89.57,21,17,70.0,73.5,Good,3.52
+Tower B - Floor 1 (Day 112),Bengaluru Outer Ring Road,Ananya Sen,93.22,90.37,11,9,70.0,75.9,Fair,3.56
+Tower B - Floor 1 (Day 113),Bengaluru Outer Ring Road,Ananya Sen,94.05,91.07,18,14,82.5,76.2,Fair,3.72
+Tower B - Floor 1 (Day 114),Bengaluru Outer Ring Road,Ananya Sen,94.88,91.95,16,13,82.5,61.3,Good,3.66
+Tower B - Floor 1 (Day 115),Bengaluru Outer Ring Road,Ananya Sen,95.72,92.78,12,10,57.5,100.0,Good,3.67
+Tower B - Floor 1 (Day 116),Bengaluru Outer Ring Road,Ananya Sen,96.55,93.61,24,19,95.0,100.0,Good,3.67
+Tower B - Floor 1 (Day 117),Bengaluru Outer Ring Road,Ananya Sen,97.37,94.36,22,18,82.5,58.3,Good,3.76
+Tower B - Floor 1 (Day 118),Bengaluru Outer Ring Road,Ananya Sen,98.21,95.18,10,8,95.0,74.2,Good,3.79
+Tower B - Floor 1 (Day 119),Bengaluru Outer Ring Road,Ananya Sen,99.04,96.01,14,11,95.0,100.0,Good,3.79
+Tower B - Floor 1 (Day 120),Bengaluru Outer Ring Road,Ananya Sen,99.87,96.8,15,12,57.5,69.0,Good,3.84
+Tower B - Floor 2 (Day 1),Bengaluru Outer Ring Road,Ananya Sen,0.83,0.8,21,17,57.5,81.2,Fair,0.04
+Tower B - Floor 2 (Day 2),Bengaluru Outer Ring Road,Ananya Sen,1.67,1.66,14,11,70.0,51.1,Good,0.01
+Tower B - Floor 2 (Day 3),Bengaluru Outer Ring Road,Ananya Sen,2.49,2.29,16,13,95.0,77.1,Fair,0.25
+Tower B - Floor 2 (Day 4),Bengaluru Outer Ring Road,Ananya Sen,3.32,3.05,14,11,57.5,100.0,Good,0.34
+Tower B - Floor 2 (Day 5),Bengaluru Outer Ring Road,Ananya Sen,4.15,3.89,20,16,95.0,55.8,Good,0.33
+Tower B - Floor 2 (Day 6),Bengaluru Outer Ring Road,Ananya Sen,4.99,4.7,22,18,57.5,67.4,Good,0.36
+Tower B - Floor 2 (Day 7),Bengaluru Outer Ring Road,Ananya Sen,5.83,5.61,11,9,57.5,100.0,Good,0.27
+Tower B - Floor 2 (Day 8),Bengaluru Outer Ring Road,Ananya Sen,6.66,6.4,15,12,57.5,65.7,Good,0.32
+Tower B - Floor 2 (Day 9),Bengaluru Outer Ring Road,Ananya Sen,7.49,7.23,11,9,82.5,55.4,Good,0.32
+Tower B - Floor 2 (Day 10),Bengaluru Outer Ring Road,Ananya Sen,8.33,8.21,18,14,57.5,85.2,Good,0.15
+Tower B - Floor 2 (Day 11),Bengaluru Outer Ring Road,Ananya Sen,9.16,8.95,14,11,82.5,81.5,Good,0.26
+Tower B - Floor 2 (Day 12),Bengaluru Outer Ring Road,Ananya Sen,10.0,9.78,24,19,57.5,100.0,Good,0.27
+Tower B - Floor 2 (Day 13),Bengaluru Outer Ring Road,Ananya Sen,10.82,10.52,14,11,95.0,87.0,Fair,0.37
+Tower B - Floor 2 (Day 14),Bengaluru Outer Ring Road,Ananya Sen,11.65,11.35,10,8,57.5,61.0,Good,0.38
+Tower B - Floor 2 (Day 15),Bengaluru Outer Ring Road,Ananya Sen,12.49,12.21,15,12,70.0,62.9,Good,0.35
+Tower B - Floor 2 (Day 16),Bengaluru Outer Ring Road,Ananya Sen,13.31,12.96,24,19,95.0,71.3,Good,0.44
+Tower B - Floor 2 (Day 17),Bengaluru Outer Ring Road,Ananya Sen,14.16,13.88,20,16,70.0,79.7,Good,0.35
+Tower B - Floor 2 (Day 18),Bengaluru Outer Ring Road,Ananya Sen,14.99,14.64,16,13,82.5,79.9,Fair,0.44
+Tower B - Floor 2 (Day 19),Bengaluru Outer Ring Road,Ananya Sen,15.82,15.55,24,19,57.5,53.6,Good,0.34
+Tower B - Floor 2 (Day 20),Bengaluru Outer Ring Road,Ananya Sen,16.65,16.39,19,15,70.0,72.8,Good,0.33
+Tower B - Floor 2 (Day 21),Bengaluru Outer Ring Road,Ananya Sen,17.48,17.12,19,15,70.0,91.2,Good,0.45
+Tower B - Floor 2 (Day 22),Bengaluru Outer Ring Road,Ananya Sen,18.31,18.01,14,11,95.0,83.7,Good,0.38
+Tower B - Floor 2 (Day 23),Bengaluru Outer Ring Road,Ananya Sen,19.15,18.81,22,18,95.0,93.8,Good,0.43
+Tower B - Floor 2 (Day 24),Bengaluru Outer Ring Road,Ananya Sen,19.98,19.64,24,19,95.0,100.0,Good,0.43
+Tower B - Floor 2 (Day 25),Bengaluru Outer Ring Road,Ananya Sen,20.82,20.46,24,19,57.5,95.9,Good,0.45
+Tower B - Floor 2 (Day 26),Bengaluru Outer Ring Road,Ananya Sen,21.65,21.12,19,15,95.0,99.4,Fair,0.66
+Tower B - Floor 2 (Day 27),Bengaluru Outer Ring Road,Ananya Sen,22.48,21.96,15,12,82.5,84.9,Good,0.65
+Tower B - Floor 2 (Day 28),Bengaluru Outer Ring Road,Ananya Sen,23.31,22.85,20,16,82.5,90.7,Good,0.58
+Tower B - Floor 2 (Day 29),Bengaluru Outer Ring Road,Ananya Sen,24.14,23.63,20,16,95.0,95.9,Good,0.64
+Tower B - Floor 2 (Day 30),Bengaluru Outer Ring Road,Ananya Sen,24.98,24.45,12,10,95.0,72.7,Good,0.66
+Tower B - Floor 2 (Day 31),Bengaluru Outer Ring Road,Ananya Sen,25.81,25.21,15,12,82.5,100.0,Good,0.75
+Tower B - Floor 2 (Day 32),Bengaluru Outer Ring Road,Ananya Sen,26.65,26.12,12,10,57.5,83.7,Good,0.66
+Tower B - Floor 2 (Day 33),Bengaluru Outer Ring Road,Ananya Sen,27.48,27.09,18,14,95.0,67.9,Good,0.49
+Tower B - Floor 2 (Day 34),Bengaluru Outer Ring Road,Ananya Sen,28.31,27.74,16,13,82.5,84.3,Fair,0.71
+Tower B - Floor 2 (Day 35),Bengaluru Outer Ring Road,Ananya Sen,29.14,28.65,12,10,70.0,66.8,Good,0.61
+Tower B - Floor 2 (Day 36),Bengaluru Outer Ring Road,Ananya Sen,29.98,29.64,22,18,70.0,63.8,Good,0.43
+Tower B - Floor 2 (Day 37),Bengaluru Outer Ring Road,Ananya Sen,30.82,30.29,14,11,70.0,97.5,Fair,0.66
+Tower B - Floor 2 (Day 38),Bengaluru Outer Ring Road,Ananya Sen,31.64,31.0,19,15,82.5,89.7,Fair,0.8
+Tower B - Floor 2 (Day 39),Bengaluru Outer Ring Road,Ananya Sen,32.47,31.65,24,19,70.0,78.8,Fair,1.02
+Tower B - Floor 2 (Day 40),Bengaluru Outer Ring Road,Ananya Sen,33.31,32.57,16,13,95.0,79.8,Good,0.92
+Tower B - Floor 2 (Day 41),Bengaluru Outer Ring Road,Ananya Sen,34.14,33.28,24,19,70.0,86.9,Good,1.07
+Tower B - Floor 2 (Day 42),Bengaluru Outer Ring Road,Ananya Sen,34.96,34.17,20,16,70.0,96.8,Good,0.99
+Tower B - Floor 2 (Day 43),Bengaluru Outer Ring Road,Ananya Sen,35.8,34.9,24,19,57.5,83.3,Fair,1.12
+Tower B - Floor 2 (Day 44),Bengaluru Outer Ring Road,Ananya Sen,36.63,35.73,16,13,70.0,56.6,Good,1.12
+Tower B - Floor 2 (Day 45),Bengaluru Outer Ring Road,Ananya Sen,37.47,36.53,18,14,57.5,94.6,Good,1.17
+Tower B - Floor 2 (Day 46),Bengaluru Outer Ring Road,Ananya Sen,38.29,37.31,11,9,70.0,65.3,Good,1.23
+Tower B - Floor 2 (Day 47),Bengaluru Outer Ring Road,Ananya Sen,39.13,38.08,15,12,95.0,82.1,Good,1.31
+Tower B - Floor 2 (Day 48),Bengaluru Outer Ring Road,Ananya Sen,39.96,38.96,18,14,70.0,81.3,Good,1.25
+Tower B - Floor 2 (Day 49),Bengaluru Outer Ring Road,Ananya Sen,40.79,39.85,19,15,82.5,67.9,Good,1.18
+Tower B - Floor 2 (Day 50),Bengaluru Outer Ring Road,Ananya Sen,41.63,40.69,11,9,95.0,65.4,Good,1.17
+Tower B - Floor 2 (Day 51),Bengaluru Outer Ring Road,Ananya Sen,42.46,41.43,22,18,82.5,82.0,Fair,1.29
+Tower B - Floor 2 (Day 52),Bengaluru Outer Ring Road,Ananya Sen,43.3,42.36,14,11,70.0,95.2,Good,1.17
+Tower B - Floor 2 (Day 53),Bengaluru Outer Ring Road,Ananya Sen,44.13,43.13,14,11,70.0,50.0,Good,1.25
+Tower B - Floor 2 (Day 54),Bengaluru Outer Ring Road,Ananya Sen,44.95,43.85,24,19,95.0,50.0,Good,1.38
+Tower B - Floor 2 (Day 55),Bengaluru Outer Ring Road,Ananya Sen,45.78,44.52,15,12,70.0,87.5,Fair,1.57
+Tower B - Floor 2 (Day 56),Bengaluru Outer Ring Road,Ananya Sen,46.62,45.33,11,9,95.0,55.3,Good,1.61
+Tower B - Floor 2 (Day 57),Bengaluru Outer Ring Road,Ananya Sen,47.43,46.01,22,18,70.0,93.0,Fair,1.78
+Tower B - Floor 2 (Day 58),Bengaluru Outer Ring Road,Ananya Sen,48.28,46.88,22,18,95.0,83.8,Good,1.75
+Tower B - Floor 2 (Day 59),Bengaluru Outer Ring Road,Ananya Sen,49.11,47.69,19,15,70.0,55.0,Good,1.77
+Tower B - Floor 2 (Day 60),Bengaluru Outer Ring Road,Ananya Sen,49.94,48.52,22,18,95.0,77.8,Good,1.77
+Tower B - Floor 2 (Day 61),Bengaluru Outer Ring Road,Ananya Sen,50.77,49.26,12,10,82.5,90.2,Fair,1.89
+Tower B - Floor 2 (Day 62),Bengaluru Outer Ring Road,Ananya Sen,51.6,50.13,15,12,95.0,67.6,Good,1.84
+Tower B - Floor 2 (Day 63),Bengaluru Outer Ring Road,Ananya Sen,52.44,50.93,22,18,82.5,88.2,Good,1.89
+Tower B - Floor 2 (Day 64),Bengaluru Outer Ring Road,Ananya Sen,53.27,51.75,16,13,57.5,73.5,Good,1.9
+Tower B - Floor 2 (Day 65),Bengaluru Outer Ring Road,Ananya Sen,54.11,52.6,14,11,82.5,64.9,Good,1.89
+Tower B - Floor 2 (Day 66),Bengaluru Outer Ring Road,Ananya Sen,54.94,53.5,15,12,57.5,80.3,Good,1.8
+Tower B - Floor 2 (Day 67),Bengaluru Outer Ring Road,Ananya Sen,55.77,54.3,20,16,70.0,82.0,Good,1.84
+Tower B - Floor 2 (Day 68),Bengaluru Outer Ring Road,Ananya Sen,56.61,55.12,24,19,57.5,88.5,Good,1.86
+Tower B - Floor 2 (Day 69),Bengaluru Outer Ring Road,Ananya Sen,57.44,56.02,20,16,95.0,87.6,Good,1.78
+Tower B - Floor 2 (Day 70),Bengaluru Outer Ring Road,Ananya Sen,58.27,56.71,11,9,82.5,66.4,Good,1.95
+Tower B - Floor 2 (Day 71),Bengaluru Outer Ring Road,Ananya Sen,59.1,57.55,20,16,95.0,89.2,Good,1.94
+Tower B - Floor 2 (Day 72),Bengaluru Outer Ring Road,Ananya Sen,59.94,58.42,19,15,95.0,85.7,Good,1.9
+Tower B - Floor 2 (Day 73),Bengaluru Outer Ring Road,Ananya Sen,60.77,59.16,14,11,70.0,78.2,Good,2.01
+Tower B - Floor 2 (Day 74),Bengaluru Outer Ring Road,Ananya Sen,61.61,60.17,24,19,82.5,82.6,Good,1.8
+Tower B - Floor 2 (Day 75),Bengaluru Outer Ring Road,Ananya Sen,62.43,60.85,22,18,82.5,98.9,Fair,1.98
+Tower B - Floor 2 (Day 76),Bengaluru Outer Ring Road,Ananya Sen,63.26,61.59,12,10,82.5,95.8,Good,2.09
+Tower B - Floor 2 (Day 77),Bengaluru Outer Ring Road,Ananya Sen,64.09,62.25,24,19,82.5,97.6,Fair,2.3
+Tower B - Floor 2 (Day 78),Bengaluru Outer Ring Road,Ananya Sen,64.92,63.11,12,10,95.0,64.9,Good,2.26
+Tower B - Floor 2 (Day 79),Bengaluru Outer Ring Road,Ananya Sen,65.76,63.98,24,19,70.0,100.0,Good,2.22
+Tower B - Floor 2 (Day 80),Bengaluru Outer Ring Road,Ananya Sen,66.59,64.92,21,17,95.0,100.0,Good,2.09
+Tower B - Floor 2 (Day 81),Bengaluru Outer Ring Road,Ananya Sen,67.42,65.56,18,14,82.5,70.6,Fair,2.33
+Tower B - Floor 2 (Day 82),Bengaluru Outer Ring Road,Ananya Sen,68.26,66.35,15,12,57.5,92.6,Good,2.39
+Tower B - Floor 2 (Day 83),Bengaluru Outer Ring Road,Ananya Sen,69.09,67.07,19,15,82.5,80.0,Good,2.52
+Tower B - Floor 2 (Day 84),Bengaluru Outer Ring Road,Ananya Sen,69.91,67.93,20,16,57.5,90.1,Good,2.48
+Tower B - Floor 2 (Day 85),Bengaluru Outer Ring Road,Ananya Sen,70.75,68.73,10,8,82.5,88.2,Good,2.52
+Tower B - Floor 2 (Day 86),Bengaluru Outer Ring Road,Ananya Sen,71.58,69.5,20,16,70.0,75.2,Good,2.6
+Tower B - Floor 2 (Day 87),Bengaluru Outer Ring Road,Ananya Sen,72.41,70.39,11,9,95.0,72.6,Good,2.53
+Tower B - Floor 2 (Day 88),Bengaluru Outer Ring Road,Ananya Sen,73.25,71.36,19,15,57.5,78.6,Good,2.36
+Tower B - Floor 2 (Day 89),Bengaluru Outer Ring Road,Ananya Sen,74.09,72.23,10,8,95.0,58.3,Good,2.33
+Tower B - Floor 2 (Day 90),Bengaluru Outer Ring Road,Ananya Sen,74.92,73.14,16,13,82.5,82.0,Good,2.23
+Tower B - Floor 2 (Day 91),Bengaluru Outer Ring Road,Ananya Sen,75.76,74.1,19,15,82.5,55.9,Good,2.08
+Tower B - Floor 2 (Day 92),Bengaluru Outer Ring Road,Ananya Sen,76.59,74.85,22,18,82.5,60.1,Good,2.18
+Tower B - Floor 2 (Day 93),Bengaluru Outer Ring Road,Ananya Sen,77.43,75.75,24,19,95.0,92.2,Good,2.1
+Tower B - Floor 2 (Day 94),Bengaluru Outer Ring Road,Ananya Sen,78.27,76.57,20,16,70.0,66.5,Good,2.12
+Tower B - Floor 2 (Day 95),Bengaluru Outer Ring Road,Ananya Sen,79.09,77.23,14,11,57.5,62.1,Fair,2.33
+Tower B - Floor 2 (Day 96),Bengaluru Outer Ring Road,Ananya Sen,79.93,78.11,20,16,95.0,60.1,Good,2.27
+Tower B - Floor 2 (Day 97),Bengaluru Outer Ring Road,Ananya Sen,80.77,78.99,22,18,82.5,89.8,Good,2.22
+Tower B - Floor 2 (Day 98),Bengaluru Outer Ring Road,Ananya Sen,81.59,79.8,20,16,95.0,59.4,Good,2.24
+Tower B - Floor 2 (Day 99),Bengaluru Outer Ring Road,Ananya Sen,82.43,80.57,19,15,95.0,52.3,Good,2.32
+Tower B - Floor 2 (Day 100),Bengaluru Outer Ring Road,Ananya Sen,83.25,81.38,11,9,57.5,76.2,Good,2.34
+Tower B - Floor 2 (Day 101),Bengaluru Outer Ring Road,Ananya Sen,84.09,82.27,18,14,70.0,81.5,Good,2.27
+Tower B - Floor 2 (Day 102),Bengaluru Outer Ring Road,Ananya Sen,84.92,82.98,19,15,57.5,52.7,Fair,2.42
+Tower B - Floor 2 (Day 103),Bengaluru Outer Ring Road,Ananya Sen,85.75,83.8,18,14,70.0,85.1,Good,2.44
+Tower B - Floor 2 (Day 104),Bengaluru Outer Ring Road,Ananya Sen,86.58,84.66,12,10,95.0,73.2,Good,2.4
+Tower B - Floor 2 (Day 105),Bengaluru Outer Ring Road,Ananya Sen,87.41,85.31,18,14,82.5,64.7,Fair,2.63
+Tower B - Floor 2 (Day 106),Bengaluru Outer Ring Road,Ananya Sen,88.24,86.22,10,8,70.0,92.2,Good,2.53
+Tower B - Floor 2 (Day 107),Bengaluru Outer Ring Road,Ananya Sen,89.08,87.1,12,10,70.0,81.9,Good,2.47
+Tower B - Floor 2 (Day 108),Bengaluru Outer Ring Road,Ananya Sen,89.92,87.98,14,11,95.0,83.2,Good,2.43
+Tower B - Floor 2 (Day 109),Bengaluru Outer Ring Road,Ananya Sen,90.76,88.91,10,8,57.5,56.8,Good,2.31
+Tower B - Floor 2 (Day 110),Bengaluru Outer Ring Road,Ananya Sen,91.59,89.83,19,15,82.5,73.2,Good,2.2
+Tower B - Floor 2 (Day 111),Bengaluru Outer Ring Road,Ananya Sen,92.42,90.58,18,14,95.0,79.9,Good,2.3
+Tower B - Floor 2 (Day 112),Bengaluru Outer Ring Road,Ananya Sen,93.27,91.53,15,12,57.5,66.9,Good,2.17
+Tower B - Floor 2 (Day 113),Bengaluru Outer Ring Road,Ananya Sen,94.09,92.39,15,12,95.0,83.5,Good,2.13
+Tower B - Floor 2 (Day 114),Bengaluru Outer Ring Road,Ananya Sen,94.93,93.29,10,8,95.0,86.1,Good,2.05
+Tower B - Floor 2 (Day 115),Bengaluru Outer Ring Road,Ananya Sen,95.77,94.19,16,13,82.5,70.6,Good,1.97
+Tower B - Floor 2 (Day 116),Bengaluru Outer Ring Road,Ananya Sen,96.59,94.97,14,11,57.5,69.1,Good,2.03
+Tower B - Floor 2 (Day 117),Bengaluru Outer Ring Road,Ananya Sen,97.42,95.76,24,19,70.0,84.7,Good,2.08
+Tower B - Floor 2 (Day 118),Bengaluru Outer Ring Road,Ananya Sen,98.25,96.46,22,18,70.0,98.9,Fair,2.24
+Tower B - Floor 2 (Day 119),Bengaluru Outer Ring Road,Ananya Sen,99.09,97.19,15,12,95.0,97.3,Good,2.38
+Tower B - Floor 2 (Day 120),Bengaluru Outer Ring Road,Ananya Sen,99.92,98.0,11,9,95.0,66.5,Good,2.4
+Tower B - Floor 3 (Day 1),Bengaluru Outer Ring Road,Ananya Sen,0.83,0.78,10,8,82.5,88.1,Good,0.06
+Tower B - Floor 3 (Day 2),Bengaluru Outer Ring Road,Ananya Sen,1.79,1.79,21,17,57.5,67.8,Good,0.0
+Tower B - Floor 3 (Day 3),Bengaluru Outer Ring Road,Ananya Sen,2.63,2.63,16,13,70.0,79.1,Good,0.0
+Tower B - Floor 3 (Day 4),Bengaluru Outer Ring Road,Ananya Sen,3.45,3.45,10,8,82.5,60.4,Good,0.0
+Tower B - Floor 3 (Day 5),Bengaluru Outer Ring Road,Ananya Sen,4.33,4.33,11,9,82.5,71.3,Good,0.0
+Tower B - Floor 3 (Day 6),Bengaluru Outer Ring Road,Ananya Sen,5.11,5.11,24,19,70.0,81.3,Good,0.0
+Tower B - Floor 3 (Day 7),Bengaluru Outer Ring Road,Ananya Sen,5.83,5.78,21,17,95.0,100.0,Fair,0.06
+Tower B - Floor 3 (Day 8),Bengaluru Outer Ring Road,Ananya Sen,6.66,6.48,18,14,57.5,93.8,Good,0.22
+Tower B - Floor 3 (Day 9),Bengaluru Outer Ring Road,Ananya Sen,7.5,7.28,16,13,82.5,57.7,Good,0.27
+Tower B - Floor 3 (Day 10),Bengaluru Outer Ring Road,Ananya Sen,8.32,8.04,18,14,95.0,74.6,Fair,0.35
+Tower B - Floor 3 (Day 11),Bengaluru Outer Ring Road,Ananya Sen,9.15,8.85,14,11,70.0,76.3,Good,0.38
+Tower B - Floor 3 (Day 12),Bengaluru Outer Ring Road,Ananya Sen,9.99,9.74,21,17,82.5,98.0,Good,0.31
+Tower B - Floor 3 (Day 13),Bengaluru Outer Ring Road,Ananya Sen,10.83,10.59,10,8,70.0,50.0,Good,0.3
+Tower B - Floor 3 (Day 14),Bengaluru Outer Ring Road,Ananya Sen,11.65,11.22,18,14,95.0,89.5,Fair,0.54
+Tower B - Floor 3 (Day 15),Bengaluru Outer Ring Road,Ananya Sen,12.48,11.98,14,11,70.0,100.0,Good,0.62
+Tower B - Floor 3 (Day 16),Bengaluru Outer Ring Road,Ananya Sen,13.32,12.75,18,14,57.5,58.5,Good,0.71
+Tower B - Floor 3 (Day 17),Bengaluru Outer Ring Road,Ananya Sen,14.14,13.59,18,14,82.5,89.2,Good,0.69
+Tower B - Floor 3 (Day 18),Bengaluru Outer Ring Road,Ananya Sen,14.98,14.51,15,12,57.5,54.3,Good,0.59
+Tower B - Floor 3 (Day 19),Bengaluru Outer Ring Road,Ananya Sen,15.81,15.2,16,13,95.0,100.0,Fair,0.76
+Tower B - Floor 3 (Day 20),Bengaluru Outer Ring Road,Ananya Sen,16.64,16.03,22,18,82.5,90.9,Good,0.76
+Tower B - Floor 3 (Day 21),Bengaluru Outer Ring Road,Ananya Sen,17.48,16.9,11,9,70.0,100.0,Good,0.72
+Tower B - Floor 3 (Day 22),Bengaluru Outer Ring Road,Ananya Sen,18.3,17.67,21,17,70.0,83.3,Good,0.79
+Tower B - Floor 3 (Day 23),Bengaluru Outer Ring Road,Ananya Sen,19.14,18.49,20,16,95.0,85.7,Good,0.81
+Tower B - Floor 3 (Day 24),Bengaluru Outer Ring Road,Ananya Sen,19.98,19.28,10,8,82.5,90.4,Good,0.87
+Tower B - Floor 3 (Day 25),Bengaluru Outer Ring Road,Ananya Sen,20.8,20.01,22,18,70.0,74.4,Fair,0.99
+Tower B - Floor 3 (Day 26),Bengaluru Outer Ring Road,Ananya Sen,21.64,20.8,11,9,82.5,88.0,Good,1.05
+Tower B - Floor 3 (Day 27),Bengaluru Outer Ring Road,Ananya Sen,22.47,21.57,21,17,82.5,75.2,Fair,1.12
+Tower B - Floor 3 (Day 28),Bengaluru Outer Ring Road,Ananya Sen,23.3,22.44,18,14,57.5,77.1,Good,1.08
+Tower B - Floor 3 (Day 29),Bengaluru Outer Ring Road,Ananya Sen,24.12,23.09,18,14,70.0,50.0,Fair,1.29
+Tower B - Floor 3 (Day 30),Bengaluru Outer Ring Road,Ananya Sen,24.96,23.9,21,17,82.5,92.8,Good,1.32
+Tower B - Floor 3 (Day 31),Bengaluru Outer Ring Road,Ananya Sen,25.79,24.68,19,15,95.0,82.4,Good,1.39
+Tower B - Floor 3 (Day 32),Bengaluru Outer Ring Road,Ananya Sen,26.62,25.55,22,18,70.0,63.7,Good,1.34
+Tower B - Floor 3 (Day 33),Bengaluru Outer Ring Road,Ananya Sen,27.45,26.41,18,14,57.5,84.8,Good,1.3
+Tower B - Floor 3 (Day 34),Bengaluru Outer Ring Road,Ananya Sen,28.29,27.29,22,18,57.5,66.5,Good,1.25
+Tower B - Floor 3 (Day 35),Bengaluru Outer Ring Road,Ananya Sen,29.12,28.06,19,15,57.5,96.3,Good,1.33
+Tower B - Floor 3 (Day 36),Bengaluru Outer Ring Road,Ananya Sen,29.95,28.89,20,16,95.0,89.9,Good,1.33
+Tower B - Floor 3 (Day 37),Bengaluru Outer Ring Road,Ananya Sen,30.79,29.66,21,17,82.5,91.1,Good,1.41
+Tower B - Floor 3 (Day 38),Bengaluru Outer Ring Road,Ananya Sen,31.62,30.56,11,9,57.5,50.0,Good,1.32
+Tower B - Floor 3 (Day 39),Bengaluru Outer Ring Road,Ananya Sen,32.45,31.29,22,18,95.0,78.0,Good,1.45
+Tower B - Floor 3 (Day 40),Bengaluru Outer Ring Road,Ananya Sen,33.29,32.12,12,10,70.0,82.6,Good,1.46
+Tower B - Floor 3 (Day 41),Bengaluru Outer Ring Road,Ananya Sen,34.12,33.01,15,12,82.5,61.3,Good,1.39
+Tower B - Floor 3 (Day 42),Bengaluru Outer Ring Road,Ananya Sen,34.95,33.88,21,17,82.5,78.1,Good,1.34
+Tower B - Floor 3 (Day 43),Bengaluru Outer Ring Road,Ananya Sen,35.79,34.81,14,11,95.0,97.6,Good,1.23
+Tower B - Floor 3 (Day 44),Bengaluru Outer Ring Road,Ananya Sen,36.62,35.52,18,14,95.0,79.2,Good,1.38
+Tower B - Floor 3 (Day 45),Bengaluru Outer Ring Road,Ananya Sen,37.45,36.35,22,18,70.0,82.1,Good,1.38
+Tower B - Floor 3 (Day 46),Bengaluru Outer Ring Road,Ananya Sen,38.29,37.16,12,10,95.0,71.1,Good,1.41
+Tower B - Floor 3 (Day 47),Bengaluru Outer Ring Road,Ananya Sen,39.11,37.92,10,8,95.0,72.4,Good,1.49
+Tower B - Floor 3 (Day 48),Bengaluru Outer Ring Road,Ananya Sen,39.95,38.75,24,19,95.0,78.9,Good,1.5
+Tower B - Floor 3 (Day 49),Bengaluru Outer Ring Road,Ananya Sen,40.79,39.71,18,14,82.5,100.0,Good,1.35
+Tower B - Floor 3 (Day 50),Bengaluru Outer Ring Road,Ananya Sen,41.63,40.54,14,11,70.0,90.0,Good,1.36
+Tower B - Floor 3 (Day 51),Bengaluru Outer Ring Road,Ananya Sen,42.46,41.4,16,13,57.5,68.2,Good,1.33
+Tower B - Floor 3 (Day 52),Bengaluru Outer Ring Road,Ananya Sen,43.29,42.31,12,10,95.0,64.3,Good,1.23
+Tower B - Floor 3 (Day 53),Bengaluru Outer Ring Road,Ananya Sen,44.12,43.0,15,12,82.5,75.3,Fair,1.4
+Tower B - Floor 3 (Day 54),Bengaluru Outer Ring Road,Ananya Sen,44.95,43.75,21,17,57.5,72.0,Good,1.5
+Tower B - Floor 3 (Day 55),Bengaluru Outer Ring Road,Ananya Sen,45.79,44.63,12,10,57.5,100.0,Good,1.45
+Tower B - Floor 3 (Day 56),Bengaluru Outer Ring Road,Ananya Sen,46.61,45.33,19,15,70.0,72.4,Good,1.6
+Tower B - Floor 3 (Day 57),Bengaluru Outer Ring Road,Ananya Sen,47.45,46.26,18,14,70.0,68.4,Good,1.49
+Tower B - Floor 3 (Day 58),Bengaluru Outer Ring Road,Ananya Sen,48.28,47.1,10,8,57.5,88.2,Good,1.48
+Tower B - Floor 3 (Day 59),Bengaluru Outer Ring Road,Ananya Sen,49.12,47.94,14,11,70.0,100.0,Good,1.48
+Tower B - Floor 3 (Day 60),Bengaluru Outer Ring Road,Ananya Sen,49.96,48.78,11,9,70.0,89.9,Good,1.47
+Tower B - Floor 3 (Day 61),Bengaluru Outer Ring Road,Ananya Sen,50.79,49.65,24,19,57.5,74.0,Good,1.42
+Tower B - Floor 3 (Day 62),Bengaluru Outer Ring Road,Ananya Sen,51.63,50.45,19,15,95.0,84.5,Good,1.47
+Tower B - Floor 3 (Day 63),Bengaluru Outer Ring Road,Ananya Sen,52.45,51.18,16,13,70.0,82.0,Good,1.59
+Tower B - Floor 3 (Day 64),Bengaluru Outer Ring Road,Ananya Sen,53.28,51.96,21,17,70.0,90.5,Good,1.65
+Tower B - Floor 3 (Day 65),Bengaluru Outer Ring Road,Ananya Sen,54.12,52.78,21,17,82.5,74.6,Good,1.67
+Tower B - Floor 3 (Day 66),Bengaluru Outer Ring Road,Ananya Sen,54.94,53.58,19,15,95.0,72.8,Good,1.7
+Tower B - Floor 3 (Day 67),Bengaluru Outer Ring Road,Ananya Sen,55.77,54.38,18,14,95.0,84.8,Good,1.74
+Tower B - Floor 3 (Day 68),Bengaluru Outer Ring Road,Ananya Sen,56.61,55.26,22,18,70.0,96.4,Good,1.69
+Tower B - Floor 3 (Day 69),Bengaluru Outer Ring Road,Ananya Sen,57.45,56.19,22,18,82.5,62.5,Good,1.57
+Tower B - Floor 3 (Day 70),Bengaluru Outer Ring Road,Ananya Sen,58.28,56.97,18,14,95.0,70.2,Good,1.64
+Tower B - Floor 3 (Day 71),Bengaluru Outer Ring Road,Ananya Sen,59.11,57.76,12,10,82.5,95.4,Good,1.69
+Tower B - Floor 3 (Day 72),Bengaluru Outer Ring Road,Ananya Sen,59.94,58.45,24,19,57.5,65.5,Fair,1.86
+Tower B - Floor 3 (Day 73),Bengaluru Outer Ring Road,Ananya Sen,60.78,59.36,21,17,70.0,62.8,Good,1.77
+Tower B - Floor 3 (Day 74),Bengaluru Outer Ring Road,Ananya Sen,61.61,60.2,11,9,57.5,66.5,Good,1.76
+Tower B - Floor 3 (Day 75),Bengaluru Outer Ring Road,Ananya Sen,62.44,61.04,10,8,95.0,82.6,Good,1.75
+Tower B - Floor 3 (Day 76),Bengaluru Outer Ring Road,Ananya Sen,63.26,61.68,21,17,70.0,100.0,Fair,1.98
+Tower B - Floor 3 (Day 77),Bengaluru Outer Ring Road,Ananya Sen,64.1,62.59,22,18,70.0,100.0,Good,1.89
+Tower B - Floor 3 (Day 78),Bengaluru Outer Ring Road,Ananya Sen,64.93,63.3,24,19,70.0,90.9,Fair,2.04
+Tower B - Floor 3 (Day 79),Bengaluru Outer Ring Road,Ananya Sen,65.77,64.2,24,19,95.0,67.9,Good,1.96
+Tower B - Floor 3 (Day 80),Bengaluru Outer Ring Road,Ananya Sen,66.6,65.02,15,12,82.5,83.6,Good,1.98
+Tower B - Floor 3 (Day 81),Bengaluru Outer Ring Road,Ananya Sen,67.43,65.91,21,17,95.0,97.5,Good,1.9
+Tower B - Floor 3 (Day 82),Bengaluru Outer Ring Road,Ananya Sen,68.27,66.65,14,11,57.5,67.4,Good,2.02
+Tower B - Floor 3 (Day 83),Bengaluru Outer Ring Road,Ananya Sen,69.1,67.34,15,12,95.0,80.5,Fair,2.2
+Tower B - Floor 3 (Day 84),Bengaluru Outer Ring Road,Ananya Sen,69.93,68.15,14,11,95.0,100.0,Good,2.22
+Tower B - Floor 3 (Day 85),Bengaluru Outer Ring Road,Ananya Sen,70.75,68.81,24,19,70.0,56.4,Good,2.43
+Tower B - Floor 3 (Day 86),Bengaluru Outer Ring Road,Ananya Sen,71.59,69.53,14,11,70.0,50.9,Fair,2.57
+Tower B - Floor 3 (Day 87),Bengaluru Outer Ring Road,Ananya Sen,72.41,70.23,11,9,57.5,70.0,Fair,2.73
+Tower B - Floor 3 (Day 88),Bengaluru Outer Ring Road,Ananya Sen,73.24,71.0,15,12,57.5,65.0,Good,2.8
+Tower B - Floor 3 (Day 89),Bengaluru Outer Ring Road,Ananya Sen,74.07,71.77,16,13,82.5,71.7,Good,2.88
+Tower B - Floor 3 (Day 90),Bengaluru Outer Ring Road,Ananya Sen,74.91,72.49,11,9,95.0,60.5,Good,3.02
+Tower B - Floor 3 (Day 91),Bengaluru Outer Ring Road,Ananya Sen,75.73,73.25,12,10,70.0,69.8,Good,3.1
+Tower B - Floor 3 (Day 92),Bengaluru Outer Ring Road,Ananya Sen,76.56,74.22,24,19,70.0,88.5,Good,2.93
+Tower B - Floor 3 (Day 93),Bengaluru Outer Ring Road,Ananya Sen,77.41,75.12,10,8,82.5,72.0,Good,2.86
+Tower B - Floor 3 (Day 94),Bengaluru Outer Ring Road,Ananya Sen,78.24,75.97,18,14,70.0,81.2,Good,2.84
+Tower B - Floor 3 (Day 95),Bengaluru Outer Ring Road,Ananya Sen,79.08,76.87,10,8,82.5,73.6,Good,2.76
+Tower B - Floor 3 (Day 96),Bengaluru Outer Ring Road,Ananya Sen,79.91,77.65,19,15,95.0,99.5,Fair,2.82
+Tower B - Floor 3 (Day 97),Bengaluru Outer Ring Road,Ananya Sen,80.74,78.53,24,19,70.0,90.3,Good,2.76
+Tower B - Floor 3 (Day 98),Bengaluru Outer Ring Road,Ananya Sen,81.57,79.23,24,19,70.0,77.4,Fair,2.92
+Tower B - Floor 3 (Day 99),Bengaluru Outer Ring Road,Ananya Sen,82.41,80.11,18,14,95.0,68.1,Good,2.87
+Tower B - Floor 3 (Day 100),Bengaluru Outer Ring Road,Ananya Sen,83.23,80.84,21,17,82.5,58.1,Fair,2.99
+Tower B - Floor 3 (Day 101),Bengaluru Outer Ring Road,Ananya Sen,84.07,81.6,15,12,57.5,87.4,Good,3.09
+Tower B - Floor 3 (Day 102),Bengaluru Outer Ring Road,Ananya Sen,84.9,82.46,14,11,95.0,80.1,Good,3.05
+Tower B - Floor 3 (Day 103),Bengaluru Outer Ring Road,Ananya Sen,85.72,83.09,14,11,82.5,97.5,Fair,3.29
+Tower B - Floor 3 (Day 104),Bengaluru Outer Ring Road,Ananya Sen,86.56,83.92,15,12,70.0,77.4,Good,3.3
+Tower B - Floor 3 (Day 105),Bengaluru Outer Ring Road,Ananya Sen,87.39,84.74,12,10,57.5,94.6,Good,3.31
+Tower B - Floor 3 (Day 106),Bengaluru Outer Ring Road,Ananya Sen,88.21,85.5,19,15,70.0,83.7,Good,3.39
+Tower B - Floor 3 (Day 107),Bengaluru Outer Ring Road,Ananya Sen,89.04,86.22,10,8,57.5,81.3,Good,3.53
+Tower B - Floor 3 (Day 108),Bengaluru Outer Ring Road,Ananya Sen,89.89,87.23,21,17,82.5,79.9,Good,3.32
+Tower B - Floor 3 (Day 109),Bengaluru Outer Ring Road,Ananya Sen,90.71,87.77,22,18,57.5,79.3,Fair,3.67
+Tower B - Floor 3 (Day 110),Bengaluru Outer Ring Road,Ananya Sen,91.54,88.64,16,13,57.5,96.2,Good,3.63
+Tower B - Floor 3 (Day 111),Bengaluru Outer Ring Road,Ananya Sen,92.38,89.56,16,13,57.5,59.0,Good,3.53
+Tower B - Floor 3 (Day 112),Bengaluru Outer Ring Road,Ananya Sen,93.21,90.41,12,10,57.5,72.4,Good,3.5
+Tower B - Floor 3 (Day 113),Bengaluru Outer Ring Road,Ananya Sen,94.05,91.3,18,14,95.0,98.8,Good,3.44
+Tower B - Floor 3 (Day 114),Bengaluru Outer Ring Road,Ananya Sen,94.88,91.9,18,14,57.5,91.0,Fair,3.72
+Tower B - Floor 3 (Day 115),Bengaluru Outer Ring Road,Ananya Sen,95.72,92.86,19,15,82.5,84.7,Good,3.57
+Tower B - Floor 3 (Day 116),Bengaluru Outer Ring Road,Ananya Sen,96.55,93.66,10,8,57.5,70.5,Good,3.61
+Tower B - Floor 3 (Day 117),Bengaluru Outer Ring Road,Ananya Sen,97.38,94.46,10,8,82.5,100.0,Good,3.65
+Tower B - Floor 3 (Day 118),Bengaluru Outer Ring Road,Ananya Sen,98.21,95.27,15,12,70.0,62.3,Good,3.67
+Tower B - Floor 3 (Day 119),Bengaluru Outer Ring Road,Ananya Sen,99.05,96.2,19,15,82.5,75.0,Good,3.56
+Tower B - Floor 3 (Day 120),Bengaluru Outer Ring Road,Ananya Sen,99.87,97.01,19,15,95.0,55.0,Good,3.58
+Tower B - Floor 4 (Day 1),Bengaluru Outer Ring Road,Ananya Sen,0.83,0.8,24,19,95.0,87.0,Good,0.04
+Tower B - Floor 4 (Day 2),Bengaluru Outer Ring Road,Ananya Sen,1.66,1.48,18,14,95.0,78.3,Fair,0.22
+Tower B - Floor 4 (Day 3),Bengaluru Outer Ring Road,Ananya Sen,2.48,2.26,11,9,95.0,100.0,Good,0.28
+Tower B - Floor 4 (Day 4),Bengaluru Outer Ring Road,Ananya Sen,3.32,3.08,16,13,82.5,90.2,Good,0.3
+Tower B - Floor 4 (Day 5),Bengaluru Outer Ring Road,Ananya Sen,4.15,3.97,19,15,82.5,61.4,Good,0.23
+Tower B - Floor 4 (Day 6),Bengaluru Outer Ring Road,Ananya Sen,4.99,4.84,20,16,95.0,93.2,Good,0.19
+Tower B - Floor 4 (Day 7),Bengaluru Outer Ring Road,Ananya Sen,5.83,5.66,18,14,95.0,60.0,Good,0.21
+Tower B - Floor 4 (Day 8),Bengaluru Outer Ring Road,Ananya Sen,6.65,6.5,18,14,57.5,100.0,Good,0.19
+Tower B - Floor 4 (Day 9),Bengaluru Outer Ring Road,Ananya Sen,7.5,7.42,16,13,95.0,100.0,Good,0.1
+Tower B - Floor 4 (Day 10),Bengaluru Outer Ring Road,Ananya Sen,8.33,8.29,18,14,70.0,72.1,Good,0.05
+Tower B - Floor 4 (Day 11),Bengaluru Outer Ring Road,Ananya Sen,9.23,9.23,18,14,70.0,59.3,Good,0.0
+Tower B - Floor 4 (Day 12),Bengaluru Outer Ring Road,Ananya Sen,10.0,10.0,16,13,70.0,84.5,Good,0.0
+Tower B - Floor 4 (Day 13),Bengaluru Outer Ring Road,Ananya Sen,10.89,10.89,12,10,82.5,78.1,Good,0.0
+Tower B - Floor 4 (Day 14),Bengaluru Outer Ring Road,Ananya Sen,11.87,11.87,14,11,70.0,100.0,Good,0.0
+Tower B - Floor 4 (Day 15),Bengaluru Outer Ring Road,Ananya Sen,12.58,12.58,12,10,57.5,52.7,Good,0.0
+Tower B - Floor 4 (Day 16),Bengaluru Outer Ring Road,Ananya Sen,13.38,13.38,16,13,82.5,100.0,Good,0.0
+Tower B - Floor 4 (Day 17),Bengaluru Outer Ring Road,Ananya Sen,14.18,14.18,14,11,70.0,73.2,Good,0.0
+Tower B - Floor 4 (Day 18),Bengaluru Outer Ring Road,Ananya Sen,15.0,14.97,10,8,57.5,50.0,Good,0.04
+Tower B - Floor 4 (Day 19),Bengaluru Outer Ring Road,Ananya Sen,15.83,15.65,22,18,82.5,64.1,Fair,0.22
+Tower B - Floor 4 (Day 20),Bengaluru Outer Ring Road,Ananya Sen,16.65,16.36,19,15,57.5,86.1,Good,0.36
+Tower B - Floor 4 (Day 21),Bengaluru Outer Ring Road,Ananya Sen,17.48,17.18,24,19,57.5,90.1,Good,0.38
+Tower B - Floor 4 (Day 22),Bengaluru Outer Ring Road,Ananya Sen,18.32,17.9,15,12,70.0,93.8,Good,0.52
+Tower B - Floor 4 (Day 23),Bengaluru Outer Ring Road,Ananya Sen,19.15,18.61,21,17,70.0,91.7,Good,0.67
+Tower B - Floor 4 (Day 24),Bengaluru Outer Ring Road,Ananya Sen,19.98,19.42,16,13,57.5,93.4,Good,0.7
+Tower B - Floor 4 (Day 25),Bengaluru Outer Ring Road,Ananya Sen,20.8,20.26,20,16,95.0,68.9,Good,0.68
+Tower B - Floor 4 (Day 26),Bengaluru Outer Ring Road,Ananya Sen,21.65,21.08,11,9,95.0,78.9,Good,0.71
+Tower B - Floor 4 (Day 27),Bengaluru Outer Ring Road,Ananya Sen,22.47,21.86,10,8,95.0,79.0,Good,0.76
+Tower B - Floor 4 (Day 28),Bengaluru Outer Ring Road,Ananya Sen,23.3,22.71,12,10,82.5,100.0,Good,0.74
+Tower B - Floor 4 (Day 29),Bengaluru Outer Ring Road,Ananya Sen,24.13,23.39,24,19,70.0,92.8,Good,0.93
+Tower B - Floor 4 (Day 30),Bengaluru Outer Ring Road,Ananya Sen,24.97,24.21,22,18,57.5,70.8,Fair,0.95
+Tower B - Floor 4 (Day 31),Bengaluru Outer Ring Road,Ananya Sen,25.81,25.11,19,15,57.5,79.0,Good,0.87
+Tower B - Floor 4 (Day 32),Bengaluru Outer Ring Road,Ananya Sen,26.63,25.93,22,18,70.0,53.4,Good,0.88
+Tower B - Floor 4 (Day 33),Bengaluru Outer Ring Road,Ananya Sen,27.47,26.63,21,17,95.0,60.4,Fair,1.05
+Tower B - Floor 4 (Day 34),Bengaluru Outer Ring Road,Ananya Sen,28.3,27.38,12,10,95.0,64.9,Good,1.15
+Tower B - Floor 4 (Day 35),Bengaluru Outer Ring Road,Ananya Sen,29.13,28.16,16,13,70.0,78.6,Fair,1.21
+Tower B - Floor 4 (Day 36),Bengaluru Outer Ring Road,Ananya Sen,29.96,28.94,12,10,82.5,88.1,Fair,1.27
+Tower B - Floor 4 (Day 37),Bengaluru Outer Ring Road,Ananya Sen,30.8,29.79,16,13,95.0,76.7,Good,1.26
+Tower B - Floor 4 (Day 38),Bengaluru Outer Ring Road,Ananya Sen,31.63,30.58,21,17,57.5,87.2,Good,1.31
+Tower B - Floor 4 (Day 39),Bengaluru Outer Ring Road,Ananya Sen,32.46,31.48,21,17,70.0,61.6,Good,1.23
+Tower B - Floor 4 (Day 40),Bengaluru Outer Ring Road,Ananya Sen,33.29,32.35,15,12,57.5,91.8,Good,1.18
+Tower B - Floor 4 (Day 41),Bengaluru Outer Ring Road,Ananya Sen,34.13,33.21,15,12,70.0,56.0,Good,1.15
+Tower B - Floor 4 (Day 42),Bengaluru Outer Ring Road,Ananya Sen,34.96,33.88,19,15,95.0,52.2,Fair,1.35
+Tower B - Floor 4 (Day 43),Bengaluru Outer Ring Road,Ananya Sen,35.78,34.54,21,17,70.0,77.4,Fair,1.55
+Tower B - Floor 4 (Day 44),Bengaluru Outer Ring Road,Ananya Sen,36.61,35.14,18,14,95.0,88.9,Fair,1.84
+Tower B - Floor 4 (Day 45),Bengaluru Outer Ring Road,Ananya Sen,37.44,35.91,15,12,95.0,72.4,Good,1.91
+Tower B - Floor 4 (Day 46),Bengaluru Outer Ring Road,Ananya Sen,38.27,36.75,21,17,70.0,83.3,Good,1.9
+Tower B - Floor 4 (Day 47),Bengaluru Outer Ring Road,Ananya Sen,39.11,37.67,18,14,57.5,77.5,Good,1.8
+Tower B - Floor 4 (Day 48),Bengaluru Outer Ring Road,Ananya Sen,39.94,38.52,10,8,57.5,99.3,Good,1.77
+Tower B - Floor 4 (Day 49),Bengaluru Outer Ring Road,Ananya Sen,40.78,39.4,21,17,57.5,77.8,Good,1.72
+Tower B - Floor 4 (Day 50),Bengaluru Outer Ring Road,Ananya Sen,41.61,40.26,21,17,95.0,66.9,Good,1.69
+Tower B - Floor 4 (Day 51),Bengaluru Outer Ring Road,Ananya Sen,42.44,41.21,20,16,57.5,73.1,Good,1.54
+Tower B - Floor 4 (Day 52),Bengaluru Outer Ring Road,Ananya Sen,43.29,42.13,11,9,70.0,68.1,Good,1.45
+Tower B - Floor 4 (Day 53),Bengaluru Outer Ring Road,Ananya Sen,44.12,42.98,14,11,82.5,70.0,Good,1.43
+Tower B - Floor 4 (Day 54),Bengaluru Outer Ring Road,Ananya Sen,44.95,43.8,14,11,57.5,66.3,Good,1.44
+Tower B - Floor 4 (Day 55),Bengaluru Outer Ring Road,Ananya Sen,45.79,44.67,19,15,70.0,84.7,Good,1.4
+Tower B - Floor 4 (Day 56),Bengaluru Outer Ring Road,Ananya Sen,46.62,45.46,24,19,95.0,86.4,Good,1.45
+Tower B - Floor 4 (Day 57),Bengaluru Outer Ring Road,Ananya Sen,47.45,46.16,11,9,82.5,96.1,Fair,1.61
+Tower B - Floor 4 (Day 58),Bengaluru Outer Ring Road,Ananya Sen,48.28,46.94,24,19,82.5,93.1,Fair,1.67
+Tower B - Floor 4 (Day 59),Bengaluru Outer Ring Road,Ananya Sen,49.1,47.68,11,9,57.5,97.8,Fair,1.78
+Tower B - Floor 4 (Day 60),Bengaluru Outer Ring Road,Ananya Sen,49.93,48.51,24,19,57.5,70.4,Good,1.78
+Tower B - Floor 4 (Day 61),Bengaluru Outer Ring Road,Ananya Sen,50.77,49.28,16,13,95.0,55.2,Good,1.86
+Tower B - Floor 4 (Day 62),Bengaluru Outer Ring Road,Ananya Sen,51.61,50.12,12,10,70.0,59.1,Good,1.86
+Tower B - Floor 4 (Day 63),Bengaluru Outer Ring Road,Ananya Sen,52.43,50.86,15,12,95.0,85.7,Good,1.96
+Tower B - Floor 4 (Day 64),Bengaluru Outer Ring Road,Ananya Sen,53.27,51.66,14,11,95.0,83.1,Good,2.01
+Tower B - Floor 4 (Day 65),Bengaluru Outer Ring Road,Ananya Sen,54.1,52.52,16,13,70.0,73.6,Good,1.97
+Tower B - Floor 4 (Day 66),Bengaluru Outer Ring Road,Ananya Sen,54.92,53.18,22,18,57.5,93.7,Fair,2.18
+Tower B - Floor 4 (Day 67),Bengaluru Outer Ring Road,Ananya Sen,55.76,53.96,11,9,82.5,90.9,Good,2.25
+Tower B - Floor 4 (Day 68),Bengaluru Outer Ring Road,Ananya Sen,56.59,54.8,21,17,82.5,98.0,Good,2.24
+Tower B - Floor 4 (Day 69),Bengaluru Outer Ring Road,Ananya Sen,57.43,55.73,11,9,57.5,100.0,Good,2.12
+Tower B - Floor 4 (Day 70),Bengaluru Outer Ring Road,Ananya Sen,58.26,56.47,20,16,57.5,64.9,Good,2.24
+Tower B - Floor 4 (Day 71),Bengaluru Outer Ring Road,Ananya Sen,59.1,57.36,12,10,70.0,59.1,Good,2.17
+Tower B - Floor 4 (Day 72),Bengaluru Outer Ring Road,Ananya Sen,59.93,58.2,14,11,70.0,57.4,Good,2.16
+Tower B - Floor 4 (Day 73),Bengaluru Outer Ring Road,Ananya Sen,60.76,59.0,24,19,95.0,75.0,Good,2.2
+Tower B - Floor 4 (Day 74),Bengaluru Outer Ring Road,Ananya Sen,61.6,59.82,10,8,70.0,65.2,Good,2.22
+Tower B - Floor 4 (Day 75),Bengaluru Outer Ring Road,Ananya Sen,62.42,60.56,12,10,70.0,86.4,Good,2.33
+Tower B - Floor 4 (Day 76),Bengaluru Outer Ring Road,Ananya Sen,63.25,61.27,14,11,57.5,94.3,Good,2.48
+Tower B - Floor 4 (Day 77),Bengaluru Outer Ring Road,Ananya Sen,64.09,62.15,18,14,57.5,50.6,Good,2.42
+Tower B - Floor 4 (Day 78),Bengaluru Outer Ring Road,Ananya Sen,64.92,62.99,11,9,57.5,59.1,Good,2.41
+Tower B - Floor 4 (Day 79),Bengaluru Outer Ring Road,Ananya Sen,65.76,63.79,21,17,95.0,70.3,Good,2.46
+Tower B - Floor 4 (Day 80),Bengaluru Outer Ring Road,Ananya Sen,66.58,64.63,16,13,70.0,69.0,Good,2.44
+Tower B - Floor 4 (Day 81),Bengaluru Outer Ring Road,Ananya Sen,67.42,65.45,19,15,57.5,70.1,Good,2.46
+Tower B - Floor 4 (Day 82),Bengaluru Outer Ring Road,Ananya Sen,68.25,66.35,11,9,82.5,87.8,Good,2.38
+Tower B - Floor 4 (Day 83),Bengaluru Outer Ring Road,Ananya Sen,69.09,67.23,14,11,70.0,69.4,Good,2.33
+Tower B - Floor 4 (Day 84),Bengaluru Outer Ring Road,Ananya Sen,69.92,67.89,24,19,70.0,100.0,Fair,2.54
+Tower B - Floor 4 (Day 85),Bengaluru Outer Ring Road,Ananya Sen,70.75,68.73,12,10,95.0,84.5,Good,2.52
+Tower B - Floor 4 (Day 86),Bengaluru Outer Ring Road,Ananya Sen,71.58,69.6,22,18,70.0,99.0,Good,2.48
+Tower B - Floor 4 (Day 87),Bengaluru Outer Ring Road,Ananya Sen,72.41,70.24,20,16,57.5,63.1,Fair,2.71
+Tower B - Floor 4 (Day 88),Bengaluru Outer Ring Road,Ananya Sen,73.24,71.05,19,15,57.5,89.4,Good,2.74
+Tower B - Floor 4 (Day 89),Bengaluru Outer Ring Road,Ananya Sen,74.07,71.83,15,12,70.0,85.6,Good,2.8
+Tower B - Floor 4 (Day 90),Bengaluru Outer Ring Road,Ananya Sen,74.89,72.47,11,9,57.5,100.0,Good,3.03
+Tower B - Floor 4 (Day 91),Bengaluru Outer Ring Road,Ananya Sen,75.73,73.23,10,8,57.5,81.3,Fair,3.13
+Tower B - Floor 4 (Day 92),Bengaluru Outer Ring Road,Ananya Sen,76.56,74.02,10,8,82.5,84.7,Fair,3.18
+Tower B - Floor 4 (Day 93),Bengaluru Outer Ring Road,Ananya Sen,77.39,74.77,16,13,70.0,84.8,Fair,3.27
+Tower B - Floor 4 (Day 94),Bengaluru Outer Ring Road,Ananya Sen,78.22,75.62,18,14,95.0,80.1,Good,3.25
+Tower B - Floor 4 (Day 95),Bengaluru Outer Ring Road,Ananya Sen,79.06,76.5,21,17,57.5,56.9,Good,3.2
+Tower B - Floor 4 (Day 96),Bengaluru Outer Ring Road,Ananya Sen,79.9,77.33,12,10,70.0,81.1,Good,3.21
+Tower B - Floor 4 (Day 97),Bengaluru Outer Ring Road,Ananya Sen,80.72,78.1,21,17,95.0,100.0,Good,3.28
+Tower B - Floor 4 (Day 98),Bengaluru Outer Ring Road,Ananya Sen,81.57,78.95,18,14,57.5,75.5,Good,3.27
+Tower B - Floor 4 (Day 99),Bengaluru Outer Ring Road,Ananya Sen,82.38,79.64,14,11,57.5,74.9,Fair,3.43
+Tower B - Floor 4 (Day 100),Bengaluru Outer Ring Road,Ananya Sen,83.22,80.44,19,15,82.5,85.6,Good,3.48
+Tower B - Floor 4 (Day 101),Bengaluru Outer Ring Road,Ananya Sen,84.04,81.25,12,10,95.0,72.5,Good,3.49
+Tower B - Floor 4 (Day 102),Bengaluru Outer Ring Road,Ananya Sen,84.88,82.13,10,8,95.0,78.6,Good,3.44
+Tower B - Floor 4 (Day 103),Bengaluru Outer Ring Road,Ananya Sen,85.73,82.99,18,14,70.0,64.5,Good,3.42
+Tower B - Floor 4 (Day 104),Bengaluru Outer Ring Road,Ananya Sen,86.55,83.76,11,9,57.5,92.1,Good,3.49
+Tower B - Floor 4 (Day 105),Bengaluru Outer Ring Road,Ananya Sen,87.39,84.66,22,18,70.0,65.0,Good,3.41
+Tower B - Floor 4 (Day 106),Bengaluru Outer Ring Road,Ananya Sen,88.21,85.36,22,18,95.0,85.3,Fair,3.56
+Tower B - Floor 4 (Day 107),Bengaluru Outer Ring Road,Ananya Sen,89.05,86.08,24,19,70.0,83.2,Fair,3.71
+Tower B - Floor 4 (Day 108),Bengaluru Outer Ring Road,Ananya Sen,89.88,86.91,12,10,82.5,98.2,Good,3.71
+Tower B - Floor 4 (Day 109),Bengaluru Outer Ring Road,Ananya Sen,90.71,87.75,15,12,82.5,78.9,Good,3.7
+Tower B - Floor 4 (Day 110),Bengaluru Outer Ring Road,Ananya Sen,91.54,88.54,21,17,57.5,56.2,Good,3.75
+Tower B - Floor 4 (Day 111),Bengaluru Outer Ring Road,Ananya Sen,92.38,89.44,16,13,95.0,94.2,Good,3.67
+Tower B - Floor 4 (Day 112),Bengaluru Outer Ring Road,Ananya Sen,93.21,90.24,10,8,82.5,68.1,Good,3.71
+Tower B - Floor 4 (Day 113),Bengaluru Outer Ring Road,Ananya Sen,94.04,90.98,20,16,82.5,100.0,Good,3.82
+Tower B - Floor 4 (Day 114),Bengaluru Outer Ring Road,Ananya Sen,94.87,91.86,16,13,82.5,78.2,Good,3.76
+Tower B - Floor 4 (Day 115),Bengaluru Outer Ring Road,Ananya Sen,95.71,92.66,19,15,70.0,87.1,Good,3.81
+Tower B - Floor 4 (Day 116),Bengaluru Outer Ring Road,Ananya Sen,96.54,93.54,21,17,82.5,65.9,Good,3.75
+Tower B - Floor 4 (Day 117),Bengaluru Outer Ring Road,Ananya Sen,97.37,94.45,24,19,57.5,79.3,Good,3.65
+Tower B - Floor 4 (Day 118),Bengaluru Outer Ring Road,Ananya Sen,98.21,95.25,14,11,57.5,78.5,Good,3.7
+Tower B - Floor 4 (Day 119),Bengaluru Outer Ring Road,Ananya Sen,99.05,96.07,11,9,57.5,88.3,Good,3.72
+Tower B - Floor 4 (Day 120),Bengaluru Outer Ring Road,Ananya Sen,99.87,96.83,21,17,70.0,100.0,Good,3.8
+Tower B - Floor 5 (Day 1),Bengaluru Outer Ring Road,Ananya Sen,0.83,0.58,20,16,57.5,96.2,Fair,0.31
+Tower B - Floor 5 (Day 2),Bengaluru Outer Ring Road,Ananya Sen,1.66,1.46,12,10,57.5,84.2,Good,0.25
+Tower B - Floor 5 (Day 3),Bengaluru Outer Ring Road,Ananya Sen,2.49,2.19,10,8,82.5,68.2,Fair,0.37
+Tower B - Floor 5 (Day 4),Bengaluru Outer Ring Road,Ananya Sen,3.32,3.04,16,13,82.5,76.2,Good,0.35
+Tower B - Floor 5 (Day 5),Bengaluru Outer Ring Road,Ananya Sen,4.16,3.86,14,11,70.0,73.0,Good,0.37
+Tower B - Floor 5 (Day 6),Bengaluru Outer Ring Road,Ananya Sen,4.99,4.61,10,8,95.0,76.6,Good,0.47
+Tower B - Floor 5 (Day 7),Bengaluru Outer Ring Road,Ananya Sen,5.81,5.32,24,19,82.5,91.3,Good,0.61
+Tower B - Floor 5 (Day 8),Bengaluru Outer Ring Road,Ananya Sen,6.65,6.16,20,16,70.0,68.3,Good,0.61
+Tower B - Floor 5 (Day 9),Bengaluru Outer Ring Road,Ananya Sen,7.48,6.97,14,11,70.0,71.1,Good,0.64
+Tower B - Floor 5 (Day 10),Bengaluru Outer Ring Road,Ananya Sen,8.32,7.83,16,13,82.5,76.0,Good,0.61
+Tower B - Floor 5 (Day 11),Bengaluru Outer Ring Road,Ananya Sen,9.14,8.6,22,18,82.5,94.8,Good,0.68
+Tower B - Floor 5 (Day 12),Bengaluru Outer Ring Road,Ananya Sen,9.98,9.44,19,15,57.5,97.5,Good,0.68
+Tower B - Floor 5 (Day 13),Bengaluru Outer Ring Road,Ananya Sen,10.82,10.33,14,11,70.0,82.3,Good,0.61
+Tower B - Floor 5 (Day 14),Bengaluru Outer Ring Road,Ananya Sen,11.64,10.97,12,10,70.0,100.0,Fair,0.84
+Tower B - Floor 5 (Day 15),Bengaluru Outer Ring Road,Ananya Sen,12.47,11.77,10,8,95.0,100.0,Good,0.87
+Tower B - Floor 5 (Day 16),Bengaluru Outer Ring Road,Ananya Sen,13.3,12.55,15,12,57.5,57.1,Good,0.94
+Tower B - Floor 5 (Day 17),Bengaluru Outer Ring Road,Ananya Sen,14.14,13.4,24,19,70.0,61.5,Good,0.92
+Tower B - Floor 5 (Day 18),Bengaluru Outer Ring Road,Ananya Sen,14.96,14.14,21,17,82.5,89.0,Fair,1.03
+Tower B - Floor 5 (Day 19),Bengaluru Outer Ring Road,Ananya Sen,15.8,15.01,19,15,57.5,91.3,Good,0.99
+Tower B - Floor 5 (Day 20),Bengaluru Outer Ring Road,Ananya Sen,16.64,15.78,12,10,57.5,98.0,Good,1.07
+Tower B - Floor 5 (Day 21),Bengaluru Outer Ring Road,Ananya Sen,17.46,16.46,20,16,57.5,95.8,Fair,1.25
+Tower B - Floor 5 (Day 22),Bengaluru Outer Ring Road,Ananya Sen,18.3,17.24,11,9,82.5,57.8,Good,1.32
+Tower B - Floor 5 (Day 23),Bengaluru Outer Ring Road,Ananya Sen,19.12,18.04,19,15,57.5,83.3,Good,1.35
+Tower B - Floor 5 (Day 24),Bengaluru Outer Ring Road,Ananya Sen,19.95,18.75,10,8,95.0,87.8,Good,1.5
+Tower B - Floor 5 (Day 25),Bengaluru Outer Ring Road,Ananya Sen,20.78,19.5,12,10,95.0,67.2,Good,1.6
+Tower B - Floor 5 (Day 26),Bengaluru Outer Ring Road,Ananya Sen,21.61,20.23,18,14,70.0,63.6,Fair,1.72
+Tower B - Floor 5 (Day 27),Bengaluru Outer Ring Road,Ananya Sen,22.44,21.14,16,13,82.5,95.7,Good,1.63
+Tower B - Floor 5 (Day 28),Bengaluru Outer Ring Road,Ananya Sen,23.28,21.89,22,18,70.0,74.9,Fair,1.74
+Tower B - Floor 5 (Day 29),Bengaluru Outer Ring Road,Ananya Sen,24.1,22.56,20,16,82.5,84.8,Fair,1.93
+Tower B - Floor 5 (Day 30),Bengaluru Outer Ring Road,Ananya Sen,24.94,23.41,21,17,95.0,91.2,Good,1.91
+Tower B - Floor 5 (Day 31),Bengaluru Outer Ring Road,Ananya Sen,25.76,24.09,21,17,70.0,75.7,Fair,2.09
+Tower B - Floor 5 (Day 32),Bengaluru Outer Ring Road,Ananya Sen,26.6,24.86,21,17,57.5,78.8,Good,2.17
+Tower B - Floor 5 (Day 33),Bengaluru Outer Ring Road,Ananya Sen,27.43,25.78,24,19,82.5,69.2,Good,2.06
+Tower B - Floor 5 (Day 34),Bengaluru Outer Ring Road,Ananya Sen,28.26,26.49,24,19,57.5,76.3,Good,2.21
+Tower B - Floor 5 (Day 35),Bengaluru Outer Ring Road,Ananya Sen,29.09,27.32,19,15,82.5,90.7,Good,2.21
+Tower B - Floor 5 (Day 36),Bengaluru Outer Ring Road,Ananya Sen,29.93,28.27,12,10,70.0,80.6,Good,2.07
+Tower B - Floor 5 (Day 37),Bengaluru Outer Ring Road,Ananya Sen,30.76,29.1,14,11,70.0,70.2,Good,2.08
+Tower B - Floor 5 (Day 38),Bengaluru Outer Ring Road,Ananya Sen,31.59,29.8,12,10,82.5,69.6,Fair,2.24
+Tower B - Floor 5 (Day 39),Bengaluru Outer Ring Road,Ananya Sen,32.43,30.62,10,8,95.0,100.0,Good,2.26
+Tower B - Floor 5 (Day 40),Bengaluru Outer Ring Road,Ananya Sen,33.25,31.25,11,9,95.0,92.2,Fair,2.5
+Tower B - Floor 5 (Day 41),Bengaluru Outer Ring Road,Ananya Sen,34.08,32.04,11,9,57.5,74.1,Fair,2.55
+Tower B - Floor 5 (Day 42),Bengaluru Outer Ring Road,Ananya Sen,34.92,32.98,16,13,95.0,77.0,Good,2.43
+Tower B - Floor 5 (Day 43),Bengaluru Outer Ring Road,Ananya Sen,35.75,33.8,10,8,82.5,82.2,Good,2.44
+Tower B - Floor 5 (Day 44),Bengaluru Outer Ring Road,Ananya Sen,36.59,34.7,20,16,70.0,69.0,Good,2.36
+Tower B - Floor 5 (Day 45),Bengaluru Outer Ring Road,Ananya Sen,37.42,35.48,18,14,82.5,77.6,Good,2.43
+Tower B - Floor 5 (Day 46),Bengaluru Outer Ring Road,Ananya Sen,38.26,36.41,16,13,82.5,78.3,Good,2.31
+Tower B - Floor 5 (Day 47),Bengaluru Outer Ring Road,Ananya Sen,39.09,37.31,10,8,70.0,73.5,Good,2.23
+Tower B - Floor 5 (Day 48),Bengaluru Outer Ring Road,Ananya Sen,39.93,38.17,10,8,82.5,84.7,Good,2.2
+Tower B - Floor 5 (Day 49),Bengaluru Outer Ring Road,Ananya Sen,40.76,39.02,20,16,57.5,71.6,Good,2.18
+Tower B - Floor 5 (Day 50),Bengaluru Outer Ring Road,Ananya Sen,41.59,39.81,12,10,57.5,73.2,Good,2.23
+Tower B - Floor 5 (Day 51),Bengaluru Outer Ring Road,Ananya Sen,42.42,40.6,19,15,70.0,50.0,Good,2.28
+Tower B - Floor 5 (Day 52),Bengaluru Outer Ring Road,Ananya Sen,43.25,41.43,10,8,57.5,66.9,Good,2.28
+Tower B - Floor 5 (Day 53),Bengaluru Outer Ring Road,Ananya Sen,44.09,42.28,21,17,70.0,83.9,Good,2.26
+Tower B - Floor 5 (Day 54),Bengaluru Outer Ring Road,Ananya Sen,44.92,43.03,12,10,57.5,87.0,Fair,2.36
+Tower B - Floor 5 (Day 55),Bengaluru Outer Ring Road,Ananya Sen,45.75,43.83,14,11,95.0,54.1,Fair,2.4
+Tower B - Floor 5 (Day 56),Bengaluru Outer Ring Road,Ananya Sen,46.58,44.71,22,18,82.5,100.0,Good,2.34
+Tower B - Floor 5 (Day 57),Bengaluru Outer Ring Road,Ananya Sen,47.42,45.41,21,17,70.0,60.0,Fair,2.51
+Tower B - Floor 5 (Day 58),Bengaluru Outer Ring Road,Ananya Sen,48.26,46.28,18,14,95.0,100.0,Good,2.47
+Tower B - Floor 5 (Day 59),Bengaluru Outer Ring Road,Ananya Sen,49.09,47.03,11,9,95.0,66.9,Good,2.57
+Tower B - Floor 5 (Day 60),Bengaluru Outer Ring Road,Ananya Sen,49.91,47.89,22,18,57.5,61.2,Good,2.53
+Tower B - Floor 5 (Day 61),Bengaluru Outer Ring Road,Ananya Sen,50.75,48.69,15,12,95.0,70.0,Good,2.57
+Tower B - Floor 5 (Day 62),Bengaluru Outer Ring Road,Ananya Sen,51.58,49.53,12,10,82.5,80.8,Good,2.56
+Tower B - Floor 5 (Day 63),Bengaluru Outer Ring Road,Ananya Sen,52.42,50.42,18,14,57.5,53.9,Good,2.5
+Tower B - Floor 5 (Day 64),Bengaluru Outer Ring Road,Ananya Sen,53.25,51.32,21,17,95.0,90.4,Good,2.41
+Tower B - Floor 5 (Day 65),Bengaluru Outer Ring Road,Ananya Sen,54.08,52.05,18,14,95.0,86.6,Fair,2.54
+Tower B - Floor 5 (Day 66),Bengaluru Outer Ring Road,Ananya Sen,54.92,52.87,10,8,95.0,52.5,Good,2.56
+Tower B - Floor 5 (Day 67),Bengaluru Outer Ring Road,Ananya Sen,55.76,53.75,20,16,95.0,91.1,Good,2.51
+Tower B - Floor 5 (Day 68),Bengaluru Outer Ring Road,Ananya Sen,56.58,54.56,20,16,82.5,71.6,Good,2.53
+Tower B - Floor 5 (Day 69),Bengaluru Outer Ring Road,Ananya Sen,57.42,55.41,24,19,82.5,61.1,Good,2.51
+Tower B - Floor 5 (Day 70),Bengaluru Outer Ring Road,Ananya Sen,58.25,56.21,19,15,57.5,65.6,Good,2.55
+Tower B - Floor 5 (Day 71),Bengaluru Outer Ring Road,Ananya Sen,59.08,56.98,20,16,95.0,72.3,Good,2.63
+Tower B - Floor 5 (Day 72),Bengaluru Outer Ring Road,Ananya Sen,59.92,57.82,22,18,57.5,73.8,Good,2.62
+Tower B - Floor 5 (Day 73),Bengaluru Outer Ring Road,Ananya Sen,60.75,58.65,14,11,82.5,69.1,Good,2.62
+Tower B - Floor 5 (Day 74),Bengaluru Outer Ring Road,Ananya Sen,61.58,59.39,22,18,70.0,64.0,Fair,2.74
+Tower B - Floor 5 (Day 75),Bengaluru Outer Ring Road,Ananya Sen,62.41,60.23,10,8,70.0,92.8,Good,2.73
+Tower B - Floor 5 (Day 76),Bengaluru Outer Ring Road,Ananya Sen,63.25,61.05,22,18,70.0,77.1,Good,2.75
+Tower B - Floor 5 (Day 77),Bengaluru Outer Ring Road,Ananya Sen,64.08,61.82,10,8,82.5,86.1,Good,2.82
+Tower B - Floor 5 (Day 78),Bengaluru Outer Ring Road,Ananya Sen,64.91,62.7,22,18,70.0,66.1,Good,2.76
+Tower B - Floor 5 (Day 79),Bengaluru Outer Ring Road,Ananya Sen,65.75,63.69,14,11,57.5,100.0,Good,2.57
+Tower B - Floor 5 (Day 80),Bengaluru Outer Ring Road,Ananya Sen,66.58,64.5,12,10,82.5,80.9,Good,2.6
+Tower B - Floor 5 (Day 81),Bengaluru Outer Ring Road,Ananya Sen,67.42,65.35,14,11,95.0,100.0,Good,2.59
+Tower B - Floor 5 (Day 82),Bengaluru Outer Ring Road,Ananya Sen,68.25,66.16,18,14,57.5,76.3,Good,2.61
+Tower B - Floor 5 (Day 83),Bengaluru Outer Ring Road,Ananya Sen,69.09,66.99,18,14,82.5,62.9,Good,2.62
+Tower B - Floor 5 (Day 84),Bengaluru Outer Ring Road,Ananya Sen,69.9,67.76,22,18,57.5,79.7,Good,2.68
+Tower B - Floor 5 (Day 85),Bengaluru Outer Ring Road,Ananya Sen,70.74,68.63,20,16,57.5,57.9,Good,2.64
+Tower B - Floor 5 (Day 86),Bengaluru Outer Ring Road,Ananya Sen,71.57,69.36,18,14,82.5,96.0,Fair,2.76
+Tower B - Floor 5 (Day 87),Bengaluru Outer Ring Road,Ananya Sen,72.41,70.27,22,18,70.0,50.0,Good,2.68
+Tower B - Floor 5 (Day 88),Bengaluru Outer Ring Road,Ananya Sen,73.24,71.07,11,9,57.5,94.3,Good,2.71
+Tower B - Floor 5 (Day 89),Bengaluru Outer Ring Road,Ananya Sen,74.08,71.96,18,14,57.5,59.1,Good,2.65
+Tower B - Floor 5 (Day 90),Bengaluru Outer Ring Road,Ananya Sen,74.91,72.89,16,13,57.5,56.6,Good,2.53
+Tower B - Floor 5 (Day 91),Bengaluru Outer Ring Road,Ananya Sen,75.74,73.71,18,14,57.5,60.6,Good,2.54
+Tower B - Floor 5 (Day 92),Bengaluru Outer Ring Road,Ananya Sen,76.58,74.47,10,8,57.5,81.6,Good,2.64
+Tower B - Floor 5 (Day 93),Bengaluru Outer Ring Road,Ananya Sen,77.4,75.2,22,18,57.5,92.6,Good,2.75
+Tower B - Floor 5 (Day 94),Bengaluru Outer Ring Road,Ananya Sen,78.25,76.15,16,13,57.5,73.3,Good,2.62
+Tower B - Floor 5 (Day 95),Bengaluru Outer Ring Road,Ananya Sen,79.07,77.01,16,13,57.5,79.4,Good,2.58
+Tower B - Floor 5 (Day 96),Bengaluru Outer Ring Road,Ananya Sen,79.92,77.86,14,11,57.5,71.8,Good,2.57
+Tower B - Floor 5 (Day 97),Bengaluru Outer Ring Road,Ananya Sen,80.74,78.63,12,10,57.5,71.0,Good,2.64
+Tower B - Floor 5 (Day 98),Bengaluru Outer Ring Road,Ananya Sen,81.58,79.58,22,18,57.5,100.0,Good,2.5
+Tower B - Floor 5 (Day 99),Bengaluru Outer Ring Road,Ananya Sen,82.42,80.47,19,15,82.5,72.0,Good,2.44
+Tower B - Floor 5 (Day 100),Bengaluru Outer Ring Road,Ananya Sen,83.26,81.29,24,19,95.0,62.3,Good,2.46
+Tower B - Floor 5 (Day 101),Bengaluru Outer Ring Road,Ananya Sen,84.08,82.01,20,16,82.5,66.2,Good,2.59
+Tower B - Floor 5 (Day 102),Bengaluru Outer Ring Road,Ananya Sen,84.91,82.71,24,19,70.0,89.6,Fair,2.75
+Tower B - Floor 5 (Day 103),Bengaluru Outer Ring Road,Ananya Sen,85.75,83.68,21,17,57.5,70.3,Good,2.59
+Tower B - Floor 5 (Day 104),Bengaluru Outer Ring Road,Ananya Sen,86.59,84.54,20,16,57.5,91.3,Good,2.56
+Tower B - Floor 5 (Day 105),Bengaluru Outer Ring Road,Ananya Sen,87.42,85.41,16,13,82.5,77.8,Good,2.51
+Tower B - Floor 5 (Day 106),Bengaluru Outer Ring Road,Ananya Sen,88.25,86.31,21,17,70.0,78.6,Good,2.43
+Tower B - Floor 5 (Day 107),Bengaluru Outer Ring Road,Ananya Sen,89.08,87.04,10,8,57.5,76.7,Good,2.55
+Tower B - Floor 5 (Day 108),Bengaluru Outer Ring Road,Ananya Sen,89.92,87.92,21,17,95.0,54.7,Good,2.5
+Tower B - Floor 5 (Day 109),Bengaluru Outer Ring Road,Ananya Sen,90.75,88.81,16,13,82.5,94.6,Good,2.43
+Tower B - Floor 5 (Day 110),Bengaluru Outer Ring Road,Ananya Sen,91.59,89.67,18,14,82.5,60.5,Good,2.4
+Tower B - Floor 5 (Day 111),Bengaluru Outer Ring Road,Ananya Sen,92.42,90.48,11,9,95.0,78.1,Good,2.43
+Tower B - Floor 5 (Day 112),Bengaluru Outer Ring Road,Ananya Sen,93.25,91.26,11,9,95.0,94.8,Good,2.49
+Tower B - Floor 5 (Day 113),Bengaluru Outer Ring Road,Ananya Sen,94.09,92.15,18,14,57.5,63.0,Good,2.42
+Tower B - Floor 5 (Day 114),Bengaluru Outer Ring Road,Ananya Sen,94.91,92.88,22,18,95.0,66.8,Fair,2.54
+Tower B - Floor 5 (Day 115),Bengaluru Outer Ring Road,Ananya Sen,95.74,93.63,19,15,57.5,92.4,Good,2.64
+Tower B - Floor 5 (Day 116),Bengaluru Outer Ring Road,Ananya Sen,96.57,94.51,12,10,82.5,80.9,Good,2.58
+Tower B - Floor 5 (Day 117),Bengaluru Outer Ring Road,Ananya Sen,97.41,95.3,18,14,70.0,74.4,Good,2.64
+Tower B - Floor 5 (Day 118),Bengaluru Outer Ring Road,Ananya Sen,98.24,96.18,21,17,70.0,78.6,Good,2.58
+Tower B - Floor 5 (Day 119),Bengaluru Outer Ring Road,Ananya Sen,99.09,97.09,21,17,70.0,79.7,Good,2.5
+Tower B - Floor 5 (Day 120),Bengaluru Outer Ring Road,Ananya Sen,99.92,97.78,10,8,57.5,71.4,Fair,2.67
+Tower C - Floor 1 (Day 1),Hyderabad Financial District,Vikramaditya Roy,0.83,0.69,14,11,57.5,60.1,Fair,0.17
+Tower C - Floor 1 (Day 2),Hyderabad Financial District,Vikramaditya Roy,1.66,1.6,12,10,95.0,84.6,Good,0.08
+Tower C - Floor 1 (Day 3),Hyderabad Financial District,Vikramaditya Roy,2.5,2.42,15,12,82.5,92.9,Good,0.1
+Tower C - Floor 1 (Day 4),Hyderabad Financial District,Vikramaditya Roy,3.32,3.2,10,8,70.0,72.2,Good,0.15
+Tower C - Floor 1 (Day 5),Hyderabad Financial District,Vikramaditya Roy,4.17,4.11,21,17,95.0,99.4,Good,0.07
+Tower C - Floor 1 (Day 6),Hyderabad Financial District,Vikramaditya Roy,4.99,4.83,21,17,57.5,58.6,Fair,0.2
+Tower C - Floor 1 (Day 7),Hyderabad Financial District,Vikramaditya Roy,5.84,5.75,20,16,57.5,100.0,Good,0.11
+Tower C - Floor 1 (Day 8),Hyderabad Financial District,Vikramaditya Roy,6.67,6.57,18,14,70.0,66.4,Good,0.12
+Tower C - Floor 1 (Day 9),Hyderabad Financial District,Vikramaditya Roy,7.5,7.46,10,8,82.5,69.8,Good,0.05
+Tower C - Floor 1 (Day 10),Hyderabad Financial District,Vikramaditya Roy,8.48,8.48,15,12,82.5,88.3,Good,0.0
+Tower C - Floor 1 (Day 11),Hyderabad Financial District,Vikramaditya Roy,9.23,9.23,24,19,95.0,70.5,Fair,0.0
+Tower C - Floor 1 (Day 12),Hyderabad Financial District,Vikramaditya Roy,10.0,9.95,18,14,70.0,66.7,Good,0.06
+Tower C - Floor 1 (Day 13),Hyderabad Financial District,Vikramaditya Roy,10.83,10.75,14,11,70.0,58.3,Good,0.1
+Tower C - Floor 1 (Day 14),Hyderabad Financial District,Vikramaditya Roy,11.66,11.51,10,8,57.5,79.4,Fair,0.19
+Tower C - Floor 1 (Day 15),Hyderabad Financial District,Vikramaditya Roy,12.49,12.43,22,18,57.5,87.4,Good,0.08
+Tower C - Floor 1 (Day 16),Hyderabad Financial District,Vikramaditya Roy,13.33,13.24,20,16,70.0,81.5,Good,0.11
+Tower C - Floor 1 (Day 17),Hyderabad Financial District,Vikramaditya Roy,14.16,14.08,10,8,82.5,55.8,Good,0.1
+Tower C - Floor 1 (Day 18),Hyderabad Financial District,Vikramaditya Roy,15.0,14.87,21,17,57.5,70.5,Good,0.16
+Tower C - Floor 1 (Day 19),Hyderabad Financial District,Vikramaditya Roy,15.82,15.64,16,13,70.0,74.6,Good,0.23
+Tower C - Floor 1 (Day 20),Hyderabad Financial District,Vikramaditya Roy,16.66,16.45,11,9,57.5,95.4,Fair,0.26
+Tower C - Floor 1 (Day 21),Hyderabad Financial District,Vikramaditya Roy,17.49,17.08,11,9,82.5,65.1,Fair,0.51
+Tower C - Floor 1 (Day 22),Hyderabad Financial District,Vikramaditya Roy,18.31,17.77,16,13,70.0,81.3,Good,0.68
+Tower C - Floor 1 (Day 23),Hyderabad Financial District,Vikramaditya Roy,19.14,18.51,12,10,57.5,89.6,Good,0.79
+Tower C - Floor 1 (Day 24),Hyderabad Financial District,Vikramaditya Roy,19.97,19.26,19,15,82.5,90.5,Fair,0.89
+Tower C - Floor 1 (Day 25),Hyderabad Financial District,Vikramaditya Roy,20.8,20.02,12,10,82.5,74.0,Good,0.98
+Tower C - Floor 1 (Day 26),Hyderabad Financial District,Vikramaditya Roy,21.64,20.78,20,16,95.0,75.1,Good,1.07
+Tower C - Floor 1 (Day 27),Hyderabad Financial District,Vikramaditya Roy,22.47,21.65,16,13,70.0,67.8,Good,1.02
+Tower C - Floor 1 (Day 28),Hyderabad Financial District,Vikramaditya Roy,23.3,22.44,24,19,57.5,86.8,Good,1.07
+Tower C - Floor 1 (Day 29),Hyderabad Financial District,Vikramaditya Roy,24.13,23.27,12,10,70.0,97.0,Fair,1.08
+Tower C - Floor 1 (Day 30),Hyderabad Financial District,Vikramaditya Roy,24.97,24.09,20,16,82.5,71.3,Good,1.1
+Tower C - Floor 1 (Day 31),Hyderabad Financial District,Vikramaditya Roy,25.8,25.05,16,13,82.5,62.0,Good,0.94
+Tower C - Floor 1 (Day 32),Hyderabad Financial District,Vikramaditya Roy,26.63,25.87,19,15,95.0,53.7,Good,0.95
+Tower C - Floor 1 (Day 33),Hyderabad Financial District,Vikramaditya Roy,27.45,26.43,16,13,57.5,100.0,Fair,1.28
+Tower C - Floor 1 (Day 34),Hyderabad Financial District,Vikramaditya Roy,28.29,27.23,15,12,95.0,92.4,Good,1.32
+Tower C - Floor 1 (Day 35),Hyderabad Financial District,Vikramaditya Roy,29.12,28.08,22,18,95.0,100.0,Good,1.3
+Tower C - Floor 1 (Day 36),Hyderabad Financial District,Vikramaditya Roy,29.95,28.93,22,18,57.5,88.5,Good,1.28
+Tower C - Floor 1 (Day 37),Hyderabad Financial District,Vikramaditya Roy,30.79,29.65,14,11,95.0,50.0,Fair,1.42
+Tower C - Floor 1 (Day 38),Hyderabad Financial District,Vikramaditya Roy,31.62,30.63,21,17,82.5,83.2,Good,1.24
+Tower C - Floor 1 (Day 39),Hyderabad Financial District,Vikramaditya Roy,32.46,31.32,21,17,70.0,100.0,Fair,1.42
+Tower C - Floor 1 (Day 40),Hyderabad Financial District,Vikramaditya Roy,33.29,32.16,10,8,57.5,84.5,Good,1.41
+Tower C - Floor 1 (Day 41),Hyderabad Financial District,Vikramaditya Roy,34.11,33.01,11,9,57.5,100.0,Good,1.38
+Tower C - Floor 1 (Day 42),Hyderabad Financial District,Vikramaditya Roy,34.95,33.77,22,18,57.5,70.0,Fair,1.48
+Tower C - Floor 1 (Day 43),Hyderabad Financial District,Vikramaditya Roy,35.78,34.47,12,10,70.0,73.6,Fair,1.64
+Tower C - Floor 1 (Day 44),Hyderabad Financial District,Vikramaditya Roy,36.62,35.37,18,14,70.0,100.0,Good,1.56
+Tower C - Floor 1 (Day 45),Hyderabad Financial District,Vikramaditya Roy,37.45,36.17,14,11,70.0,97.9,Good,1.6
+Tower C - Floor 1 (Day 46),Hyderabad Financial District,Vikramaditya Roy,38.28,37.06,20,16,95.0,96.7,Good,1.53
+Tower C - Floor 1 (Day 47),Hyderabad Financial District,Vikramaditya Roy,39.12,37.82,10,8,95.0,99.1,Fair,1.62
+Tower C - Floor 1 (Day 48),Hyderabad Financial District,Vikramaditya Roy,39.94,38.51,10,8,70.0,93.8,Fair,1.79
+Tower C - Floor 1 (Day 49),Hyderabad Financial District,Vikramaditya Roy,40.77,39.31,11,9,82.5,88.1,Good,1.82
+Tower C - Floor 1 (Day 50),Hyderabad Financial District,Vikramaditya Roy,41.61,40.15,22,18,82.5,59.4,Good,1.82
+Tower C - Floor 1 (Day 51),Hyderabad Financial District,Vikramaditya Roy,42.44,40.94,19,15,57.5,74.6,Good,1.88
+Tower C - Floor 1 (Day 52),Hyderabad Financial District,Vikramaditya Roy,43.27,41.73,12,10,57.5,78.0,Good,1.93
+Tower C - Floor 1 (Day 53),Hyderabad Financial District,Vikramaditya Roy,44.11,42.55,18,14,82.5,87.1,Good,1.95
+Tower C - Floor 1 (Day 54),Hyderabad Financial District,Vikramaditya Roy,44.94,43.34,14,11,57.5,73.8,Good,2.0
+Tower C - Floor 1 (Day 55),Hyderabad Financial District,Vikramaditya Roy,45.77,44.13,19,15,82.5,89.1,Good,2.05
+Tower C - Floor 1 (Day 56),Hyderabad Financial District,Vikramaditya Roy,46.59,44.88,20,16,57.5,74.9,Fair,2.14
+Tower C - Floor 1 (Day 57),Hyderabad Financial District,Vikramaditya Roy,47.43,45.69,15,12,82.5,76.5,Good,2.17
+Tower C - Floor 1 (Day 58),Hyderabad Financial District,Vikramaditya Roy,48.26,46.52,11,9,70.0,100.0,Good,2.17
+Tower C - Floor 1 (Day 59),Hyderabad Financial District,Vikramaditya Roy,49.1,47.37,10,8,57.5,82.9,Good,2.16
+Tower C - Floor 1 (Day 60),Hyderabad Financial District,Vikramaditya Roy,49.93,48.19,10,8,70.0,80.8,Good,2.18
+Tower C - Floor 1 (Day 61),Hyderabad Financial District,Vikramaditya Roy,50.77,48.95,24,19,95.0,76.6,Good,2.27
+Tower C - Floor 1 (Day 62),Hyderabad Financial District,Vikramaditya Roy,51.58,49.67,11,9,82.5,64.6,Good,2.39
+Tower C - Floor 1 (Day 63),Hyderabad Financial District,Vikramaditya Roy,52.41,50.39,18,14,95.0,63.5,Fair,2.53
+Tower C - Floor 1 (Day 64),Hyderabad Financial District,Vikramaditya Roy,53.25,51.29,18,14,82.5,89.0,Good,2.45
+Tower C - Floor 1 (Day 65),Hyderabad Financial District,Vikramaditya Roy,54.08,52.01,24,19,70.0,59.2,Good,2.59
+Tower C - Floor 1 (Day 66),Hyderabad Financial District,Vikramaditya Roy,54.91,52.85,21,17,57.5,56.3,Good,2.58
+Tower C - Floor 1 (Day 67),Hyderabad Financial District,Vikramaditya Roy,55.74,53.55,10,8,57.5,76.1,Fair,2.74
+Tower C - Floor 1 (Day 68),Hyderabad Financial District,Vikramaditya Roy,56.57,54.26,20,16,70.0,80.0,Good,2.89
+Tower C - Floor 1 (Day 69),Hyderabad Financial District,Vikramaditya Roy,57.4,55.04,15,12,82.5,71.9,Good,2.95
+Tower C - Floor 1 (Day 70),Hyderabad Financial District,Vikramaditya Roy,58.25,55.95,20,16,82.5,64.7,Good,2.87
+Tower C - Floor 1 (Day 71),Hyderabad Financial District,Vikramaditya Roy,59.08,56.78,24,19,70.0,79.1,Good,2.87
+Tower C - Floor 1 (Day 72),Hyderabad Financial District,Vikramaditya Roy,59.9,57.56,11,9,82.5,65.4,Good,2.93
+Tower C - Floor 1 (Day 73),Hyderabad Financial District,Vikramaditya Roy,60.73,58.31,16,13,70.0,81.0,Fair,3.02
+Tower C - Floor 1 (Day 74),Hyderabad Financial District,Vikramaditya Roy,61.57,59.2,12,10,57.5,71.4,Good,2.96
+Tower C - Floor 1 (Day 75),Hyderabad Financial District,Vikramaditya Roy,62.4,60.1,19,15,95.0,64.6,Good,2.88
+Tower C - Floor 1 (Day 76),Hyderabad Financial District,Vikramaditya Roy,63.23,60.85,24,19,82.5,61.8,Good,2.98
+Tower C - Floor 1 (Day 77),Hyderabad Financial District,Vikramaditya Roy,64.06,61.66,12,10,82.5,58.7,Good,3.0
+Tower C - Floor 1 (Day 78),Hyderabad Financial District,Vikramaditya Roy,64.9,62.51,11,9,95.0,73.3,Good,2.99
+Tower C - Floor 1 (Day 79),Hyderabad Financial District,Vikramaditya Roy,65.73,63.41,19,15,82.5,92.1,Good,2.9
+Tower C - Floor 1 (Day 80),Hyderabad Financial District,Vikramaditya Roy,66.57,64.21,21,17,82.5,82.4,Good,2.95
+Tower C - Floor 1 (Day 81),Hyderabad Financial District,Vikramaditya Roy,67.4,65.09,24,19,95.0,82.6,Good,2.89
+Tower C - Floor 1 (Day 82),Hyderabad Financial District,Vikramaditya Roy,68.24,65.97,21,17,57.5,90.3,Good,2.84
+Tower C - Floor 1 (Day 83),Hyderabad Financial District,Vikramaditya Roy,69.07,66.85,20,16,57.5,100.0,Good,2.78
+Tower C - Floor 1 (Day 84),Hyderabad Financial District,Vikramaditya Roy,69.9,67.59,12,10,82.5,62.7,Fair,2.89
+Tower C - Floor 1 (Day 85),Hyderabad Financial District,Vikramaditya Roy,70.73,68.3,11,9,82.5,94.4,Fair,3.04
+Tower C - Floor 1 (Day 86),Hyderabad Financial District,Vikramaditya Roy,71.56,68.9,18,14,82.5,75.2,Fair,3.32
+Tower C - Floor 1 (Day 87),Hyderabad Financial District,Vikramaditya Roy,72.39,69.81,11,9,57.5,70.2,Good,3.23
+Tower C - Floor 1 (Day 88),Hyderabad Financial District,Vikramaditya Roy,73.24,70.78,20,16,57.5,64.5,Good,3.07
+Tower C - Floor 1 (Day 89),Hyderabad Financial District,Vikramaditya Roy,74.06,71.48,24,19,57.5,96.8,Fair,3.23
+Tower C - Floor 1 (Day 90),Hyderabad Financial District,Vikramaditya Roy,74.89,72.31,18,14,95.0,74.5,Good,3.23
+Tower C - Floor 1 (Day 91),Hyderabad Financial District,Vikramaditya Roy,75.73,73.15,24,19,57.5,77.3,Good,3.22
+Tower C - Floor 1 (Day 92),Hyderabad Financial District,Vikramaditya Roy,76.56,73.96,19,15,82.5,96.4,Good,3.25
+Tower C - Floor 1 (Day 93),Hyderabad Financial District,Vikramaditya Roy,77.39,74.68,10,8,95.0,88.4,Fair,3.39
+Tower C - Floor 1 (Day 94),Hyderabad Financial District,Vikramaditya Roy,78.21,75.42,22,18,70.0,76.2,Fair,3.49
+Tower C - Floor 1 (Day 95),Hyderabad Financial District,Vikramaditya Roy,79.05,76.23,15,12,57.5,69.8,Good,3.53
+Tower C - Floor 1 (Day 96),Hyderabad Financial District,Vikramaditya Roy,79.88,76.98,21,17,57.5,68.4,Good,3.63
+Tower C - Floor 1 (Day 97),Hyderabad Financial District,Vikramaditya Roy,80.72,77.91,18,14,70.0,66.8,Good,3.51
+Tower C - Floor 1 (Day 98),Hyderabad Financial District,Vikramaditya Roy,81.55,78.72,10,8,82.5,79.6,Good,3.54
+Tower C - Floor 1 (Day 99),Hyderabad Financial District,Vikramaditya Roy,82.39,79.53,24,19,57.5,71.2,Good,3.57
+Tower C - Floor 1 (Day 100),Hyderabad Financial District,Vikramaditya Roy,83.21,80.25,20,16,57.5,50.0,Fair,3.7
+Tower C - Floor 1 (Day 101),Hyderabad Financial District,Vikramaditya Roy,84.03,80.87,10,8,82.5,71.3,Fair,3.95
+Tower C - Floor 1 (Day 102),Hyderabad Financial District,Vikramaditya Roy,84.87,81.77,10,8,57.5,79.3,Good,3.88
+Tower C - Floor 1 (Day 103),Hyderabad Financial District,Vikramaditya Roy,85.71,82.54,22,18,57.5,50.0,Good,3.96
+Tower C - Floor 1 (Day 104),Hyderabad Financial District,Vikramaditya Roy,86.54,83.28,16,13,95.0,86.3,Good,4.07
+Tower C - Floor 1 (Day 105),Hyderabad Financial District,Vikramaditya Roy,87.36,84.08,19,15,57.5,90.5,Good,4.1
+Tower C - Floor 1 (Day 106),Hyderabad Financial District,Vikramaditya Roy,88.2,84.93,22,18,70.0,66.5,Good,4.09
+Tower C - Floor 1 (Day 107),Hyderabad Financial District,Vikramaditya Roy,89.04,85.82,20,16,82.5,79.1,Good,4.02
+Tower C - Floor 1 (Day 108),Hyderabad Financial District,Vikramaditya Roy,89.87,86.57,22,18,95.0,61.6,Good,4.12
+Tower C - Floor 1 (Day 109),Hyderabad Financial District,Vikramaditya Roy,90.7,87.42,22,18,70.0,74.4,Good,4.1
+Tower C - Floor 1 (Day 110),Hyderabad Financial District,Vikramaditya Roy,91.53,88.26,15,12,70.0,76.5,Good,4.09
+Tower C - Floor 1 (Day 111),Hyderabad Financial District,Vikramaditya Roy,92.37,89.16,21,17,57.5,67.8,Good,4.01
+Tower C - Floor 1 (Day 112),Hyderabad Financial District,Vikramaditya Roy,93.2,89.93,19,15,95.0,90.6,Fair,4.09
+Tower C - Floor 1 (Day 113),Hyderabad Financial District,Vikramaditya Roy,94.04,90.84,10,8,95.0,83.4,Good,4.0
+Tower C - Floor 1 (Day 114),Hyderabad Financial District,Vikramaditya Roy,94.87,91.77,22,18,70.0,92.7,Good,3.88
+Tower C - Floor 1 (Day 115),Hyderabad Financial District,Vikramaditya Roy,95.71,92.7,12,10,70.0,50.0,Good,3.76
+Tower C - Floor 1 (Day 116),Hyderabad Financial District,Vikramaditya Roy,96.54,93.53,18,14,70.0,100.0,Good,3.76
+Tower C - Floor 1 (Day 117),Hyderabad Financial District,Vikramaditya Roy,97.37,94.25,22,18,57.5,54.3,Good,3.9
+Tower C - Floor 1 (Day 118),Hyderabad Financial District,Vikramaditya Roy,98.2,95.1,22,18,95.0,64.2,Good,3.88
+Tower C - Floor 1 (Day 119),Hyderabad Financial District,Vikramaditya Roy,99.03,95.85,20,16,70.0,55.8,Good,3.97
+Tower C - Floor 1 (Day 120),Hyderabad Financial District,Vikramaditya Roy,99.87,96.65,14,11,82.5,69.1,Good,4.02
+Tower C - Floor 2 (Day 1),Hyderabad Financial District,Vikramaditya Roy,0.89,0.89,18,14,57.5,81.4,Good,0.0
+Tower C - Floor 2 (Day 2),Hyderabad Financial District,Vikramaditya Roy,1.75,1.75,12,10,57.5,91.6,Good,0.0
+Tower C - Floor 2 (Day 3),Hyderabad Financial District,Vikramaditya Roy,2.7,2.7,19,15,82.5,63.4,Good,0.0
+Tower C - Floor 2 (Day 4),Hyderabad Financial District,Vikramaditya Roy,3.54,3.54,21,17,82.5,90.3,Good,0.0
+Tower C - Floor 2 (Day 5),Hyderabad Financial District,Vikramaditya Roy,4.25,4.25,12,10,95.0,82.8,Fair,0.0
+Tower C - Floor 2 (Day 6),Hyderabad Financial District,Vikramaditya Roy,5.17,5.17,12,10,57.5,77.5,Good,0.0
+Tower C - Floor 2 (Day 7),Hyderabad Financial District,Vikramaditya Roy,6.03,6.03,21,17,70.0,99.9,Good,0.0
+Tower C - Floor 2 (Day 8),Hyderabad Financial District,Vikramaditya Roy,6.78,6.78,14,11,57.5,95.0,Fair,0.0
+Tower C - Floor 2 (Day 9),Hyderabad Financial District,Vikramaditya Roy,7.5,7.41,21,17,82.5,75.7,Fair,0.11
+Tower C - Floor 2 (Day 10),Hyderabad Financial District,Vikramaditya Roy,8.33,8.21,12,10,70.0,88.9,Good,0.15
+Tower C - Floor 2 (Day 11),Hyderabad Financial District,Vikramaditya Roy,9.16,8.98,22,18,70.0,74.8,Fair,0.22
+Tower C - Floor 2 (Day 12),Hyderabad Financial District,Vikramaditya Roy,9.99,9.78,10,8,57.5,98.8,Fair,0.26
+Tower C - Floor 2 (Day 13),Hyderabad Financial District,Vikramaditya Roy,10.82,10.48,20,16,95.0,94.4,Good,0.42
+Tower C - Floor 2 (Day 14),Hyderabad Financial District,Vikramaditya Roy,11.65,11.27,11,9,57.5,54.2,Good,0.48
+Tower C - Floor 2 (Day 15),Hyderabad Financial District,Vikramaditya Roy,12.48,12.0,10,8,70.0,100.0,Fair,0.6
+Tower C - Floor 2 (Day 16),Hyderabad Financial District,Vikramaditya Roy,13.31,12.89,18,14,70.0,79.8,Good,0.53
+Tower C - Floor 2 (Day 17),Hyderabad Financial District,Vikramaditya Roy,14.15,13.73,10,8,95.0,91.4,Good,0.52
+Tower C - Floor 2 (Day 18),Hyderabad Financial District,Vikramaditya Roy,14.97,14.38,21,17,57.5,61.4,Fair,0.74
+Tower C - Floor 2 (Day 19),Hyderabad Financial District,Vikramaditya Roy,15.81,15.09,14,11,95.0,73.9,Fair,0.9
+Tower C - Floor 2 (Day 20),Hyderabad Financial District,Vikramaditya Roy,16.64,16.02,14,11,70.0,93.2,Good,0.77
+Tower C - Floor 2 (Day 21),Hyderabad Financial District,Vikramaditya Roy,17.48,16.94,21,17,57.5,63.7,Good,0.67
+Tower C - Floor 2 (Day 22),Hyderabad Financial District,Vikramaditya Roy,18.31,17.67,10,8,70.0,71.2,Good,0.8
+Tower C - Floor 2 (Day 23),Hyderabad Financial District,Vikramaditya Roy,19.14,18.53,15,12,82.5,100.0,Good,0.76
+Tower C - Floor 2 (Day 24),Hyderabad Financial District,Vikramaditya Roy,19.97,19.29,18,14,95.0,59.3,Fair,0.85
+Tower C - Floor 2 (Day 25),Hyderabad Financial District,Vikramaditya Roy,20.81,20.17,20,16,57.5,73.1,Good,0.8
+Tower C - Floor 2 (Day 26),Hyderabad Financial District,Vikramaditya Roy,21.64,20.97,12,10,82.5,86.0,Good,0.84
+Tower C - Floor 2 (Day 27),Hyderabad Financial District,Vikramaditya Roy,22.47,21.7,19,15,57.5,76.9,Good,0.96
+Tower C - Floor 2 (Day 28),Hyderabad Financial District,Vikramaditya Roy,23.3,22.55,21,17,95.0,81.6,Good,0.94
+Tower C - Floor 2 (Day 29),Hyderabad Financial District,Vikramaditya Roy,24.13,23.25,18,14,57.5,78.1,Fair,1.1
+Tower C - Floor 2 (Day 30),Hyderabad Financial District,Vikramaditya Roy,24.96,24.06,14,11,95.0,73.2,Good,1.13
+Tower C - Floor 2 (Day 31),Hyderabad Financial District,Vikramaditya Roy,25.79,24.82,22,18,95.0,95.7,Good,1.21
+Tower C - Floor 2 (Day 32),Hyderabad Financial District,Vikramaditya Roy,26.63,25.77,20,16,57.5,77.4,Good,1.08
+Tower C - Floor 2 (Day 33),Hyderabad Financial District,Vikramaditya Roy,27.46,26.64,19,15,95.0,65.3,Good,1.03
+Tower C - Floor 2 (Day 34),Hyderabad Financial District,Vikramaditya Roy,28.29,27.35,15,12,82.5,69.1,Fair,1.18
+Tower C - Floor 2 (Day 35),Hyderabad Financial District,Vikramaditya Roy,29.12,28.21,19,15,82.5,100.0,Good,1.14
+Tower C - Floor 2 (Day 36),Hyderabad Financial District,Vikramaditya Roy,29.95,28.89,10,8,82.5,76.0,Fair,1.33
+Tower C - Floor 2 (Day 37),Hyderabad Financial District,Vikramaditya Roy,30.78,29.52,16,13,57.5,79.0,Fair,1.58
+Tower C - Floor 2 (Day 38),Hyderabad Financial District,Vikramaditya Roy,31.61,30.19,14,11,57.5,74.0,Fair,1.77
+Tower C - Floor 2 (Day 39),Hyderabad Financial District,Vikramaditya Roy,32.44,30.96,15,12,95.0,92.8,Good,1.85
+Tower C - Floor 2 (Day 40),Hyderabad Financial District,Vikramaditya Roy,33.27,31.77,11,9,70.0,85.7,Good,1.88
+Tower C - Floor 2 (Day 41),Hyderabad Financial District,Vikramaditya Roy,34.1,32.53,11,9,70.0,74.6,Fair,1.96
+Tower C - Floor 2 (Day 42),Hyderabad Financial District,Vikramaditya Roy,34.93,33.37,20,16,70.0,64.2,Good,1.95
+Tower C - Floor 2 (Day 43),Hyderabad Financial District,Vikramaditya Roy,35.77,34.24,16,13,95.0,82.9,Good,1.91
+Tower C - Floor 2 (Day 44),Hyderabad Financial District,Vikramaditya Roy,36.61,35.13,10,8,95.0,85.2,Good,1.85
+Tower C - Floor 2 (Day 45),Hyderabad Financial District,Vikramaditya Roy,37.44,36.02,22,18,70.0,98.5,Good,1.78
+Tower C - Floor 2 (Day 46),Hyderabad Financial District,Vikramaditya Roy,38.27,36.65,11,9,70.0,74.6,Fair,2.02
+Tower C - Floor 2 (Day 47),Hyderabad Financial District,Vikramaditya Roy,39.09,37.25,22,18,70.0,77.6,Fair,2.3
+Tower C - Floor 2 (Day 48),Hyderabad Financial District,Vikramaditya Roy,39.92,38.1,10,8,82.5,74.1,Good,2.28
+Tower C - Floor 2 (Day 49),Hyderabad Financial District,Vikramaditya Roy,40.76,38.86,19,15,82.5,68.2,Good,2.37
+Tower C - Floor 2 (Day 50),Hyderabad Financial District,Vikramaditya Roy,41.57,39.5,10,8,57.5,80.3,Fair,2.59
+Tower C - Floor 2 (Day 51),Hyderabad Financial District,Vikramaditya Roy,42.41,40.2,22,18,82.5,100.0,Fair,2.76
+Tower C - Floor 2 (Day 52),Hyderabad Financial District,Vikramaditya Roy,43.24,41.06,10,8,57.5,77.6,Good,2.73
+Tower C - Floor 2 (Day 53),Hyderabad Financial District,Vikramaditya Roy,44.07,41.87,14,11,82.5,100.0,Good,2.75
+Tower C - Floor 2 (Day 54),Hyderabad Financial District,Vikramaditya Roy,44.91,42.7,20,16,57.5,82.9,Good,2.76
+Tower C - Floor 2 (Day 55),Hyderabad Financial District,Vikramaditya Roy,45.75,43.53,16,13,70.0,74.0,Good,2.77
+Tower C - Floor 2 (Day 56),Hyderabad Financial District,Vikramaditya Roy,46.57,44.41,12,10,70.0,76.9,Good,2.7
+Tower C - Floor 2 (Day 57),Hyderabad Financial District,Vikramaditya Roy,47.41,45.34,11,9,95.0,64.7,Good,2.59
+Tower C - Floor 2 (Day 58),Hyderabad Financial District,Vikramaditya Roy,48.25,46.04,16,13,95.0,71.1,Fair,2.76
+Tower C - Floor 2 (Day 59),Hyderabad Financial District,Vikramaditya Roy,49.08,46.82,15,12,57.5,87.6,Good,2.82
+Tower C - Floor 2 (Day 60),Hyderabad Financial District,Vikramaditya Roy,49.91,47.68,19,15,82.5,80.1,Good,2.79
+Tower C - Floor 2 (Day 61),Hyderabad Financial District,Vikramaditya Roy,50.74,48.54,14,11,95.0,61.2,Good,2.75
+Tower C - Floor 2 (Day 62),Hyderabad Financial District,Vikramaditya Roy,51.58,49.32,20,16,82.5,92.6,Good,2.82
+Tower C - Floor 2 (Day 63),Hyderabad Financial District,Vikramaditya Roy,52.4,50.1,20,16,57.5,68.7,Good,2.88
+Tower C - Floor 2 (Day 64),Hyderabad Financial District,Vikramaditya Roy,53.25,50.95,18,14,82.5,67.1,Good,2.87
+Tower C - Floor 2 (Day 65),Hyderabad Financial District,Vikramaditya Roy,54.07,51.71,16,13,82.5,85.8,Good,2.95
+Tower C - Floor 2 (Day 66),Hyderabad Financial District,Vikramaditya Roy,54.9,52.47,15,12,70.0,100.0,Fair,3.04
+Tower C - Floor 2 (Day 67),Hyderabad Financial District,Vikramaditya Roy,55.73,53.3,12,10,57.5,76.1,Good,3.04
+Tower C - Floor 2 (Day 68),Hyderabad Financial District,Vikramaditya Roy,56.57,54.18,12,10,70.0,86.9,Good,2.99
+Tower C - Floor 2 (Day 69),Hyderabad Financial District,Vikramaditya Roy,57.4,54.96,12,10,57.5,77.8,Good,3.05
+Tower C - Floor 2 (Day 70),Hyderabad Financial District,Vikramaditya Roy,58.24,55.74,19,15,57.5,81.0,Good,3.12
+Tower C - Floor 2 (Day 71),Hyderabad Financial District,Vikramaditya Roy,59.06,56.54,15,12,82.5,60.5,Good,3.15
+Tower C - Floor 2 (Day 72),Hyderabad Financial District,Vikramaditya Roy,59.9,57.41,18,14,57.5,84.9,Good,3.11
+Tower C - Floor 2 (Day 73),Hyderabad Financial District,Vikramaditya Roy,60.73,58.13,19,15,82.5,57.9,Fair,3.25
+Tower C - Floor 2 (Day 74),Hyderabad Financial District,Vikramaditya Roy,61.56,59.02,11,9,57.5,72.3,Good,3.18
+Tower C - Floor 2 (Day 75),Hyderabad Financial District,Vikramaditya Roy,62.38,59.76,12,10,70.0,64.1,Good,3.28
+Tower C - Floor 2 (Day 76),Hyderabad Financial District,Vikramaditya Roy,63.22,60.57,16,13,57.5,70.9,Good,3.31
+Tower C - Floor 2 (Day 77),Hyderabad Financial District,Vikramaditya Roy,64.05,61.43,10,8,70.0,85.3,Good,3.28
+Tower C - Floor 2 (Day 78),Hyderabad Financial District,Vikramaditya Roy,64.89,62.21,12,10,70.0,67.3,Good,3.35
+Tower C - Floor 2 (Day 79),Hyderabad Financial District,Vikramaditya Roy,65.72,62.92,21,17,57.5,74.4,Good,3.5
+Tower C - Floor 2 (Day 80),Hyderabad Financial District,Vikramaditya Roy,66.55,63.85,19,15,57.5,50.0,Good,3.38
+Tower C - Floor 2 (Day 81),Hyderabad Financial District,Vikramaditya Roy,67.39,64.77,24,19,57.5,66.9,Good,3.27
+Tower C - Floor 2 (Day 82),Hyderabad Financial District,Vikramaditya Roy,68.22,65.51,18,14,57.5,81.9,Fair,3.39
+Tower C - Floor 2 (Day 83),Hyderabad Financial District,Vikramaditya Roy,69.06,66.32,11,9,95.0,97.5,Good,3.42
+Tower C - Floor 2 (Day 84),Hyderabad Financial District,Vikramaditya Roy,69.89,67.17,19,15,95.0,93.0,Good,3.4
+Tower C - Floor 2 (Day 85),Hyderabad Financial District,Vikramaditya Roy,70.72,67.96,22,18,70.0,100.0,Good,3.45
+Tower C - Floor 2 (Day 86),Hyderabad Financial District,Vikramaditya Roy,71.55,68.72,12,10,95.0,90.2,Fair,3.54
+Tower C - Floor 2 (Day 87),Hyderabad Financial District,Vikramaditya Roy,72.37,69.34,16,13,57.5,88.4,Fair,3.79
+Tower C - Floor 2 (Day 88),Hyderabad Financial District,Vikramaditya Roy,73.2,70.07,18,14,82.5,95.5,Fair,3.91
+Tower C - Floor 2 (Day 89),Hyderabad Financial District,Vikramaditya Roy,74.03,70.85,19,15,95.0,91.5,Fair,3.98
+Tower C - Floor 2 (Day 90),Hyderabad Financial District,Vikramaditya Roy,74.87,71.74,10,8,82.5,82.9,Good,3.91
+Tower C - Floor 2 (Day 91),Hyderabad Financial District,Vikramaditya Roy,75.7,72.66,21,17,82.5,68.0,Good,3.8
+Tower C - Floor 2 (Day 92),Hyderabad Financial District,Vikramaditya Roy,76.54,73.56,16,13,95.0,66.7,Good,3.73
+Tower C - Floor 2 (Day 93),Hyderabad Financial District,Vikramaditya Roy,77.38,74.43,11,9,82.5,84.5,Good,3.69
+Tower C - Floor 2 (Day 94),Hyderabad Financial District,Vikramaditya Roy,78.2,75.3,24,19,95.0,50.0,Good,3.63
+Tower C - Floor 2 (Day 95),Hyderabad Financial District,Vikramaditya Roy,79.04,76.07,16,13,82.5,94.0,Good,3.71
+Tower C - Floor 2 (Day 96),Hyderabad Financial District,Vikramaditya Roy,79.87,76.88,24,19,70.0,71.4,Good,3.74
+Tower C - Floor 2 (Day 97),Hyderabad Financial District,Vikramaditya Roy,80.71,77.71,14,11,82.5,56.4,Fair,3.75
+Tower C - Floor 2 (Day 98),Hyderabad Financial District,Vikramaditya Roy,81.54,78.56,24,19,82.5,71.1,Good,3.72
+Tower C - Floor 2 (Day 99),Hyderabad Financial District,Vikramaditya Roy,82.37,79.32,14,11,57.5,76.7,Fair,3.81
+Tower C - Floor 2 (Day 100),Hyderabad Financial District,Vikramaditya Roy,83.21,80.26,12,10,70.0,62.8,Good,3.69
+Tower C - Floor 2 (Day 101),Hyderabad Financial District,Vikramaditya Roy,84.04,81.02,12,10,82.5,50.0,Fair,3.78
+Tower C - Floor 2 (Day 102),Hyderabad Financial District,Vikramaditya Roy,84.88,81.91,16,13,82.5,77.4,Good,3.71
+Tower C - Floor 2 (Day 103),Hyderabad Financial District,Vikramaditya Roy,85.71,82.71,19,15,95.0,53.7,Good,3.75
+Tower C - Floor 2 (Day 104),Hyderabad Financial District,Vikramaditya Roy,86.54,83.6,19,15,57.5,50.0,Good,3.68
+Tower C - Floor 2 (Day 105),Hyderabad Financial District,Vikramaditya Roy,87.37,84.37,11,9,70.0,94.1,Good,3.75
+Tower C - Floor 2 (Day 106),Hyderabad Financial District,Vikramaditya Roy,88.2,85.14,11,9,95.0,94.7,Good,3.83
+Tower C - Floor 2 (Day 107),Hyderabad Financial District,Vikramaditya Roy,89.04,85.92,10,8,70.0,81.2,Good,3.9
+Tower C - Floor 2 (Day 108),Hyderabad Financial District,Vikramaditya Roy,89.87,86.81,19,15,82.5,67.1,Good,3.83
+Tower C - Floor 2 (Day 109),Hyderabad Financial District,Vikramaditya Roy,90.71,87.71,10,8,57.5,80.7,Good,3.75
+Tower C - Floor 2 (Day 110),Hyderabad Financial District,Vikramaditya Roy,91.54,88.38,16,13,70.0,75.6,Fair,3.95
+Tower C - Floor 2 (Day 111),Hyderabad Financial District,Vikramaditya Roy,92.37,89.25,14,11,70.0,88.1,Good,3.9
+Tower C - Floor 2 (Day 112),Hyderabad Financial District,Vikramaditya Roy,93.2,90.12,22,18,95.0,100.0,Good,3.85
+Tower C - Floor 2 (Day 113),Hyderabad Financial District,Vikramaditya Roy,94.03,90.96,20,16,82.5,66.2,Good,3.84
+Tower C - Floor 2 (Day 114),Hyderabad Financial District,Vikramaditya Roy,94.87,91.89,18,14,57.5,50.0,Good,3.73
+Tower C - Floor 2 (Day 115),Hyderabad Financial District,Vikramaditya Roy,95.71,92.66,10,8,70.0,94.3,Good,3.81
+Tower C - Floor 2 (Day 116),Hyderabad Financial District,Vikramaditya Roy,96.54,93.48,20,16,95.0,73.9,Good,3.82
+Tower C - Floor 2 (Day 117),Hyderabad Financial District,Vikramaditya Roy,97.37,94.31,14,11,57.5,72.6,Good,3.83
+Tower C - Floor 2 (Day 118),Hyderabad Financial District,Vikramaditya Roy,98.2,95.12,10,8,95.0,63.3,Good,3.85
+Tower C - Floor 2 (Day 119),Hyderabad Financial District,Vikramaditya Roy,99.05,95.99,11,9,57.5,82.1,Good,3.82
+Tower C - Floor 2 (Day 120),Hyderabad Financial District,Vikramaditya Roy,99.87,96.6,24,19,82.5,66.4,Fair,4.09
+Tower C - Floor 3 (Day 1),Hyderabad Financial District,Vikramaditya Roy,0.83,0.79,22,18,57.5,85.2,Fair,0.05
+Tower C - Floor 3 (Day 2),Hyderabad Financial District,Vikramaditya Roy,1.66,1.36,18,14,82.5,53.2,Fair,0.37
+Tower C - Floor 3 (Day 3),Hyderabad Financial District,Vikramaditya Roy,2.49,2.23,16,13,57.5,77.5,Good,0.32
+Tower C - Floor 3 (Day 4),Hyderabad Financial District,Vikramaditya Roy,3.31,2.92,21,17,57.5,74.6,Fair,0.49
+Tower C - Floor 3 (Day 5),Hyderabad Financial District,Vikramaditya Roy,4.15,3.63,24,19,70.0,100.0,Fair,0.65
+Tower C - Floor 3 (Day 6),Hyderabad Financial District,Vikramaditya Roy,4.99,4.5,14,11,70.0,67.3,Good,0.61
+Tower C - Floor 3 (Day 7),Hyderabad Financial District,Vikramaditya Roy,5.81,5.39,21,17,57.5,73.9,Good,0.53
+Tower C - Floor 3 (Day 8),Hyderabad Financial District,Vikramaditya Roy,6.65,6.19,16,13,57.5,83.3,Good,0.57
+Tower C - Floor 3 (Day 9),Hyderabad Financial District,Vikramaditya Roy,7.48,6.88,20,16,82.5,57.7,Fair,0.75
+Tower C - Floor 3 (Day 10),Hyderabad Financial District,Vikramaditya Roy,8.31,7.74,20,16,95.0,100.0,Good,0.71
+Tower C - Floor 3 (Day 11),Hyderabad Financial District,Vikramaditya Roy,9.14,8.52,14,11,95.0,88.0,Good,0.77
+Tower C - Floor 3 (Day 12),Hyderabad Financial District,Vikramaditya Roy,9.97,9.46,21,17,57.5,78.8,Good,0.64
+Tower C - Floor 3 (Day 13),Hyderabad Financial District,Vikramaditya Roy,10.81,10.21,10,8,57.5,81.5,Good,0.75
+Tower C - Floor 3 (Day 14),Hyderabad Financial District,Vikramaditya Roy,11.63,10.88,11,9,57.5,55.3,Fair,0.94
+Tower C - Floor 3 (Day 15),Hyderabad Financial District,Vikramaditya Roy,12.46,11.67,19,15,82.5,79.6,Good,0.99
+Tower C - Floor 3 (Day 16),Hyderabad Financial District,Vikramaditya Roy,13.29,12.33,18,14,70.0,90.0,Good,1.2
+Tower C - Floor 3 (Day 17),Hyderabad Financial District,Vikramaditya Roy,14.12,13.1,21,17,95.0,81.4,Good,1.28
+Tower C - Floor 3 (Day 18),Hyderabad Financial District,Vikramaditya Roy,14.95,13.88,12,10,82.5,69.1,Good,1.34
+Tower C - Floor 3 (Day 19),Hyderabad Financial District,Vikramaditya Roy,15.78,14.71,20,16,82.5,71.6,Good,1.34
+Tower C - Floor 3 (Day 20),Hyderabad Financial District,Vikramaditya Roy,16.63,15.57,10,8,57.5,91.3,Good,1.32
+Tower C - Floor 3 (Day 21),Hyderabad Financial District,Vikramaditya Roy,17.45,16.47,11,9,57.5,69.5,Good,1.23
+Tower C - Floor 3 (Day 22),Hyderabad Financial District,Vikramaditya Roy,18.29,17.23,19,15,95.0,96.8,Good,1.32
+Tower C - Floor 3 (Day 23),Hyderabad Financial District,Vikramaditya Roy,19.12,18.02,10,8,70.0,76.1,Good,1.37
+Tower C - Floor 3 (Day 24),Hyderabad Financial District,Vikramaditya Roy,19.95,18.83,20,16,70.0,83.5,Good,1.4
+Tower C - Floor 3 (Day 25),Hyderabad Financial District,Vikramaditya Roy,20.78,19.54,19,15,95.0,93.2,Good,1.55
+Tower C - Floor 3 (Day 26),Hyderabad Financial District,Vikramaditya Roy,21.62,20.42,24,19,57.5,74.9,Good,1.5
+Tower C - Floor 3 (Day 27),Hyderabad Financial District,Vikramaditya Roy,22.44,21.1,12,10,82.5,71.2,Fair,1.68
+Tower C - Floor 3 (Day 28),Hyderabad Financial District,Vikramaditya Roy,23.29,22.04,14,11,82.5,78.4,Good,1.56
+Tower C - Floor 3 (Day 29),Hyderabad Financial District,Vikramaditya Roy,24.12,22.94,15,12,82.5,77.2,Good,1.48
+Tower C - Floor 3 (Day 30),Hyderabad Financial District,Vikramaditya Roy,24.95,23.85,19,15,70.0,70.4,Good,1.38
+Tower C - Floor 3 (Day 31),Hyderabad Financial District,Vikramaditya Roy,25.78,24.72,15,12,57.5,76.6,Good,1.33
+Tower C - Floor 3 (Day 32),Hyderabad Financial District,Vikramaditya Roy,26.62,25.48,21,17,95.0,86.3,Fair,1.42
+Tower C - Floor 3 (Day 33),Hyderabad Financial District,Vikramaditya Roy,27.45,26.23,19,15,57.5,100.0,Good,1.52
+Tower C - Floor 3 (Day 34),Hyderabad Financial District,Vikramaditya Roy,28.29,27.16,20,16,82.5,77.2,Good,1.41
+Tower C - Floor 3 (Day 35),Hyderabad Financial District,Vikramaditya Roy,29.12,27.92,18,14,57.5,73.1,Good,1.5
+Tower C - Floor 3 (Day 36),Hyderabad Financial District,Vikramaditya Roy,29.96,28.78,19,15,57.5,77.1,Good,1.47
+Tower C - Floor 3 (Day 37),Hyderabad Financial District,Vikramaditya Roy,30.78,29.64,22,18,57.5,90.1,Good,1.43
+Tower C - Floor 3 (Day 38),Hyderabad Financial District,Vikramaditya Roy,31.62,30.48,11,9,95.0,60.3,Good,1.43
+Tower C - Floor 3 (Day 39),Hyderabad Financial District,Vikramaditya Roy,32.45,31.15,24,19,70.0,100.0,Fair,1.62
+Tower C - Floor 3 (Day 40),Hyderabad Financial District,Vikramaditya Roy,33.28,32.03,16,13,82.5,65.9,Good,1.56
+Tower C - Floor 3 (Day 41),Hyderabad Financial District,Vikramaditya Roy,34.11,32.87,12,10,82.5,100.0,Good,1.55
+Tower C - Floor 3 (Day 42),Hyderabad Financial District,Vikramaditya Roy,34.94,33.68,21,17,95.0,88.4,Good,1.58
+Tower C - Floor 3 (Day 43),Hyderabad Financial District,Vikramaditya Roy,35.78,34.5,24,19,82.5,76.8,Good,1.6
+Tower C - Floor 3 (Day 44),Hyderabad Financial District,Vikramaditya Roy,36.62,35.24,15,12,82.5,76.6,Good,1.72
+Tower C - Floor 3 (Day 45),Hyderabad Financial District,Vikramaditya Roy,37.44,35.97,19,15,82.5,70.4,Good,1.84
+Tower C - Floor 3 (Day 46),Hyderabad Financial District,Vikramaditya Roy,38.27,36.75,19,15,82.5,80.3,Good,1.9
+Tower C - Floor 3 (Day 47),Hyderabad Financial District,Vikramaditya Roy,39.11,37.65,15,12,57.5,68.0,Good,1.82
+Tower C - Floor 3 (Day 48),Hyderabad Financial District,Vikramaditya Roy,39.94,38.52,22,18,95.0,71.9,Good,1.78
+Tower C - Floor 3 (Day 49),Hyderabad Financial District,Vikramaditya Roy,40.77,39.2,20,16,57.5,69.4,Fair,1.96
+Tower C - Floor 3 (Day 50),Hyderabad Financial District,Vikramaditya Roy,41.6,40.1,16,13,57.5,76.3,Good,1.88
+Tower C - Floor 3 (Day 51),Hyderabad Financial District,Vikramaditya Roy,42.43,40.8,24,19,57.5,100.0,Good,2.04
+Tower C - Floor 3 (Day 52),Hyderabad Financial District,Vikramaditya Roy,43.26,41.55,11,9,82.5,63.0,Good,2.14
+Tower C - Floor 3 (Day 53),Hyderabad Financial District,Vikramaditya Roy,44.09,42.34,19,15,82.5,79.8,Good,2.19
+Tower C - Floor 3 (Day 54),Hyderabad Financial District,Vikramaditya Roy,44.92,43.06,10,8,70.0,57.3,Fair,2.33
+Tower C - Floor 3 (Day 55),Hyderabad Financial District,Vikramaditya Roy,45.74,43.76,20,16,95.0,87.4,Good,2.48
+Tower C - Floor 3 (Day 56),Hyderabad Financial District,Vikramaditya Roy,46.58,44.53,19,15,95.0,80.0,Fair,2.56
+Tower C - Floor 3 (Day 57),Hyderabad Financial District,Vikramaditya Roy,47.4,45.22,21,17,70.0,72.6,Good,2.73
+Tower C - Floor 3 (Day 58),Hyderabad Financial District,Vikramaditya Roy,48.24,45.95,24,19,82.5,68.9,Fair,2.86
+Tower C - Floor 3 (Day 59),Hyderabad Financial District,Vikramaditya Roy,49.07,46.75,24,19,95.0,68.7,Good,2.9
+Tower C - Floor 3 (Day 60),Hyderabad Financial District,Vikramaditya Roy,49.9,47.43,24,19,95.0,72.4,Good,3.09
+Tower C - Floor 3 (Day 61),Hyderabad Financial District,Vikramaditya Roy,50.73,48.24,19,15,82.5,66.9,Good,3.11
+Tower C - Floor 3 (Day 62),Hyderabad Financial District,Vikramaditya Roy,51.56,49.05,22,18,57.5,100.0,Good,3.14
+Tower C - Floor 3 (Day 63),Hyderabad Financial District,Vikramaditya Roy,52.39,49.89,14,11,95.0,69.5,Good,3.13
+Tower C - Floor 3 (Day 64),Hyderabad Financial District,Vikramaditya Roy,53.22,50.68,21,17,57.5,79.7,Good,3.18
+Tower C - Floor 3 (Day 65),Hyderabad Financial District,Vikramaditya Roy,54.06,51.53,19,15,95.0,89.3,Good,3.16
+Tower C - Floor 3 (Day 66),Hyderabad Financial District,Vikramaditya Roy,54.9,52.42,12,10,82.5,72.6,Good,3.1
+Tower C - Floor 3 (Day 67),Hyderabad Financial District,Vikramaditya Roy,55.73,53.27,21,17,82.5,96.5,Good,3.08
+Tower C - Floor 3 (Day 68),Hyderabad Financial District,Vikramaditya Roy,56.57,54.21,22,18,57.5,50.0,Good,2.95
+Tower C - Floor 3 (Day 69),Hyderabad Financial District,Vikramaditya Roy,57.4,54.96,12,10,70.0,70.1,Good,3.05
+Tower C - Floor 3 (Day 70),Hyderabad Financial District,Vikramaditya Roy,58.23,55.77,19,15,82.5,90.1,Good,3.07
+Tower C - Floor 3 (Day 71),Hyderabad Financial District,Vikramaditya Roy,59.07,56.62,21,17,57.5,72.9,Good,3.06
+Tower C - Floor 3 (Day 72),Hyderabad Financial District,Vikramaditya Roy,59.91,57.45,14,11,57.5,84.0,Good,3.07
+Tower C - Floor 3 (Day 73),Hyderabad Financial District,Vikramaditya Roy,60.72,58.13,20,16,70.0,88.4,Fair,3.24
+Tower C - Floor 3 (Day 74),Hyderabad Financial District,Vikramaditya Roy,61.56,59.01,11,9,95.0,68.3,Good,3.19
+Tower C - Floor 3 (Day 75),Hyderabad Financial District,Vikramaditya Roy,62.4,59.91,24,19,82.5,84.0,Good,3.11
+Tower C - Floor 3 (Day 76),Hyderabad Financial District,Vikramaditya Roy,63.23,60.66,10,8,57.5,92.9,Fair,3.21
+Tower C - Floor 3 (Day 77),Hyderabad Financial District,Vikramaditya Roy,64.05,61.47,12,10,70.0,87.3,Good,3.23
+Tower C - Floor 3 (Day 78),Hyderabad Financial District,Vikramaditya Roy,64.89,62.23,15,12,70.0,92.5,Good,3.32
+Tower C - Floor 3 (Day 79),Hyderabad Financial District,Vikramaditya Roy,65.72,63.16,18,14,57.5,70.1,Good,3.2
+Tower C - Floor 3 (Day 80),Hyderabad Financial District,Vikramaditya Roy,66.56,63.98,15,12,95.0,79.4,Good,3.23
+Tower C - Floor 3 (Day 81),Hyderabad Financial District,Vikramaditya Roy,67.39,64.88,15,12,57.5,97.3,Good,3.14
+Tower C - Floor 3 (Day 82),Hyderabad Financial District,Vikramaditya Roy,68.23,65.62,16,13,70.0,90.6,Fair,3.26
+Tower C - Floor 3 (Day 83),Hyderabad Financial District,Vikramaditya Roy,69.05,66.34,18,14,95.0,84.0,Fair,3.39
+Tower C - Floor 3 (Day 84),Hyderabad Financial District,Vikramaditya Roy,69.89,67.13,15,12,82.5,66.6,Good,3.45
+Tower C - Floor 3 (Day 85),Hyderabad Financial District,Vikramaditya Roy,70.72,67.96,20,16,57.5,50.0,Good,3.45
+Tower C - Floor 3 (Day 86),Hyderabad Financial District,Vikramaditya Roy,71.56,68.86,18,14,57.5,79.1,Good,3.37
+Tower C - Floor 3 (Day 87),Hyderabad Financial District,Vikramaditya Roy,72.39,69.65,20,16,95.0,72.7,Good,3.42
+Tower C - Floor 3 (Day 88),Hyderabad Financial District,Vikramaditya Roy,73.22,70.43,11,9,57.5,100.0,Good,3.49
+Tower C - Floor 3 (Day 89),Hyderabad Financial District,Vikramaditya Roy,74.06,71.24,20,16,95.0,86.8,Good,3.52
+Tower C - Floor 3 (Day 90),Hyderabad Financial District,Vikramaditya Roy,74.88,72.09,11,9,57.5,90.1,Good,3.49
+Tower C - Floor 3 (Day 91),Hyderabad Financial District,Vikramaditya Roy,75.73,73.04,24,19,82.5,70.9,Good,3.36
+Tower C - Floor 3 (Day 92),Hyderabad Financial District,Vikramaditya Roy,76.57,74.04,20,16,57.5,81.0,Good,3.16
+Tower C - Floor 3 (Day 93),Hyderabad Financial District,Vikramaditya Roy,77.4,74.87,21,17,82.5,66.9,Good,3.16
+Tower C - Floor 3 (Day 94),Hyderabad Financial District,Vikramaditya Roy,78.23,75.53,21,17,95.0,72.8,Fair,3.37
+Tower C - Floor 3 (Day 95),Hyderabad Financial District,Vikramaditya Roy,79.05,76.24,21,17,82.5,89.3,Fair,3.51
+Tower C - Floor 3 (Day 96),Hyderabad Financial District,Vikramaditya Roy,79.88,77.18,15,12,57.5,61.4,Good,3.38
+Tower C - Floor 3 (Day 97),Hyderabad Financial District,Vikramaditya Roy,80.71,77.93,12,10,70.0,72.8,Good,3.48
+Tower C - Floor 3 (Day 98),Hyderabad Financial District,Vikramaditya Roy,81.55,78.71,19,15,82.5,100.0,Good,3.55
+Tower C - Floor 3 (Day 99),Hyderabad Financial District,Vikramaditya Roy,82.38,79.46,10,8,70.0,82.9,Fair,3.65
+Tower C - Floor 3 (Day 100),Hyderabad Financial District,Vikramaditya Roy,83.21,80.29,22,18,82.5,50.0,Good,3.65
+Tower C - Floor 3 (Day 101),Hyderabad Financial District,Vikramaditya Roy,84.05,81.16,15,12,95.0,84.2,Good,3.61
+Tower C - Floor 3 (Day 102),Hyderabad Financial District,Vikramaditya Roy,84.88,81.98,10,8,95.0,71.1,Good,3.63
+Tower C - Floor 3 (Day 103),Hyderabad Financial District,Vikramaditya Roy,85.71,82.78,12,10,70.0,63.7,Good,3.66
+Tower C - Floor 3 (Day 104),Hyderabad Financial District,Vikramaditya Roy,86.55,83.59,11,9,82.5,50.0,Good,3.7
+Tower C - Floor 3 (Day 105),Hyderabad Financial District,Vikramaditya Roy,87.39,84.62,19,15,70.0,81.3,Good,3.46
+Tower C - Floor 3 (Day 106),Hyderabad Financial District,Vikramaditya Roy,88.22,85.37,12,10,82.5,89.7,Fair,3.56
+Tower C - Floor 3 (Day 107),Hyderabad Financial District,Vikramaditya Roy,89.05,86.32,22,18,82.5,50.0,Good,3.41
+Tower C - Floor 3 (Day 108),Hyderabad Financial District,Vikramaditya Roy,89.88,87.09,18,14,57.5,90.8,Good,3.49
+Tower C - Floor 3 (Day 109),Hyderabad Financial District,Vikramaditya Roy,90.72,87.95,19,15,57.5,61.3,Good,3.46
+Tower C - Floor 3 (Day 110),Hyderabad Financial District,Vikramaditya Roy,91.55,88.79,24,19,95.0,75.9,Good,3.45
+Tower C - Floor 3 (Day 111),Hyderabad Financial District,Vikramaditya Roy,92.38,89.44,20,16,70.0,55.2,Fair,3.67
+Tower C - Floor 3 (Day 112),Hyderabad Financial District,Vikramaditya Roy,93.22,90.32,15,12,70.0,59.0,Good,3.62
+Tower C - Floor 3 (Day 113),Hyderabad Financial District,Vikramaditya Roy,94.05,91.15,21,17,82.5,62.4,Good,3.62
+Tower C - Floor 3 (Day 114),Hyderabad Financial District,Vikramaditya Roy,94.88,92.05,10,8,95.0,74.7,Good,3.54
+Tower C - Floor 3 (Day 115),Hyderabad Financial District,Vikramaditya Roy,95.72,92.8,24,19,95.0,85.0,Good,3.65
+Tower C - Floor 3 (Day 116),Hyderabad Financial District,Vikramaditya Roy,96.55,93.57,22,18,95.0,76.8,Good,3.72
+Tower C - Floor 3 (Day 117),Hyderabad Financial District,Vikramaditya Roy,97.38,94.52,18,14,70.0,80.2,Good,3.58
+Tower C - Floor 3 (Day 118),Hyderabad Financial District,Vikramaditya Roy,98.22,95.45,18,14,70.0,60.6,Good,3.46
+Tower C - Floor 3 (Day 119),Hyderabad Financial District,Vikramaditya Roy,99.05,96.3,24,19,95.0,73.7,Good,3.44
+Tower C - Floor 3 (Day 120),Hyderabad Financial District,Vikramaditya Roy,99.88,96.96,15,12,95.0,89.3,Fair,3.65
+Tower C - Floor 4 (Day 1),Hyderabad Financial District,Vikramaditya Roy,0.83,0.8,21,17,82.5,79.3,Good,0.04
+Tower C - Floor 4 (Day 2),Hyderabad Financial District,Vikramaditya Roy,1.66,1.52,24,19,82.5,81.5,Fair,0.17
+Tower C - Floor 4 (Day 3),Hyderabad Financial District,Vikramaditya Roy,2.49,2.3,10,8,57.5,82.6,Good,0.24
+Tower C - Floor 4 (Day 4),Hyderabad Financial District,Vikramaditya Roy,3.32,3.07,16,13,70.0,84.5,Good,0.31
+Tower C - Floor 4 (Day 5),Hyderabad Financial District,Vikramaditya Roy,4.15,3.84,19,15,70.0,94.3,Fair,0.39
+Tower C - Floor 4 (Day 6),Hyderabad Financial District,Vikramaditya Roy,4.98,4.59,12,10,82.5,78.7,Good,0.49
+Tower C - Floor 4 (Day 7),Hyderabad Financial District,Vikramaditya Roy,5.81,5.43,15,12,82.5,82.8,Fair,0.48
+Tower C - Floor 4 (Day 8),Hyderabad Financial District,Vikramaditya Roy,6.66,6.28,14,11,95.0,88.1,Good,0.47
+Tower C - Floor 4 (Day 9),Hyderabad Financial District,Vikramaditya Roy,7.48,7.05,24,19,95.0,56.6,Good,0.54
+Tower C - Floor 4 (Day 10),Hyderabad Financial District,Vikramaditya Roy,8.32,7.95,15,12,57.5,73.5,Good,0.46
+Tower C - Floor 4 (Day 11),Hyderabad Financial District,Vikramaditya Roy,9.16,8.8,18,14,82.5,76.5,Good,0.45
+Tower C - Floor 4 (Day 12),Hyderabad Financial District,Vikramaditya Roy,9.99,9.61,18,14,95.0,76.5,Good,0.47
+Tower C - Floor 4 (Day 13),Hyderabad Financial District,Vikramaditya Roy,10.82,10.43,16,13,70.0,80.7,Good,0.49
+Tower C - Floor 4 (Day 14),Hyderabad Financial District,Vikramaditya Roy,11.65,11.19,16,13,95.0,82.1,Good,0.57
+Tower C - Floor 4 (Day 15),Hyderabad Financial District,Vikramaditya Roy,12.49,12.09,22,18,70.0,83.5,Good,0.5
+Tower C - Floor 4 (Day 16),Hyderabad Financial District,Vikramaditya Roy,13.32,12.88,15,12,57.5,91.2,Good,0.55
+Tower C - Floor 4 (Day 17),Hyderabad Financial District,Vikramaditya Roy,14.15,13.73,20,16,70.0,66.2,Good,0.53
+Tower C - Floor 4 (Day 18),Hyderabad Financial District,Vikramaditya Roy,14.98,14.56,15,12,70.0,70.2,Good,0.53
+Tower C - Floor 4 (Day 19),Hyderabad Financial District,Vikramaditya Roy,15.82,15.39,20,16,95.0,91.1,Good,0.54
+Tower C - Floor 4 (Day 20),Hyderabad Financial District,Vikramaditya Roy,16.65,16.16,22,18,70.0,81.3,Good,0.61
+Tower C - Floor 4 (Day 21),Hyderabad Financial District,Vikramaditya Roy,17.48,17.03,22,18,70.0,50.0,Good,0.56
+Tower C - Floor 4 (Day 22),Hyderabad Financial District,Vikramaditya Roy,18.31,17.73,24,19,82.5,80.3,Fair,0.73
+Tower C - Floor 4 (Day 23),Hyderabad Financial District,Vikramaditya Roy,19.13,18.42,22,18,82.5,88.0,Good,0.89
+Tower C - Floor 4 (Day 24),Hyderabad Financial District,Vikramaditya Roy,19.97,19.3,19,15,70.0,73.1,Good,0.84
+Tower C - Floor 4 (Day 25),Hyderabad Financial District,Vikramaditya Roy,20.81,20.19,14,11,70.0,69.3,Good,0.78
+Tower C - Floor 4 (Day 26),Hyderabad Financial District,Vikramaditya Roy,21.64,20.9,18,14,57.5,100.0,Good,0.92
+Tower C - Floor 4 (Day 27),Hyderabad Financial District,Vikramaditya Roy,22.47,21.72,14,11,70.0,76.2,Good,0.94
+Tower C - Floor 4 (Day 28),Hyderabad Financial District,Vikramaditya Roy,23.29,22.36,18,14,95.0,85.5,Fair,1.16
+Tower C - Floor 4 (Day 29),Hyderabad Financial District,Vikramaditya Roy,24.12,23.07,24,19,57.5,84.2,Fair,1.31
+Tower C - Floor 4 (Day 30),Hyderabad Financial District,Vikramaditya Roy,24.96,23.91,22,18,57.5,53.7,Fair,1.31
+Tower C - Floor 4 (Day 31),Hyderabad Financial District,Vikramaditya Roy,25.79,24.71,24,19,82.5,69.1,Good,1.35
+Tower C - Floor 4 (Day 32),Hyderabad Financial District,Vikramaditya Roy,26.62,25.52,14,11,95.0,88.2,Good,1.38
+Tower C - Floor 4 (Day 33),Hyderabad Financial District,Vikramaditya Roy,27.45,26.18,24,19,57.5,100.0,Fair,1.59
+Tower C - Floor 4 (Day 34),Hyderabad Financial District,Vikramaditya Roy,28.27,26.96,15,12,82.5,80.2,Good,1.64
+Tower C - Floor 4 (Day 35),Hyderabad Financial District,Vikramaditya Roy,29.11,27.68,18,14,95.0,68.2,Fair,1.79
+Tower C - Floor 4 (Day 36),Hyderabad Financial District,Vikramaditya Roy,29.94,28.48,11,9,70.0,75.7,Good,1.82
+Tower C - Floor 4 (Day 37),Hyderabad Financial District,Vikramaditya Roy,30.78,29.42,22,18,57.5,100.0,Good,1.7
+Tower C - Floor 4 (Day 38),Hyderabad Financial District,Vikramaditya Roy,31.61,30.29,16,13,70.0,73.2,Good,1.65
+Tower C - Floor 4 (Day 39),Hyderabad Financial District,Vikramaditya Roy,32.45,31.2,10,8,70.0,79.5,Good,1.56
+Tower C - Floor 4 (Day 40),Hyderabad Financial District,Vikramaditya Roy,33.27,31.97,18,14,95.0,97.9,Good,1.63
+Tower C - Floor 4 (Day 41),Hyderabad Financial District,Vikramaditya Roy,34.11,32.86,19,15,95.0,58.8,Good,1.56
+Tower C - Floor 4 (Day 42),Hyderabad Financial District,Vikramaditya Roy,34.95,33.73,11,9,57.5,100.0,Good,1.52
+Tower C - Floor 4 (Day 43),Hyderabad Financial District,Vikramaditya Roy,35.78,34.68,14,11,82.5,83.2,Good,1.38
+Tower C - Floor 4 (Day 44),Hyderabad Financial District,Vikramaditya Roy,36.62,35.53,20,16,82.5,76.4,Good,1.36
+Tower C - Floor 4 (Day 45),Hyderabad Financial District,Vikramaditya Roy,37.46,36.28,20,16,82.5,74.6,Good,1.47
+Tower C - Floor 4 (Day 46),Hyderabad Financial District,Vikramaditya Roy,38.29,37.17,12,10,95.0,67.3,Good,1.4
+Tower C - Floor 4 (Day 47),Hyderabad Financial District,Vikramaditya Roy,39.12,37.94,20,16,70.0,69.9,Good,1.47
+Tower C - Floor 4 (Day 48),Hyderabad Financial District,Vikramaditya Roy,39.95,38.72,12,10,57.5,90.4,Good,1.54
+Tower C - Floor 4 (Day 49),Hyderabad Financial District,Vikramaditya Roy,40.78,39.42,10,8,70.0,86.3,Fair,1.7
+Tower C - Floor 4 (Day 50),Hyderabad Financial District,Vikramaditya Roy,41.61,40.18,11,9,70.0,50.0,Good,1.79
+Tower C - Floor 4 (Day 51),Hyderabad Financial District,Vikramaditya Roy,42.44,41.02,15,12,70.0,90.7,Good,1.77
+Tower C - Floor 4 (Day 52),Hyderabad Financial District,Vikramaditya Roy,43.27,41.81,11,9,70.0,90.1,Fair,1.83
+Tower C - Floor 4 (Day 53),Hyderabad Financial District,Vikramaditya Roy,44.1,42.6,11,9,95.0,77.9,Good,1.88
+Tower C - Floor 4 (Day 54),Hyderabad Financial District,Vikramaditya Roy,44.95,43.53,19,15,82.5,80.3,Good,1.77
+Tower C - Floor 4 (Day 55),Hyderabad Financial District,Vikramaditya Roy,45.78,44.4,22,18,57.5,86.2,Good,1.72
+Tower C - Floor 4 (Day 56),Hyderabad Financial District,Vikramaditya Roy,46.6,45.06,19,15,82.5,90.2,Good,1.93
+Tower C - Floor 4 (Day 57),Hyderabad Financial District,Vikramaditya Roy,47.44,45.94,20,16,57.5,73.3,Good,1.87
+Tower C - Floor 4 (Day 58),Hyderabad Financial District,Vikramaditya Roy,48.28,46.87,16,13,57.5,62.6,Good,1.76
+Tower C - Floor 4 (Day 59),Hyderabad Financial District,Vikramaditya Roy,49.11,47.77,24,19,70.0,97.7,Good,1.67
+Tower C - Floor 4 (Day 60),Hyderabad Financial District,Vikramaditya Roy,49.95,48.61,24,19,57.5,75.7,Good,1.67
+Tower C - Floor 4 (Day 61),Hyderabad Financial District,Vikramaditya Roy,50.77,49.42,19,15,70.0,83.0,Good,1.69
+Tower C - Floor 4 (Day 62),Hyderabad Financial District,Vikramaditya Roy,51.61,50.07,24,19,82.5,93.0,Good,1.92
+Tower C - Floor 4 (Day 63),Hyderabad Financial District,Vikramaditya Roy,52.43,50.77,22,18,95.0,87.1,Fair,2.07
+Tower C - Floor 4 (Day 64),Hyderabad Financial District,Vikramaditya Roy,53.27,51.54,10,8,82.5,68.6,Fair,2.16
+Tower C - Floor 4 (Day 65),Hyderabad Financial District,Vikramaditya Roy,54.09,52.26,22,18,70.0,64.5,Fair,2.29
+Tower C - Floor 4 (Day 66),Hyderabad Financial District,Vikramaditya Roy,54.92,52.98,24,19,82.5,100.0,Good,2.42
+Tower C - Floor 4 (Day 67),Hyderabad Financial District,Vikramaditya Roy,55.74,53.72,22,18,70.0,79.5,Good,2.53
+Tower C - Floor 4 (Day 68),Hyderabad Financial District,Vikramaditya Roy,56.59,54.67,21,17,70.0,77.9,Good,2.4
+Tower C - Floor 4 (Day 69),Hyderabad Financial District,Vikramaditya Roy,57.42,55.64,12,10,95.0,78.0,Good,2.23
+Tower C - Floor 4 (Day 70),Hyderabad Financial District,Vikramaditya Roy,58.27,56.61,24,19,70.0,95.2,Good,2.07
+Tower C - Floor 4 (Day 71),Hyderabad Financial District,Vikramaditya Roy,59.09,57.46,24,19,82.5,70.7,Good,2.04
+Tower C - Floor 4 (Day 72),Hyderabad Financial District,Vikramaditya Roy,59.93,58.09,16,13,70.0,66.0,Fair,2.3
+Tower C - Floor 4 (Day 73),Hyderabad Financial District,Vikramaditya Roy,60.75,58.96,21,17,57.5,86.9,Good,2.24
+Tower C - Floor 4 (Day 74),Hyderabad Financial District,Vikramaditya Roy,61.59,59.77,24,19,70.0,68.0,Good,2.28
+Tower C - Floor 4 (Day 75),Hyderabad Financial District,Vikramaditya Roy,62.43,60.58,15,12,70.0,61.8,Good,2.31
+Tower C - Floor 4 (Day 76),Hyderabad Financial District,Vikramaditya Roy,63.25,61.38,19,15,70.0,80.8,Good,2.34
+Tower C - Floor 4 (Day 77),Hyderabad Financial District,Vikramaditya Roy,64.09,62.26,10,8,57.5,80.8,Good,2.29
+Tower C - Floor 4 (Day 78),Hyderabad Financial District,Vikramaditya Roy,64.93,63.22,18,14,95.0,57.1,Good,2.14
+Tower C - Floor 4 (Day 79),Hyderabad Financial District,Vikramaditya Roy,65.76,64.07,11,9,82.5,72.8,Good,2.11
+Tower C - Floor 4 (Day 80),Hyderabad Financial District,Vikramaditya Roy,66.59,64.8,10,8,57.5,58.7,Good,2.24
+Tower C - Floor 4 (Day 81),Hyderabad Financial District,Vikramaditya Roy,67.43,65.67,16,13,95.0,96.6,Good,2.2
+Tower C - Floor 4 (Day 82),Hyderabad Financial District,Vikramaditya Roy,68.27,66.65,14,11,57.5,99.0,Good,2.02
+Tower C - Floor 4 (Day 83),Hyderabad Financial District,Vikramaditya Roy,69.09,67.41,22,18,95.0,72.1,Good,2.1
+Tower C - Floor 4 (Day 84),Hyderabad Financial District,Vikramaditya Roy,69.93,68.24,24,19,82.5,95.7,Good,2.11
+Tower C - Floor 4 (Day 85),Hyderabad Financial District,Vikramaditya Roy,70.77,69.15,22,18,95.0,56.8,Good,2.02
+Tower C - Floor 4 (Day 86),Hyderabad Financial District,Vikramaditya Roy,71.6,70.05,16,13,95.0,61.4,Good,1.94
+Tower C - Floor 4 (Day 87),Hyderabad Financial District,Vikramaditya Roy,72.43,70.8,20,16,82.5,72.3,Fair,2.04
+Tower C - Floor 4 (Day 88),Hyderabad Financial District,Vikramaditya Roy,73.26,71.59,21,17,95.0,77.7,Good,2.09
+Tower C - Floor 4 (Day 89),Hyderabad Financial District,Vikramaditya Roy,74.1,72.45,22,18,82.5,85.1,Good,2.06
+Tower C - Floor 4 (Day 90),Hyderabad Financial District,Vikramaditya Roy,74.94,73.38,15,12,95.0,100.0,Good,1.95
+Tower C - Floor 4 (Day 91),Hyderabad Financial District,Vikramaditya Roy,75.77,74.12,15,12,82.5,59.6,Good,2.06
+Tower C - Floor 4 (Day 92),Hyderabad Financial District,Vikramaditya Roy,76.6,75.01,14,11,70.0,87.3,Good,1.99
+Tower C - Floor 4 (Day 93),Hyderabad Financial District,Vikramaditya Roy,77.43,75.8,20,16,95.0,88.2,Good,2.04
+Tower C - Floor 4 (Day 94),Hyderabad Financial District,Vikramaditya Roy,78.28,76.79,14,11,70.0,73.2,Good,1.86
+Tower C - Floor 4 (Day 95),Hyderabad Financial District,Vikramaditya Roy,79.1,77.62,15,12,95.0,76.0,Good,1.85
+Tower C - Floor 4 (Day 96),Hyderabad Financial District,Vikramaditya Roy,79.93,78.31,24,19,95.0,66.7,Fair,2.03
+Tower C - Floor 4 (Day 97),Hyderabad Financial District,Vikramaditya Roy,80.76,79.11,19,15,95.0,73.0,Good,2.06
+Tower C - Floor 4 (Day 98),Hyderabad Financial District,Vikramaditya Roy,81.6,79.88,15,12,70.0,100.0,Good,2.15
+Tower C - Floor 4 (Day 99),Hyderabad Financial District,Vikramaditya Roy,82.41,80.51,15,12,82.5,87.5,Fair,2.38
+Tower C - Floor 4 (Day 100),Hyderabad Financial District,Vikramaditya Roy,83.25,81.3,22,18,70.0,87.2,Good,2.44
+Tower C - Floor 4 (Day 101),Hyderabad Financial District,Vikramaditya Roy,84.09,82.2,16,13,57.5,92.1,Good,2.36
+Tower C - Floor 4 (Day 102),Hyderabad Financial District,Vikramaditya Roy,84.92,83.0,10,8,82.5,78.8,Good,2.4
+Tower C - Floor 4 (Day 103),Hyderabad Financial District,Vikramaditya Roy,85.76,83.91,24,19,57.5,100.0,Good,2.31
+Tower C - Floor 4 (Day 104),Hyderabad Financial District,Vikramaditya Roy,86.59,84.76,19,15,82.5,87.9,Good,2.29
+Tower C - Floor 4 (Day 105),Hyderabad Financial District,Vikramaditya Roy,87.42,85.49,10,8,57.5,65.6,Good,2.41
+Tower C - Floor 4 (Day 106),Hyderabad Financial District,Vikramaditya Roy,88.25,86.34,18,14,57.5,81.3,Good,2.39
+Tower C - Floor 4 (Day 107),Hyderabad Financial District,Vikramaditya Roy,89.09,87.19,22,18,95.0,87.1,Good,2.38
+Tower C - Floor 4 (Day 108),Hyderabad Financial District,Vikramaditya Roy,89.92,87.95,15,12,95.0,98.1,Good,2.46
+Tower C - Floor 4 (Day 109),Hyderabad Financial District,Vikramaditya Roy,90.75,88.85,11,9,70.0,83.7,Good,2.38
+Tower C - Floor 4 (Day 110),Hyderabad Financial District,Vikramaditya Roy,91.59,89.71,19,15,57.5,79.3,Good,2.35
+Tower C - Floor 4 (Day 111),Hyderabad Financial District,Vikramaditya Roy,92.41,90.41,22,18,70.0,58.8,Good,2.5
+Tower C - Floor 4 (Day 112),Hyderabad Financial District,Vikramaditya Roy,93.26,91.33,21,17,82.5,72.6,Good,2.41
+Tower C - Floor 4 (Day 113),Hyderabad Financial District,Vikramaditya Roy,94.08,92.08,11,9,82.5,88.7,Fair,2.5
+Tower C - Floor 4 (Day 114),Hyderabad Financial District,Vikramaditya Roy,94.91,92.85,16,13,82.5,70.9,Good,2.58
+Tower C - Floor 4 (Day 115),Hyderabad Financial District,Vikramaditya Roy,95.75,93.57,19,15,82.5,84.4,Good,2.72
+Tower C - Floor 4 (Day 116),Hyderabad Financial District,Vikramaditya Roy,96.58,94.44,21,17,57.5,74.7,Good,2.68
+Tower C - Floor 4 (Day 117),Hyderabad Financial District,Vikramaditya Roy,97.41,95.35,14,11,57.5,62.3,Good,2.58
+Tower C - Floor 4 (Day 118),Hyderabad Financial District,Vikramaditya Roy,98.25,96.23,21,17,82.5,86.9,Good,2.52
+Tower C - Floor 4 (Day 119),Hyderabad Financial District,Vikramaditya Roy,99.08,97.1,11,9,95.0,75.5,Good,2.48
+Tower C - Floor 4 (Day 120),Hyderabad Financial District,Vikramaditya Roy,99.92,97.74,10,8,57.5,69.4,Fair,2.72
+Tower C - Floor 5 (Day 1),Hyderabad Financial District,Vikramaditya Roy,0.84,0.82,15,12,95.0,64.8,Good,0.02
+Tower C - Floor 5 (Day 2),Hyderabad Financial District,Vikramaditya Roy,1.69,1.69,20,16,82.5,75.3,Good,0.0
+Tower C - Floor 5 (Day 3),Hyderabad Financial District,Vikramaditya Roy,2.5,2.5,24,19,70.0,66.4,Good,0.0
+Tower C - Floor 5 (Day 4),Hyderabad Financial District,Vikramaditya Roy,3.35,3.35,14,11,57.5,74.9,Good,0.0
+Tower C - Floor 5 (Day 5),Hyderabad Financial District,Vikramaditya Roy,4.2,4.2,14,11,57.5,72.2,Good,0.0
+Tower C - Floor 5 (Day 6),Hyderabad Financial District,Vikramaditya Roy,5.0,4.9,24,19,70.0,77.9,Fair,0.12
+Tower C - Floor 5 (Day 7),Hyderabad Financial District,Vikramaditya Roy,5.84,5.82,11,9,70.0,93.6,Good,0.02
+Tower C - Floor 5 (Day 8),Hyderabad Financial District,Vikramaditya Roy,6.67,6.65,20,16,70.0,64.7,Good,0.02
+Tower C - Floor 5 (Day 9),Hyderabad Financial District,Vikramaditya Roy,7.54,7.54,16,13,57.5,76.9,Good,0.0
+Tower C - Floor 5 (Day 10),Hyderabad Financial District,Vikramaditya Roy,8.33,8.26,15,12,95.0,72.1,Good,0.09
+Tower C - Floor 5 (Day 11),Hyderabad Financial District,Vikramaditya Roy,9.16,8.98,12,10,95.0,75.7,Fair,0.22
+Tower C - Floor 5 (Day 12),Hyderabad Financial District,Vikramaditya Roy,9.99,9.87,10,8,70.0,72.4,Good,0.15
+Tower C - Floor 5 (Day 13),Hyderabad Financial District,Vikramaditya Roy,10.82,10.52,15,12,57.5,64.9,Good,0.38
+Tower C - Floor 5 (Day 14),Hyderabad Financial District,Vikramaditya Roy,11.65,11.22,18,14,70.0,81.9,Fair,0.54
+Tower C - Floor 5 (Day 15),Hyderabad Financial District,Vikramaditya Roy,12.48,12.01,24,19,57.5,98.5,Good,0.59
+Tower C - Floor 5 (Day 16),Hyderabad Financial District,Vikramaditya Roy,13.31,12.85,22,18,57.5,58.9,Good,0.58
+Tower C - Floor 5 (Day 17),Hyderabad Financial District,Vikramaditya Roy,14.15,13.58,22,18,95.0,97.3,Good,0.71
+Tower C - Floor 5 (Day 18),Hyderabad Financial District,Vikramaditya Roy,14.97,14.34,24,19,82.5,82.0,Good,0.79
+Tower C - Floor 5 (Day 19),Hyderabad Financial District,Vikramaditya Roy,15.81,15.11,24,19,95.0,61.2,Fair,0.87
+Tower C - Floor 5 (Day 20),Hyderabad Financial District,Vikramaditya Roy,16.64,15.92,10,8,82.5,74.1,Good,0.9
+Tower C - Floor 5 (Day 21),Hyderabad Financial District,Vikramaditya Roy,17.46,16.72,18,14,95.0,57.4,Good,0.93
+Tower C - Floor 5 (Day 22),Hyderabad Financial District,Vikramaditya Roy,18.29,17.41,11,9,95.0,63.6,Good,1.1
+Tower C - Floor 5 (Day 23),Hyderabad Financial District,Vikramaditya Roy,19.13,18.16,19,15,82.5,95.7,Good,1.21
+Tower C - Floor 5 (Day 24),Hyderabad Financial District,Vikramaditya Roy,19.95,18.91,21,17,57.5,63.3,Fair,1.3
+Tower C - Floor 5 (Day 25),Hyderabad Financial District,Vikramaditya Roy,20.8,19.75,10,8,82.5,82.6,Good,1.31
+Tower C - Floor 5 (Day 26),Hyderabad Financial District,Vikramaditya Roy,21.62,20.56,14,11,95.0,84.0,Good,1.32
+Tower C - Floor 5 (Day 27),Hyderabad Financial District,Vikramaditya Roy,22.45,21.36,11,9,57.5,100.0,Good,1.36
+Tower C - Floor 5 (Day 28),Hyderabad Financial District,Vikramaditya Roy,23.29,22.15,12,10,70.0,94.2,Good,1.42
+Tower C - Floor 5 (Day 29),Hyderabad Financial District,Vikramaditya Roy,24.13,23.07,11,9,70.0,99.1,Good,1.32
+Tower C - Floor 5 (Day 30),Hyderabad Financial District,Vikramaditya Roy,24.96,23.86,21,17,70.0,76.0,Good,1.37
+Tower C - Floor 5 (Day 31),Hyderabad Financial District,Vikramaditya Roy,25.79,24.68,18,14,70.0,100.0,Good,1.39
+Tower C - Floor 5 (Day 32),Hyderabad Financial District,Vikramaditya Roy,26.62,25.51,18,14,95.0,77.3,Good,1.39
+Tower C - Floor 5 (Day 33),Hyderabad Financial District,Vikramaditya Roy,27.45,26.33,15,12,82.5,79.2,Good,1.4
+Tower C - Floor 5 (Day 34),Hyderabad Financial District,Vikramaditya Roy,28.29,27.11,15,12,95.0,77.8,Fair,1.47
+Tower C - Floor 5 (Day 35),Hyderabad Financial District,Vikramaditya Roy,29.12,27.93,10,8,57.5,81.9,Good,1.49
+Tower C - Floor 5 (Day 36),Hyderabad Financial District,Vikramaditya Roy,29.95,28.81,12,10,95.0,73.6,Good,1.42
+Tower C - Floor 5 (Day 37),Hyderabad Financial District,Vikramaditya Roy,30.78,29.46,12,10,70.0,72.6,Fair,1.65
+Tower C - Floor 5 (Day 38),Hyderabad Financial District,Vikramaditya Roy,31.62,30.36,18,14,70.0,83.5,Good,1.57
+Tower C - Floor 5 (Day 39),Hyderabad Financial District,Vikramaditya Roy,32.44,31.14,19,15,70.0,56.1,Good,1.63
+Tower C - Floor 5 (Day 40),Hyderabad Financial District,Vikramaditya Roy,33.28,31.95,16,13,70.0,98.9,Good,1.66
+Tower C - Floor 5 (Day 41),Hyderabad Financial District,Vikramaditya Roy,34.11,32.73,18,14,57.5,99.3,Good,1.73
+Tower C - Floor 5 (Day 42),Hyderabad Financial District,Vikramaditya Roy,34.93,33.39,15,12,95.0,78.8,Fair,1.93
+Tower C - Floor 5 (Day 43),Hyderabad Financial District,Vikramaditya Roy,35.77,34.27,12,10,70.0,77.5,Good,1.87
+Tower C - Floor 5 (Day 44),Hyderabad Financial District,Vikramaditya Roy,36.6,35.04,12,10,82.5,80.0,Good,1.95
+Tower C - Floor 5 (Day 45),Hyderabad Financial District,Vikramaditya Roy,37.43,35.74,16,13,57.5,80.4,Good,2.11
+Tower C - Floor 5 (Day 46),Hyderabad Financial District,Vikramaditya Roy,38.26,36.56,10,8,95.0,50.0,Good,2.13
+Tower C - Floor 5 (Day 47),Hyderabad Financial District,Vikramaditya Roy,39.09,37.35,21,17,70.0,59.4,Good,2.18
+Tower C - Floor 5 (Day 48),Hyderabad Financial District,Vikramaditya Roy,39.93,38.17,12,10,57.5,100.0,Good,2.2
+Tower C - Floor 5 (Day 49),Hyderabad Financial District,Vikramaditya Roy,40.76,38.84,19,15,95.0,62.7,Fair,2.4
+Tower C - Floor 5 (Day 50),Hyderabad Financial District,Vikramaditya Roy,41.58,39.71,14,11,95.0,83.8,Good,2.34
+Tower C - Floor 5 (Day 51),Hyderabad Financial District,Vikramaditya Roy,42.42,40.59,10,8,70.0,70.6,Good,2.29
+Tower C - Floor 5 (Day 52),Hyderabad Financial District,Vikramaditya Roy,43.25,41.34,19,15,70.0,96.5,Good,2.39
+Tower C - Floor 5 (Day 53),Hyderabad Financial District,Vikramaditya Roy,44.09,42.18,12,10,95.0,67.6,Good,2.39
+Tower C - Floor 5 (Day 54),Hyderabad Financial District,Vikramaditya Roy,44.92,42.94,15,12,95.0,80.1,Good,2.47
+Tower C - Floor 5 (Day 55),Hyderabad Financial District,Vikramaditya Roy,45.76,43.82,19,15,57.5,72.8,Good,2.42
+Tower C - Floor 5 (Day 56),Hyderabad Financial District,Vikramaditya Roy,46.59,44.62,15,12,70.0,97.2,Good,2.46
+Tower C - Floor 5 (Day 57),Hyderabad Financial District,Vikramaditya Roy,47.41,45.26,12,10,70.0,71.2,Fair,2.69
+Tower C - Floor 5 (Day 58),Hyderabad Financial District,Vikramaditya Roy,48.24,46.18,20,16,82.5,85.6,Good,2.58
+Tower C - Floor 5 (Day 59),Hyderabad Financial District,Vikramaditya Roy,49.07,46.87,12,10,70.0,74.5,Fair,2.75
+Tower C - Floor 5 (Day 60),Hyderabad Financial District,Vikramaditya Roy,49.91,47.7,10,8,95.0,78.2,Good,2.76
+Tower C - Floor 5 (Day 61),Hyderabad Financial District,Vikramaditya Roy,50.74,48.48,20,16,95.0,100.0,Good,2.83
+Tower C - Floor 5 (Day 62),Hyderabad Financial District,Vikramaditya Roy,51.58,49.37,19,15,70.0,72.2,Good,2.76
+Tower C - Floor 5 (Day 63),Hyderabad Financial District,Vikramaditya Roy,52.4,50.17,12,10,82.5,93.4,Fair,2.79
+Tower C - Floor 5 (Day 64),Hyderabad Financial District,Vikramaditya Roy,53.24,50.91,10,8,57.5,62.7,Good,2.91
+Tower C - Floor 5 (Day 65),Hyderabad Financial District,Vikramaditya Roy,54.07,51.72,20,16,95.0,100.0,Good,2.94
+Tower C - Floor 5 (Day 66),Hyderabad Financial District,Vikramaditya Roy,54.9,52.55,20,16,95.0,79.8,Good,2.94
+Tower C - Floor 5 (Day 67),Hyderabad Financial District,Vikramaditya Roy,55.73,53.43,10,8,95.0,72.4,Good,2.88
+Tower C - Floor 5 (Day 68),Hyderabad Financial District,Vikramaditya Roy,56.57,54.22,19,15,95.0,53.1,Good,2.94
+Tower C - Floor 5 (Day 69),Hyderabad Financial District,Vikramaditya Roy,57.41,55.11,12,10,82.5,93.2,Good,2.87
+Tower C - Floor 5 (Day 70),Hyderabad Financial District,Vikramaditya Roy,58.23,55.89,21,17,57.5,78.3,Good,2.93
+Tower C - Floor 5 (Day 71),Hyderabad Financial District,Vikramaditya Roy,59.06,56.49,21,17,57.5,50.0,Fair,3.21
+Tower C - Floor 5 (Day 72),Hyderabad Financial District,Vikramaditya Roy,59.9,57.28,10,8,95.0,74.8,Fair,3.27
+Tower C - Floor 5 (Day 73),Hyderabad Financial District,Vikramaditya Roy,60.72,58.07,10,8,57.5,72.5,Good,3.31
+Tower C - Floor 5 (Day 74),Hyderabad Financial District,Vikramaditya Roy,61.55,58.85,12,10,82.5,78.0,Fair,3.38
+Tower C - Floor 5 (Day 75),Hyderabad Financial District,Vikramaditya Roy,62.39,59.69,24,19,95.0,100.0,Good,3.38
+Tower C - Floor 5 (Day 76),Hyderabad Financial District,Vikramaditya Roy,63.22,60.45,24,19,82.5,55.3,Fair,3.46
+Tower C - Floor 5 (Day 77),Hyderabad Financial District,Vikramaditya Roy,64.05,61.34,11,9,95.0,99.1,Good,3.39
+Tower C - Floor 5 (Day 78),Hyderabad Financial District,Vikramaditya Roy,64.88,62.04,16,13,95.0,75.0,Good,3.55
+Tower C - Floor 5 (Day 79),Hyderabad Financial District,Vikramaditya Roy,65.72,62.92,15,12,95.0,61.0,Good,3.5
+Tower C - Floor 5 (Day 80),Hyderabad Financial District,Vikramaditya Roy,66.55,63.69,16,13,95.0,80.5,Good,3.57
+Tower C - Floor 5 (Day 81),Hyderabad Financial District,Vikramaditya Roy,67.37,64.42,24,19,70.0,52.5,Fair,3.69
+Tower C - Floor 5 (Day 82),Hyderabad Financial District,Vikramaditya Roy,68.21,65.14,19,15,82.5,100.0,Fair,3.84
+Tower C - Floor 5 (Day 83),Hyderabad Financial District,Vikramaditya Roy,69.04,65.94,18,14,95.0,88.5,Good,3.88
+Tower C - Floor 5 (Day 84),Hyderabad Financial District,Vikramaditya Roy,69.87,66.66,21,17,57.5,92.5,Fair,4.01
+Tower C - Floor 5 (Day 85),Hyderabad Financial District,Vikramaditya Roy,70.7,67.48,14,11,57.5,100.0,Good,4.02
+Tower C - Floor 5 (Day 86),Hyderabad Financial District,Vikramaditya Roy,71.54,68.37,21,17,57.5,66.0,Good,3.96
+Tower C - Floor 5 (Day 87),Hyderabad Financial District,Vikramaditya Roy,72.38,69.25,19,15,82.5,99.6,Good,3.91
+Tower C - Floor 5 (Day 88),Hyderabad Financial District,Vikramaditya Roy,73.2,70.07,16,13,95.0,71.9,Good,3.91
+Tower C - Floor 5 (Day 89),Hyderabad Financial District,Vikramaditya Roy,74.04,70.94,15,12,57.5,100.0,Good,3.88
+Tower C - Floor 5 (Day 90),Hyderabad Financial District,Vikramaditya Roy,74.86,71.56,11,9,82.5,72.4,Fair,4.13
+Tower C - Floor 5 (Day 91),Hyderabad Financial District,Vikramaditya Roy,75.69,72.34,10,8,82.5,87.9,Fair,4.19
+Tower C - Floor 5 (Day 92),Hyderabad Financial District,Vikramaditya Roy,76.52,73.14,20,16,57.5,71.8,Good,4.23
+Tower C - Floor 5 (Day 93),Hyderabad Financial District,Vikramaditya Roy,77.36,73.91,10,8,95.0,87.4,Good,4.31
+Tower C - Floor 5 (Day 94),Hyderabad Financial District,Vikramaditya Roy,78.18,74.68,15,12,95.0,64.1,Good,4.38
+Tower C - Floor 5 (Day 95),Hyderabad Financial District,Vikramaditya Roy,79.03,75.58,21,17,82.5,63.3,Good,4.31
+Tower C - Floor 5 (Day 96),Hyderabad Financial District,Vikramaditya Roy,79.86,76.45,20,16,95.0,65.1,Good,4.26
+Tower C - Floor 5 (Day 97),Hyderabad Financial District,Vikramaditya Roy,80.7,77.25,16,13,70.0,95.0,Good,4.31
+Tower C - Floor 5 (Day 98),Hyderabad Financial District,Vikramaditya Roy,81.52,77.98,22,18,70.0,67.7,Fair,4.43
+Tower C - Floor 5 (Day 99),Hyderabad Financial District,Vikramaditya Roy,82.35,78.91,20,16,57.5,87.3,Good,4.3
+Tower C - Floor 5 (Day 100),Hyderabad Financial District,Vikramaditya Roy,83.19,79.65,12,10,95.0,80.2,Good,4.42
+Tower C - Floor 5 (Day 101),Hyderabad Financial District,Vikramaditya Roy,84.02,80.47,10,8,82.5,78.7,Good,4.44
+Tower C - Floor 5 (Day 102),Hyderabad Financial District,Vikramaditya Roy,84.85,81.39,10,8,70.0,62.7,Good,4.33
+Tower C - Floor 5 (Day 103),Hyderabad Financial District,Vikramaditya Roy,85.69,82.16,20,16,57.5,91.2,Good,4.41
+Tower C - Floor 5 (Day 104),Hyderabad Financial District,Vikramaditya Roy,86.51,82.84,22,18,82.5,91.8,Fair,4.59
+Tower C - Floor 5 (Day 105),Hyderabad Financial District,Vikramaditya Roy,87.34,83.55,12,10,95.0,89.1,Fair,4.74
+Tower C - Floor 5 (Day 106),Hyderabad Financial District,Vikramaditya Roy,88.17,84.24,22,18,95.0,62.2,Good,4.91
+Tower C - Floor 5 (Day 107),Hyderabad Financial District,Vikramaditya Roy,89.0,85.03,21,17,70.0,90.3,Good,4.96
+Tower C - Floor 5 (Day 108),Hyderabad Financial District,Vikramaditya Roy,89.83,85.89,20,16,57.5,90.3,Good,4.93
+Tower C - Floor 5 (Day 109),Hyderabad Financial District,Vikramaditya Roy,90.66,86.68,20,16,57.5,80.2,Good,4.98
+Tower C - Floor 5 (Day 110),Hyderabad Financial District,Vikramaditya Roy,91.5,87.45,14,11,70.0,87.4,Good,5.06
+Tower C - Floor 5 (Day 111),Hyderabad Financial District,Vikramaditya Roy,92.33,88.27,12,10,70.0,82.7,Good,5.07
+Tower C - Floor 5 (Day 112),Hyderabad Financial District,Vikramaditya Roy,93.18,89.2,15,12,82.5,68.4,Good,4.97
+Tower C - Floor 5 (Day 113),Hyderabad Financial District,Vikramaditya Roy,93.99,89.93,21,17,57.5,91.8,Good,5.08
+Tower C - Floor 5 (Day 114),Hyderabad Financial District,Vikramaditya Roy,94.83,90.67,16,13,95.0,81.6,Fair,5.2
+Tower C - Floor 5 (Day 115),Hyderabad Financial District,Vikramaditya Roy,95.66,91.44,12,10,57.5,89.6,Good,5.27
+Tower C - Floor 5 (Day 116),Hyderabad Financial District,Vikramaditya Roy,96.48,92.13,18,14,95.0,81.9,Fair,5.44
+Tower C - Floor 5 (Day 117),Hyderabad Financial District,Vikramaditya Roy,97.32,92.95,21,17,95.0,70.5,Good,5.46
+Tower C - Floor 5 (Day 118),Hyderabad Financial District,Vikramaditya Roy,98.16,93.78,10,8,70.0,87.4,Good,5.47
+Tower C - Floor 5 (Day 119),Hyderabad Financial District,Vikramaditya Roy,98.98,94.48,14,11,95.0,64.0,Fair,5.62
+Tower C - Floor 5 (Day 120),Hyderabad Financial District,Vikramaditya Roy,99.8,95.21,10,8,57.5,89.1,Fair,5.74

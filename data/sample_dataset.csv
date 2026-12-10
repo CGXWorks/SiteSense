@@ -1,0 +1,11 @@
+Project_Name,Site_Location,Project_Manager,Planned_Progress_Pct,Current_Progress_Pct,Total_Workers,Workers_Available,Equipment_Status_Pct,Materials_Status_Pct,Weather,Expected_Delay_Days
+Highland Ridge Residences,Pune,Kavita Sen,65.0,58.0,180,165,85.0,90.0,Good,2.5
+Bayview Marina Hotel,Kochi,George Varghese,40.0,28.0,220,170,70.0,65.0,Poor,6.2
+City Center Metro Viaduct,Bengaluru,Anil Deshmukh,82.0,80.0,400,385,92.0,95.0,Good,0.8
+Apex Logistics Warehouse,Nagpur,Sanjay Gupta,50.0,42.0,150,130,78.0,75.0,Fair,3.1
+Tech Horizon Tower 4,Hyderabad,Sneha Reddy,75.0,70.0,300,280,88.0,85.0,Good,1.5
+Rivera Smart Township,Ahmedabad,Chirag Patel,35.0,20.0,250,180,60.0,55.0,Poor,7.8
+East Coast Overpass NH-16,Visakhapatnam,Ravi Varma,90.0,88.0,350,340,94.0,90.0,Good,0.5
+Greenfield Airport Hangar,Kolkata,Subhash Roy,45.0,32.0,500,390,65.0,60.0,Fair,5.4
+North Gate Convention Hall,Jaipur,Manoj Joshi,55.0,52.0,160,150,82.0,80.0,Good,1.2
+Zuari Bridge Retrofit,Goa,Dominic Dias,60.0,45.0,210,160,68.0,62.0,Poor,5.9

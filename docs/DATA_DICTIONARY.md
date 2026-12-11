@@ -1,19 +1,19 @@
-# SiteSense Data Dictionary (Logical MVP & Milestone 1.1 Implemented Schema)
+# SiteSense Data Dictionary (Logical MVP & Milestone 1.2 Implemented Schema)
 
-IDs are `Integer` autoincrement keys in the Milestone 1.1 migration (`backend/models_db.py`, `alembic/versions/0002_milestone_1_1_foundation.py`); later tables (`daily_reports`, `expense_entries`, `prediction_runs`, etc.) remain logical design targets for Milestones 2–6. Monetary values use `Numeric(18, 2)` (`Decimal`) plus ISO 4217 currency code. Physical quantities store `Numeric(18, 4)` + `unit_code`.
+IDs are `Integer` autoincrement keys across Milestone 1.1–1.2 migrations (`backend/models_db.py`, `alembic/versions/0002_milestone_1_1_foundation.py`, `alembic/versions/0003_identity_auth.py`); later tables (`daily_reports`, `expense_entries`, `prediction_runs`, etc.) remain logical design targets for Milestones 2–6. Monetary values use `Numeric(18, 2)` (`Decimal`) plus ISO 4217 currency code. Physical quantities store `Numeric(18, 4)` + `unit_code`.
 
-> **Implementation Status (Milestone 1.1):** Implemented and migrated in `backend/models_db.py`: `organizations`, `users`, `project_assignments`, `working_calendars`, `projects` (with backward-compatible legacy fields retained), `project_baselines`, `activities`, `activity_dependencies`, `activity_baseline_versions`, `audit_events`, plus preserved legacy tables (`prediction_history`, `simulation_history`, `uploaded_datasets`, `imported_records`). Pending Milestones 2–6: `daily_reports`, `activity_progress_entries`, `workforce_observations`, `equipment_observations`, `material_observations`, `issue_events`, `expense_entries`, `prediction_runs`, `simulation_runs`.
+> **Implementation Status (Milestone 1.2):** Implemented and migrated in `backend/models_db.py` (`0003_identity_auth`): `organizations`, `users` (including `password_hash`), `project_assignments` (enforced by backend RBAC), `working_calendars`, `projects` (with backward-compatible legacy fields retained), `project_baselines`, `activities`, `activity_dependencies`, `activity_baseline_versions`, `audit_events`, plus preserved legacy tables (`prediction_history`, `simulation_history`, `uploaded_datasets`, `imported_records`). Pending Milestones 2–6: `daily_reports`, `activity_progress_entries`, `workforce_observations`, `equipment_observations`, `material_observations`, `issue_events`, `expense_entries`, `prediction_runs`, `simulation_runs`.
 
 ## Core tables
 
-### users (Implemented M1.1)
-`id`, `organization_id` (FK `organizations.id`), `email` (unique), `full_name`, `role` (`ADMIN` | `PROJECT_MANAGER`), `is_active`, `created_at`, `updated_at`. *(Password hash / auth tokens deferred to Milestone 1.2.)*
+### users (Implemented M1.1; Auth extended M1.2 via `0003_identity_auth`)
+`id`, `organization_id` (FK `organizations.id`), `email` (globally unique normalized lowercase `String(254)`), `full_name`, `password_hash` (`String(255)` Argon2id digest added in M1.2), `role` (`ADMIN` | `PROJECT_MANAGER`), `is_active`, `created_at`, `updated_at`.
 
 ### organizations (Implemented M1.1)
 `id`, `name`, `slug` (unique), `default_currency` (`INR`), `default_timezone` (`Asia/Kolkata`), `is_active`, `created_at`, `updated_at`.
 
-### project_assignments (Implemented M1.1)
-Role is `ADMIN`, `PROJECT_MANAGER`, or `VIEWER`. Links `project_id` and `user_id` (unique per `(project_id, user_id, assignment_role)`) with `assigned_at`, `ended_at`, `is_active`, `created_at`, `updated_at`. Backend authorization enforcement will be implemented in Milestone 1.2.
+### project_assignments (Implemented M1.1; Enforced M1.2)
+Role is `ADMIN`, `PROJECT_MANAGER`, or `VIEWER`. Links `project_id` and `user_id` (unique per `(project_id, user_id, assignment_role)`) with `assigned_at`, `ended_at`, `is_active`, `created_at`, `updated_at`. Enforced on every backend project, prediction, simulation, insight, and SHAP endpoint via `verify_project_access()`.
 
 ### working_calendars (Implemented M1.1)
 `id`, `organization_id` (FK), `name`, `timezone`, `workdays_per_week` (`1..7`), `work_hours_per_day` (`Numeric(5, 2)`), `weekend_days_json`, `holidays_json`, `is_default`, `created_at`, `updated_at`.

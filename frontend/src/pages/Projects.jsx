@@ -1,6 +1,7 @@
 import { useState, useEffect, useMemo } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { projectsAPI } from '../services/api'
+import { useAuth } from '../context/useAuth'
 import LoadingSpinner from '../components/LoadingSpinner'
 import ErrorMessage from '../components/ErrorMessage'
 import EmptyState from '../components/EmptyState'
@@ -14,6 +15,8 @@ import { Plus, Search, Edit2, Trash2, FolderKanban } from 'lucide-react'
 
 export default function Projects() {
   const navigate = useNavigate()
+  const { user } = useAuth()
+  const isAdmin = user?.role === 'ADMIN'
   const [projects, setProjects] = useState([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState(null)
@@ -37,7 +40,7 @@ export default function Projects() {
       const res = await projectsAPI.getAll()
       setProjects(res.data || [])
     } catch (err) {
-      setError('Failed to fetch projects. Please ensure backend is running.')
+      setError(err.response?.data?.detail || 'Failed to fetch projects. Please ensure backend is running.')
     } finally {
       setLoading(false)
     }
@@ -98,7 +101,7 @@ export default function Projects() {
       setDeleteId(null)
       fetchProjects()
     } catch (err) {
-      alert('Failed to delete project.')
+      alert(err.response?.data?.detail || 'Failed to delete project.')
     }
   }
 
@@ -145,13 +148,15 @@ export default function Projects() {
           </select>
         </div>
 
-        <button
-          onClick={handleOpenCreate}
-          className="btn-primary flex items-center justify-center gap-2 text-sm"
-        >
-          <Plus size={16} />
-          <span>New Project</span>
-        </button>
+        {isAdmin && (
+          <button
+            onClick={handleOpenCreate}
+            className="btn-primary flex items-center justify-center gap-2 text-sm"
+          >
+            <Plus size={16} />
+            <span>New Project</span>
+          </button>
+        )}
       </div>
 
       {/* Projects Table */}
@@ -159,12 +164,18 @@ export default function Projects() {
         <EmptyState
           icon={FolderKanban}
           title="No projects found"
-          description="Try adjusting your search filters or create a new construction project."
+          description={
+            isAdmin
+              ? 'Try adjusting your search filters or create a new construction project.'
+              : 'No projects are currently assigned to your account.'
+          }
           action={
-            <button onClick={handleOpenCreate} className="btn-primary btn-sm flex items-center gap-2">
-              <Plus size={14} />
-              <span>Create Project</span>
-            </button>
+            isAdmin ? (
+              <button onClick={handleOpenCreate} className="btn-primary btn-sm flex items-center gap-2">
+                <Plus size={14} />
+                <span>Create Project</span>
+              </button>
+            ) : null
           }
         />
       ) : (
@@ -178,7 +189,7 @@ export default function Projects() {
                 <th className="py-3 px-4 min-w-[150px]">Progress (Act / Plan)</th>
                 <th className="py-3 px-4">Status</th>
                 <th className="py-3 px-4">Risk</th>
-                <th className="py-3 px-4 text-right">Actions</th>
+                {isAdmin && <th className="py-3 px-4 text-right">Actions</th>}
               </tr>
             </thead>
             <tbody className="divide-y divide-dark-600">
@@ -210,24 +221,26 @@ export default function Projects() {
                   <td className="py-3.5 px-4">
                     <RiskBadge risk={p.risk_level} />
                   </td>
-                  <td className="py-3.5 px-4 text-right">
-                    <div className="flex items-center justify-end gap-2">
-                      <button
-                        onClick={(e) => handleOpenEdit(p, e)}
-                        className="p-1.5 rounded-lg text-gray-400 hover:text-accent-blue hover:bg-dark-600 transition-colors"
-                        title="Edit Project"
-                      >
-                        <Edit2 size={16} />
-                      </button>
-                      <button
-                        onClick={(e) => handleOpenDelete(p.id, e)}
-                        className="p-1.5 rounded-lg text-gray-400 hover:text-accent-red hover:bg-dark-600 transition-colors"
-                        title="Delete Project"
-                      >
-                        <Trash2 size={16} />
-                      </button>
-                    </div>
-                  </td>
+                  {isAdmin && (
+                    <td className="py-3.5 px-4 text-right">
+                      <div className="flex items-center justify-end gap-2">
+                        <button
+                          onClick={(e) => handleOpenEdit(p, e)}
+                          className="p-1.5 rounded-lg text-gray-400 hover:text-accent-blue hover:bg-dark-600 transition-colors"
+                          title="Edit Project"
+                        >
+                          <Edit2 size={16} />
+                        </button>
+                        <button
+                          onClick={(e) => handleOpenDelete(p.id, e)}
+                          className="p-1.5 rounded-lg text-gray-400 hover:text-accent-red hover:bg-dark-600 transition-colors"
+                          title="Delete Project"
+                        >
+                          <Trash2 size={16} />
+                        </button>
+                      </div>
+                    </td>
+                  )}
                 </tr>
               ))}
             </tbody>

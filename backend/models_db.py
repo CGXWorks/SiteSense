@@ -67,6 +67,7 @@ class User(Base):
     organization_id = Column(Integer, ForeignKey("organizations.id", ondelete="SET NULL"), nullable=True, index=True)
     email = Column(String(255), nullable=False, unique=True, index=True)
     full_name = Column(String(200), nullable=False)
+    password_hash = Column(String(255), nullable=False, default="", server_default="")
     role = Column(String(32), nullable=False, default="PROJECT_MANAGER", server_default="PROJECT_MANAGER")
     is_active = Column(Boolean, nullable=False, default=True, server_default=sa_true())
     created_at = Column(DateTime(timezone=True), nullable=False, default=utc_now)

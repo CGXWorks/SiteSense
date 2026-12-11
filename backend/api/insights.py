@@ -2,12 +2,13 @@
 Executive insights, risk factor analysis, and AI-driven summary router.
 """
 import json
-from datetime import datetime
-from fastapi import APIRouter, Depends, HTTPException
+from datetime import datetime, timezone
+from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 from sqlalchemy import desc
 from backend.database import get_db
-from backend.models_db import Project, PredictionHistory
+from backend.dependencies import get_current_user, verify_project_access
+from backend.models_db import Project, PredictionHistory, User
 from backend.ml.recommender import ProjectRecommendationEngine
 
 router = APIRouter(tags=["Insights"])
@@ -93,11 +94,13 @@ def identify_risk_factors(project: Project) -> list:
 
 
 @router.get("/{project_id}")
-def get_insights(project_id: int, db: Session = Depends(get_db)):
+def get_insights(
+    project_id: int,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
     """Retrieve structured AI operational insights, risk factors, and remediation advice."""
-    project = db.query(Project).filter(Project.id == project_id).first()
-    if not project:
-        raise HTTPException(status_code=404, detail=f"Project {project_id} not found.")
+    project = verify_project_access(db, project_id, current_user)
 
     latest_pred = (
         db.query(PredictionHistory)
@@ -137,5 +140,5 @@ def get_insights(project_id: int, db: Session = Depends(get_db)):
         "recommendations": recommendations,
         "llm_available": False,
         "llm_message": "LLM integration (Ollama/Qwen) is planned for a future version.",
-        "generated_at": datetime.utcnow().isoformat()
+        "generated_at": datetime.now(timezone.utc).isoformat()
     }

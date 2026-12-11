@@ -5,14 +5,15 @@ Supports both project-level tracking datasets and daily block/floor progress log
 import io
 import os
 from uuid import uuid4
-from datetime import datetime
+from datetime import datetime, timezone
 from typing import Dict, List, Any
 import pandas as pd
 from fastapi import APIRouter, Depends, UploadFile, File, HTTPException
 from fastapi.responses import FileResponse
 from sqlalchemy.orm import Session
 from backend.database import get_db
-from backend.models_db import UploadedDataset, ImportedRecord
+from backend.dependencies import get_current_user, require_admin
+from backend.models_db import UploadedDataset, ImportedRecord, User
 from backend.schemas import UploadPreview, ColumnMappingRequest, ImportRequest, ImportResponse
 
 router = APIRouter(tags=["Data Ingestion"])
@@ -156,7 +157,7 @@ def normalize_mapping_dict(raw_mappings: dict, df_columns: List[str]) -> Dict[st
 
 
 @router.post("/upload", response_model=UploadPreview)
-async def upload_file(file: UploadFile = File(...)):
+async def upload_file(file: UploadFile = File(...), _admin: User = Depends(require_admin)):
     """Upload CSV or Excel file for dataset ingestion preview and mapping."""
     filename = file.filename or "upload.csv"
     contents = await file.read()
@@ -173,7 +174,7 @@ async def upload_file(file: UploadFile = File(...)):
     upload_sessions[upload_id] = {
         "df": df,
         "filename": filename,
-        "created_at": datetime.utcnow()
+        "created_at": datetime.now(timezone.utc)
     }
 
     cols = [str(c) for c in df.columns]
@@ -193,7 +194,7 @@ async def upload_file(file: UploadFile = File(...)):
 
 
 @router.post("/validate")
-def validate_mapping(request: ColumnMappingRequest):
+def validate_mapping(request: ColumnMappingRequest, _admin: User = Depends(require_admin)):
     """Validate mapped columns, required fields, and data types before import."""
     upload_id = request.get_upload_id()
     session_data = upload_sessions.get(upload_id)
@@ -247,7 +248,11 @@ def validate_mapping(request: ColumnMappingRequest):
 
 
 @router.post("/import", response_model=ImportResponse)
-def import_data(request: ImportRequest, db: Session = Depends(get_db)):
+def import_data(
+    request: ImportRequest,
+    _admin: User = Depends(require_admin),
+    db: Session = Depends(get_db),
+):
     """Import validated records into the database with intelligent type coercion and schema enrichment."""
     upload_id = request.get_upload_id()
     session_data = upload_sessions.get(upload_id)
@@ -403,7 +408,7 @@ def import_data(request: ImportRequest, db: Session = Depends(get_db)):
 
 
 @router.get("/history")
-def list_datasets(db: Session = Depends(get_db)):
+def list_datasets(_admin: User = Depends(require_admin), db: Session = Depends(get_db)):
     """List historical uploaded datasets."""
     datasets = db.query(UploadedDataset).order_by(UploadedDataset.created_at.desc()).all()
     return [
@@ -421,7 +426,7 @@ def list_datasets(db: Session = Depends(get_db)):
 
 
 @router.get("/sample-template")
-def download_sample_template():
+def download_sample_template(_current_user: User = Depends(get_current_user)):
     """Download the sample CSV template for testing data ingestion."""
     base_data_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "data")
     sample_path = os.path.join(base_data_dir, "sample_dataset.csv")
@@ -431,7 +436,7 @@ def download_sample_template():
 
 
 @router.get("/large-scale-template")
-def download_large_scale_template():
+def download_large_scale_template(_current_user: User = Depends(get_current_user)):
     """Download the large-scale synthetic construction dataset (3,200 records)."""
     base_data_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "data")
     dataset_path = os.path.join(base_data_dir, "construction_large_scale_dataset.csv")

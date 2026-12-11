@@ -1,10 +1,16 @@
 import { Outlet, useLocation } from 'react-router-dom'
 import Sidebar from './Sidebar'
 import TopBar from './TopBar'
+import { useAuth } from '../context/useAuth'
 
 const PAGE_TITLES = {
   '/': 'Overview Dashboard',
-  '/projects': 'Project Management',
+  '/projects': 'Projects',
+  '/admin/users': 'User Management',
+  '/admin/assignments': 'Project Assignments',
+  '/schedule': 'Schedule Management',
+  '/budget': 'Budget Overview',
+  '/daily-reporting': 'Daily Reporting',
   '/ingestion': 'Data Ingestion',
   '/predictions': 'Delay Prediction',
   '/explainable-ai': 'Explainable AI',
@@ -14,8 +20,12 @@ const PAGE_TITLES = {
 
 export default function MainLayout() {
   const location = useLocation()
+  const { user } = useAuth()
+
   let title = PAGE_TITLES[location.pathname]
-  if (!title && location.pathname.startsWith('/projects/')) {
+  if (location.pathname === '/projects') {
+    title = user?.role === 'ADMIN' ? 'Project Management' : 'My Projects'
+  } else if (!title && location.pathname.startsWith('/projects/')) {
     title = 'Project Details'
   }
   title = title || 'SiteSense'

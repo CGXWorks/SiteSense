@@ -1,14 +1,16 @@
 """
 Prediction inference, history tracking, and on-demand model training router.
+Protected with RBAC: Admin has org-wide access and `/train`; PMs can access assigned projects only.
 """
 import json
-from datetime import datetime
+from datetime import datetime, timezone
 from typing import List
 from fastapi import APIRouter, Depends, HTTPException, Request
 from sqlalchemy.orm import Session
 from sqlalchemy import desc
 from backend.database import get_db
-from backend.models_db import Project, PredictionHistory
+from backend.dependencies import get_current_user, require_admin, verify_project_access
+from backend.models_db import Project, ProjectAssignment, PredictionHistory, User
 from backend.schemas import (
     PredictionRequest,
     PredictionResponse,
@@ -21,8 +23,13 @@ router = APIRouter(tags=["Predictions"])
 
 
 @router.post("/predict", response_model=PredictionResponse)
-def predict(request: PredictionRequest, fastapi_req: Request, db: Session = Depends(get_db)):
-    """Run delay and risk prediction on a saved project or custom parameters."""
+def predict(
+    request: PredictionRequest,
+    fastapi_req: Request,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    """Run delay and risk prediction on an authorized project or ad-hoc inline parameters."""
     predictor = getattr(fastapi_req.app.state, "predictor", None)
     if not predictor:
         from backend.ml.predictor import ProjectPredictor
@@ -33,9 +40,7 @@ def predict(request: PredictionRequest, fastapi_req: Request, db: Session = Depe
     project_dict = {}
 
     if request.project_id:
-        project = db.query(Project).filter(Project.id == request.project_id).first()
-        if not project:
-            raise HTTPException(status_code=404, detail=f"Project {request.project_id} not found.")
+        project = verify_project_access(db, request.project_id, current_user)
         project_name = project.name
         project_dict = {
             "name": project.name,
@@ -50,7 +55,6 @@ def predict(request: PredictionRequest, fastapi_req: Request, db: Session = Depe
             "planned_completion": project.planned_completion,
         }
     else:
-        # Inline prediction from request
         project_name = "Ad-hoc Inline Project"
         project_dict = {
             "name": project_name,
@@ -67,10 +71,8 @@ def predict(request: PredictionRequest, fastapi_req: Request, db: Session = Depe
 
     delay, risk, confidence, recs = predictor.predict(project_dict)
     explanation = predictor.explain(project_dict)
+    now = datetime.now(timezone.utc)
 
-    now = datetime.utcnow()
-
-    # Save to PredictionHistory if linked to a project
     if request.project_id:
         history_entry = PredictionHistory(
             project_id=request.project_id,
@@ -97,38 +99,47 @@ def predict(request: PredictionRequest, fastapi_req: Request, db: Session = Depe
 
 
 @router.get("/history", response_model=List[PredictionHistoryResponse])
-def get_history(db: Session = Depends(get_db)):
-    """Retrieve full prediction audit trail joined with project names."""
-    records = (
+def get_history(
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    """Retrieve prediction audit trail scoped to authorized projects."""
+    query = (
         db.query(PredictionHistory, Project.name.label("project_name"))
         .join(Project, PredictionHistory.project_id == Project.id)
-        .order_by(desc(PredictionHistory.created_at))
-        .all()
+        .filter(Project.organization_id == current_user.organization_id)
     )
-
-    results = []
-    for pred, proj_name in records:
-        results.append(
-            PredictionHistoryResponse(
-                id=pred.id,
-                project_id=pred.project_id,
-                project_name=proj_name,
-                predicted_delay_days=pred.predicted_delay_days,
-                risk_category=pred.risk_category,
-                confidence=pred.confidence,
-                created_at=pred.created_at,
-            )
+    if current_user.role != "ADMIN":
+        query = query.join(
+            ProjectAssignment,
+            (ProjectAssignment.project_id == Project.id)
+            & (ProjectAssignment.user_id == current_user.id)
+            & (ProjectAssignment.is_active.is_(True)),
         )
-    return results
+
+    records = query.order_by(desc(PredictionHistory.created_at)).all()
+    return [
+        PredictionHistoryResponse(
+            id=pred.id,
+            project_id=pred.project_id,
+            project_name=proj_name,
+            predicted_delay_days=pred.predicted_delay_days,
+            risk_category=pred.risk_category,
+            confidence=pred.confidence,
+            created_at=pred.created_at,
+        )
+        for pred, proj_name in records
+    ]
 
 
 @router.get("/history/{project_id}", response_model=List[PredictionHistoryResponse])
-def get_project_history(project_id: int, db: Session = Depends(get_db)):
-    """Retrieve prediction history for a specific project."""
-    project = db.query(Project).filter(Project.id == project_id).first()
-    if not project:
-        raise HTTPException(status_code=404, detail=f"Project {project_id} not found.")
-
+def get_project_history(
+    project_id: int,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    """Retrieve prediction history for a specific authorized project."""
+    project = verify_project_access(db, project_id, current_user)
     records = (
         db.query(PredictionHistory)
         .filter(PredictionHistory.project_id == project_id)
@@ -151,9 +162,13 @@ def get_project_history(project_id: int, db: Session = Depends(get_db)):
 
 
 @router.post("/train", response_model=TrainingMetrics)
-def train_model(fastapi_req: Request, db: Session = Depends(get_db)):
-    """Retrain ML models using all current projects in the database."""
-    projects = db.query(Project).all()
+def train_model(
+    fastapi_req: Request,
+    admin_user: User = Depends(require_admin),
+    db: Session = Depends(get_db),
+):
+    """Retrain ML models using organization projects (Admin only)."""
+    projects = db.query(Project).filter(Project.organization_id == admin_user.organization_id).all()
     projects_list = [
         {
             "name": p.name,
@@ -173,7 +188,6 @@ def train_model(fastapi_req: Request, db: Session = Depends(get_db)):
     trainer = ProjectModelTrainer()
     metrics = trainer.train_and_save(projects_list)
 
-    # Reload predictor
     predictor = getattr(fastapi_req.app.state, "predictor", None)
     if predictor:
         predictor.load_models()

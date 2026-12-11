@@ -2,10 +2,11 @@
 SHAP Explainability API Router.
 Provides global feature importance rankings and local per-project impact breakdowns.
 """
-from fastapi import APIRouter, Depends, HTTPException, Request
+from fastapi import APIRouter, Depends, Request
 from sqlalchemy.orm import Session
 from backend.database import get_db
-from backend.models_db import Project
+from backend.dependencies import get_current_user, verify_project_access
+from backend.models_db import User
 
 router = APIRouter(tags=["SHAP Explainability"])
 
@@ -22,7 +23,7 @@ DEFAULT_GLOBAL_IMPORTANCE = [
 
 
 @router.get("/global/importance")
-def get_global_importance(fastapi_req: Request):
+def get_global_importance(fastapi_req: Request, _current_user: User = Depends(get_current_user)):
     """Retrieve global feature importance for the XGBoost Delay Model."""
     predictor = getattr(fastapi_req.app.state, "predictor", None)
     if predictor and predictor.ready and predictor.delay_model:
@@ -45,11 +46,14 @@ def get_global_importance(fastapi_req: Request):
 
 
 @router.get("/{project_id}")
-def get_shap_explanation(project_id: int, fastapi_req: Request, db: Session = Depends(get_db)):
-    """Retrieve local SHAP feature impact breakdown for a specific project."""
-    project = db.query(Project).filter(Project.id == project_id).first()
-    if not project:
-        raise HTTPException(status_code=404, detail=f"Project {project_id} not found.")
+def get_shap_explanation(
+    project_id: int,
+    fastapi_req: Request,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    """Retrieve local SHAP feature impact breakdown for an authorized project."""
+    project = verify_project_access(db, project_id, current_user)
 
     predictor = getattr(fastapi_req.app.state, "predictor", None)
     if not predictor:

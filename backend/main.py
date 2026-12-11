@@ -4,11 +4,22 @@ SiteSense FastAPI Application Entry Point.
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from backend.config import get_cors_allowed_origins
 from backend.database import create_tables, get_db_session
 from backend.seed_data import seed_database
 from backend.ml.trainer import ProjectModelTrainer
 from backend.ml.predictor import ProjectPredictor
-from backend.api import projects, dashboard, ingestion, predictions, simulation, insights, shap_api
+from backend.api import (
+    admin,
+    auth,
+    dashboard,
+    ingestion,
+    insights,
+    predictions,
+    projects,
+    shap_api,
+    simulation,
+)
 
 # Global predictor instance
 predictor = ProjectPredictor()
@@ -16,7 +27,7 @@ predictor = ProjectPredictor()
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    # Setup SQLite database and tables
+    # Setup database tables on a fresh database (existing DBs use Alembic)
     create_tables()
 
     # Seed data if empty
@@ -56,17 +67,19 @@ app = FastAPI(
     title="SiteSense API",
     description="AI-powered Construction Delay & Risk Prediction Backend",
     version="1.0.0",
-    lifespan=lifespan
+    lifespan=lifespan,
 )
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=get_cors_allowed_origins(),
     allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+    allow_headers=["Content-Type", "Authorization", "X-CSRF-Token"],
 )
 
+app.include_router(auth.router, prefix="/api")
+app.include_router(admin.router, prefix="/api")
 app.include_router(projects.router, prefix="/api")
 app.include_router(dashboard.router, prefix="/api")
 app.include_router(ingestion.router, prefix="/api/ingestion")
@@ -82,7 +95,7 @@ def root():
         "message": "SiteSense API v1.0",
         "status": "online",
         "docs": "/docs",
-        "health": "/health"
+        "health": "/health",
     }
 
 
@@ -91,5 +104,5 @@ def health():
     return {
         "status": "healthy",
         "database": "connected",
-        "models_ready": predictor.ready
+        "models_ready": predictor.ready,
     }

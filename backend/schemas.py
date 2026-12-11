@@ -1,7 +1,72 @@
 """Pydantic v2 schemas for SiteSense API."""
 from datetime import datetime
-from typing import List, Optional, Any
+from typing import List, Optional, Literal
 from pydantic import BaseModel, Field, ConfigDict
+
+
+# ---------------------------------------------------------------------------
+# Auth & Identity schemas
+# ---------------------------------------------------------------------------
+
+class LoginRequest(BaseModel):
+    email: str = Field(min_length=3, max_length=255)
+    password: str = Field(min_length=1, max_length=255)
+
+
+class AuthUserResponse(BaseModel):
+    id: int
+    organization_id: Optional[int] = None
+    full_name: str
+    email: str
+    role: Literal["ADMIN", "PROJECT_MANAGER"]
+    is_active: bool
+    assigned_project_ids: List[int] = []
+    created_at: datetime
+    updated_at: datetime
+    model_config = ConfigDict(from_attributes=True)
+
+
+class AdminUserCreate(BaseModel):
+    full_name: str = Field(min_length=1, max_length=200)
+    email: str = Field(min_length=3, max_length=255)
+    password: str = Field(min_length=8, max_length=255)
+    role: Literal["ADMIN", "PROJECT_MANAGER"] = "PROJECT_MANAGER"
+
+
+class AdminUserUpdate(BaseModel):
+    full_name: Optional[str] = Field(default=None, min_length=1, max_length=200)
+    role: Optional[Literal["ADMIN", "PROJECT_MANAGER"]] = None
+    is_active: Optional[bool] = None
+
+
+class AdminUserResponse(BaseModel):
+    id: int
+    organization_id: Optional[int] = None
+    full_name: str
+    email: str
+    role: Literal["ADMIN", "PROJECT_MANAGER"]
+    is_active: bool
+    created_at: datetime
+    updated_at: datetime
+    model_config = ConfigDict(from_attributes=True)
+
+
+class ProjectAssignmentCreate(BaseModel):
+    user_id: int = Field(gt=0)
+    assignment_role: Literal["PROJECT_MANAGER", "ADMIN", "VIEWER"] = "PROJECT_MANAGER"
+
+
+class ProjectAssignmentResponse(BaseModel):
+    id: int
+    project_id: int
+    user_id: int
+    user_full_name: str
+    user_email: str
+    user_role: str
+    assignment_role: str
+    assigned_at: datetime
+    ended_at: Optional[datetime] = None
+    is_active: bool
 
 
 # ---------------------------------------------------------------------------
@@ -9,6 +74,8 @@ from pydantic import BaseModel, Field, ConfigDict
 # ---------------------------------------------------------------------------
 
 class ProjectCreate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
     name: str
     location: str
     project_manager: str
@@ -27,6 +94,8 @@ class ProjectCreate(BaseModel):
 
 
 class ProjectUpdate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
     name: Optional[str] = None
     location: Optional[str] = None
     project_manager: Optional[str] = None
@@ -44,8 +113,26 @@ class ProjectUpdate(BaseModel):
     risk_level: Optional[str] = None
 
 
-class ProjectResponse(ProjectCreate):
+class ProjectResponse(BaseModel):
     id: int
+    organization_id: Optional[int] = None
+    name: str
+    location: str
+    project_manager: str
+    planned_start: str
+    planned_completion: str
+    actual_progress: float
+    planned_progress: float
+    total_workforce: int
+    available_workforce: int
+    equipment_availability: float
+    material_availability: float
+    weather_condition: str
+    budget: float
+    currency_code: str = "INR"
+    status: str
+    lifecycle_status: str = "Active"
+    risk_level: str
     created_at: datetime
     updated_at: datetime
     model_config = ConfigDict(from_attributes=True)

@@ -1,21 +1,39 @@
 import { NavLink, useLocation } from 'react-router-dom'
+import { useAuth } from '../context/useAuth'
 import {
-  LayoutDashboard, FolderKanban, Upload, Brain,
-  FlaskConical, SlidersHorizontal, Sparkles, Building2
+  LayoutDashboard,
+  FolderKanban,
+  Users,
+  FolderKey,
+  CalendarClock,
+  Wallet,
+  ClipboardCheck,
+  Brain,
+  Sparkles,
+  Building2,
 } from 'lucide-react'
 
-const NAV_ITEMS = [
-  { label: 'Dashboard', path: '/', Icon: LayoutDashboard },
-  { label: 'Projects', path: '/projects', Icon: FolderKanban },
-  { label: 'Data Ingestion', path: '/ingestion', Icon: Upload },
-  { label: 'Delay Prediction', path: '/predictions', Icon: Brain },
-  { label: 'Explainable AI', path: '/explainable-ai', Icon: FlaskConical },
-  { label: 'What-if Simulation', path: '/simulation', Icon: SlidersHorizontal },
-  { label: 'AI Insights', path: '/insights', Icon: Sparkles },
+const ADMIN_NAV_ITEMS = [
+  { label: 'Overview', path: '/', icon: LayoutDashboard },
+  { label: 'Projects', path: '/projects', icon: FolderKanban },
+  { label: 'User Management', path: '/admin/users', icon: Users },
+  { label: 'Project Assignments', path: '/admin/assignments', icon: FolderKey },
+  { label: 'Schedule Management', path: '/schedule', icon: CalendarClock },
+  { label: 'Budget Overview', path: '/budget', icon: Wallet },
+]
+
+const PM_NAV_ITEMS = [
+  { label: 'My Projects', path: '/projects', icon: FolderKanban },
+  { label: 'Daily Reporting', path: '/daily-reporting', icon: ClipboardCheck },
+  { label: 'Predictions', path: '/predictions', icon: Brain },
+  { label: 'Insights', path: '/insights', icon: Sparkles },
 ]
 
 export default function Sidebar() {
   const location = useLocation()
+  const { user } = useAuth()
+
+  const navItems = user?.role === 'ADMIN' ? ADMIN_NAV_ITEMS : PM_NAV_ITEMS
 
   return (
     <aside className="w-60 flex-shrink-0 bg-dark-800 border-r border-dark-600 flex flex-col">
@@ -30,25 +48,35 @@ export default function Sidebar() {
         </div>
       </div>
 
+      {/* Role Badge */}
+      <div className="px-4 pt-3 pb-1">
+        <span className="inline-block text-[11px] uppercase tracking-wider font-semibold text-gray-400">
+          {user?.role === 'ADMIN' ? 'Admin Workspace' : 'Manager Workspace'}
+        </span>
+      </div>
+
       {/* Nav */}
-      <nav className="flex-1 px-3 py-4 space-y-1 overflow-y-auto">
-        {NAV_ITEMS.map(({ label, path, Icon }) => {
-          const isActive = path === '/'
-            ? location.pathname === '/'
-            : location.pathname.startsWith(path)
+      <nav className="flex-1 px-3 py-2 space-y-1 overflow-y-auto">
+        {navItems.map((item) => {
+          const NavIcon = item.icon
+          const isActive =
+            item.path === '/'
+              ? location.pathname === '/'
+              : location.pathname.startsWith(item.path)
 
           return (
             <NavLink
-              key={path}
-              to={path}
+              key={item.path}
+              to={item.path}
               className={`flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all
-                ${isActive
-                  ? 'bg-dark-700 text-accent-blue border-l-2 border-accent-blue pl-[10px]'
-                  : 'text-gray-400 hover:text-gray-200 hover:bg-dark-700'
+                ${
+                  isActive
+                    ? 'bg-dark-700 text-accent-blue border-l-2 border-accent-blue pl-[10px]'
+                    : 'text-gray-400 hover:text-gray-200 hover:bg-dark-700'
                 }`}
             >
-              <Icon size={18} />
-              <span>{label}</span>
+              <NavIcon size={18} />
+              <span>{item.label}</span>
             </NavLink>
           )
         })}
@@ -58,7 +86,7 @@ export default function Sidebar() {
       <div className="px-5 py-4 border-t border-dark-600">
         <p className="text-xs text-gray-500">AI Construction Analytics</p>
         <span className="inline-block mt-1 text-xs bg-dark-700 text-gray-500 border border-dark-500 px-2 py-0.5 rounded-full">
-          v1.0 MVP
+          v1.2 RBAC
         </span>
       </div>
     </aside>

@@ -1,4 +1,4 @@
-"""Comprehensive integration test suite for SiteSense Backend API."""
+"""Comprehensive integration test suite for SiteSense Backend API (isolated test DB)."""
 import os
 import pytest
 from pathlib import Path
@@ -7,15 +7,59 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
 from backend.main import app
-from backend.database import Base, DATABASE_URL
+import backend.database as db_module
+from backend.bootstrap_admin import bootstrap_initial_admin
+from backend.config import get_csrf_cookie_name
 from backend.models_db import Project, PredictionHistory, SimulationHistory, UploadedDataset, ImportedRecord
 
 
-@pytest.fixture(scope="session")
-def client():
-    """Create a TestClient with lifespan running."""
-    with TestClient(app) as test_client:
-        yield test_client
+@pytest.fixture(scope="module")
+def client(tmp_path_factory):
+    """Create an authenticated Admin TestClient backed by an isolated temporary SQLite database."""
+    db_dir = tmp_path_factory.mktemp("backend_api_db")
+    db_file = db_dir / "test_api_isolated.db"
+    iso_url = f"sqlite:///{db_file.resolve().as_posix()}"
+
+    prev_db_url = os.environ.get("DATABASE_URL")
+    prev_jwt_secret = os.environ.get("JWT_SECRET_KEY")
+    os.environ["DATABASE_URL"] = iso_url
+    os.environ["JWT_SECRET_KEY"] = "test-only-ephemeral-secret-key-for-pytest-32bytes"
+    db_module.configure_database(iso_url)
+
+    try:
+        with TestClient(app) as test_client:
+            db = db_module.get_db_session()
+            try:
+                bootstrap_initial_admin(
+                    db,
+                    email="admin@sitesense-test.local",
+                    password="TestAdminPassword123!",
+                    full_name="Test Admin",
+                    org_name="Test Construction Org",
+                )
+            finally:
+                db.close()
+
+            login_res = test_client.post(
+                "/api/auth/login",
+                json={"email": "admin@sitesense-test.local", "password": "TestAdminPassword123!"},
+            )
+            assert login_res.status_code == 200, login_res.text
+            csrf_token = test_client.cookies.get(get_csrf_cookie_name())
+            assert csrf_token
+            test_client.headers["X-CSRF-Token"] = csrf_token
+            yield test_client
+    finally:
+        db_module.engine.dispose()
+        if prev_db_url is None:
+            os.environ.pop("DATABASE_URL", None)
+        else:
+            os.environ["DATABASE_URL"] = prev_db_url
+        if prev_jwt_secret is None:
+            os.environ.pop("JWT_SECRET_KEY", None)
+        else:
+            os.environ["JWT_SECRET_KEY"] = prev_jwt_secret
+        db_module.configure_database(prev_db_url)
 
 
 # 1. Structure Verification
@@ -325,12 +369,13 @@ def test_ingestion_workflow(client):
 
 
 # 9. SQLite Persistence across Re-instantiation
-def test_sqlite_persistence_across_reinstantiation():
+def test_sqlite_persistence_across_reinstantiation(client):
     """Verify that records written to SQLite persist across engine & session teardown."""
     test_proj_name = "Persistence Test Structure"
-    
+    iso_url = db_module.DATABASE_URL
+
     # 1. Instantiate engine A and insert project
-    engine_a = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})
+    engine_a = create_engine(iso_url, connect_args={"check_same_thread": False})
     Session_A = sessionmaker(bind=engine_a)
     db_a = Session_A()
 
@@ -358,7 +403,7 @@ def test_sqlite_persistence_across_reinstantiation():
     engine_a.dispose()
 
     # 2. Re-instantiate completely fresh engine B and session B
-    engine_b = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})
+    engine_b = create_engine(iso_url, connect_args={"check_same_thread": False})
     Session_B = sessionmaker(bind=engine_b)
     db_b = Session_B()
 

@@ -1,12 +1,18 @@
 """
-Central configuration loader for SiteSense database and environment settings.
-Uses environment variables (with optional .env file loading) and eliminates hardcoded paths.
+Central configuration loader for SiteSense database, auth, security, and environment settings.
+Uses environment variables (with optional .env file loading) and eliminates hardcoded paths or secrets.
 """
+import logging
 import os
+import secrets
 from pathlib import Path
-from typing import Dict
+from typing import Dict, List, Optional
 
 BASE_DIR: Path = Path(__file__).resolve().parent.parent
+logger = logging.getLogger("sitesense.config")
+
+# Runtime-only fallback secret generated per process in non-production dev mode when env is unset.
+_EPHEMERAL_DEV_JWT_SECRET: Optional[str] = None
 
 
 def _load_dotenv_file(env_path: Path) -> Dict[str, str]:
@@ -78,3 +84,82 @@ def get_default_currency() -> str:
 def get_default_timezone() -> str:
     """Return configured IANA default project timezone."""
     return get_setting("DEFAULT_TIMEZONE", "Asia/Kolkata")
+
+
+def get_environment() -> str:
+    """Return deployment environment mode ('development' or 'production')."""
+    return get_setting("ENVIRONMENT", "development").lower()
+
+
+def get_jwt_secret_key() -> str:
+    """
+    Resolve JWT signing secret from environment / .env (`JWT_SECRET_KEY` or `SITESENSE_JWT_SECRET`).
+    Never embeds a hardcoded secret fallback. In production, missing or placeholder secrets raise RuntimeError.
+    In local development only, generates an ephemeral per-process CSPRNG secret if unset.
+    """
+    global _EPHEMERAL_DEV_JWT_SECRET
+    secret = get_setting("JWT_SECRET_KEY", "") or get_setting("SITESENSE_JWT_SECRET", "")
+    is_placeholder = secret.startswith("CHANGE_ME")
+
+    if secret and not is_placeholder and len(secret) >= 32:
+        return secret
+
+    if get_environment() == "production" or get_setting("REQUIRE_JWT_SECRET", "false").lower() == "true":
+        raise RuntimeError(
+            "JWT_SECRET_KEY must be set to a random string of at least 32 characters in production."
+        )
+
+    if secret and not is_placeholder and len(secret) < 32:
+        raise RuntimeError("JWT_SECRET_KEY must be at least 32 characters long.")
+
+    if _EPHEMERAL_DEV_JWT_SECRET is None:
+        _EPHEMERAL_DEV_JWT_SECRET = secrets.token_urlsafe(48)
+        logger.warning(
+            "JWT_SECRET_KEY is not configured; generated an ephemeral development secret for this process."
+        )
+    return _EPHEMERAL_DEV_JWT_SECRET
+
+
+def get_jwt_algorithm() -> str:
+    return get_setting("JWT_ALGORITHM", "HS256")
+
+
+def get_jwt_expire_minutes() -> int:
+    raw = get_setting("JWT_EXPIRE_MINUTES", "60")
+    try:
+        minutes = int(raw)
+        return max(1, minutes)
+    except ValueError:
+        return 60
+
+
+def get_jwt_issuer() -> str:
+    return get_setting("JWT_ISSUER", "sitesense-api")
+
+
+def get_jwt_audience() -> str:
+    return get_setting("JWT_AUDIENCE", "sitesense-web")
+
+
+def get_auth_cookie_name() -> str:
+    return get_setting("AUTH_COOKIE_NAME", "sitesense_access_token")
+
+
+def get_csrf_cookie_name() -> str:
+    return get_setting("CSRF_COOKIE_NAME", "sitesense_csrf_token")
+
+
+def get_cookie_secure() -> bool:
+    default_secure = "true" if get_environment() == "production" else "false"
+    return get_setting("COOKIE_SECURE", default_secure).lower() == "true"
+
+
+def get_cookie_samesite() -> str:
+    val = get_setting("COOKIE_SAMESITE", "lax").lower()
+    return val if val in {"lax", "strict", "none"} else "lax"
+
+
+def get_cors_allowed_origins() -> List[str]:
+    raw = get_setting("CORS_ALLOWED_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173")
+    origins = [origin.strip() for origin in raw.split(",") if origin.strip() and origin.strip() != "*"]
+    return origins or ["http://localhost:5173", "http://127.0.0.1:5173"]

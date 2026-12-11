@@ -1,14 +1,14 @@
-# SiteSense — Project Context Summary (Redesign Baseline & Verified Milestone 0 State)
+# SiteSense — Project Context Summary (Redesign Baseline & Milestone 1.1 State)
 
 **Product:** SiteSense — AI-Powered Construction Progress Monitoring, Budget Intelligence and Delay Forecasting Platform.  
-**Last Audited:** December 10, 2026 (Milestone 0 — Read-Only Audit Complete).
+**Last Updated:** December 10, 2026 (Milestone 1.1 Complete — Database Foundation, Portability & Alembic Migrations).
 
 ---
 
 ## 1. Product Operating Model (Target Redesign)
 SiteSense has two primary roles:
 - **Admin:** creates/manages multiple projects, assigns project managers, configures approved budgets and baseline schedules, oversees progress, expenditure, forecasts and reports.
-- **Project Manager:** sees only assigned projects (enforced on backend) and submits concise daily reports. The manager does not upload a whole historical dataset for routine daily updates.
+- **Project Manager:** sees only assigned projects (enforced on backend in Milestone 1.2) and submits concise daily reports. The manager does not upload a whole historical dataset for routine daily updates.
 
 ## 2. Target Core Workflow
 1. Admin creates a project, selects its currency, sets its approved budget and baseline start/completion dates, defines work packages/activities and schedule dependencies, and assigns a manager.
@@ -21,44 +21,30 @@ SiteSense has two primary roles:
 
 ---
 
-## 3. Verified Existing Workspace State (Observed Dec 8–10, 2026)
+## 3. Verified Implementation State (as of Milestone 1.1)
 
-### Active vs. Legacy Code
-- **Active Backend (`backend/`):** FastAPI `0.162.5` + Uvicorn `0.54.0` + SQLAlchemy `2.1.8` + Pydantic `2.14.3` + SQLite (`d:\SiteSense_R\sitesense.db`) across `main.py`, `database.py`, `models_db.py`, `schemas.py`, `seed_data.py`, 7 API routers (`backend/api/`), and 8 ML modules (`backend/ml/`).
-- **Active Frontend (`frontend/`):** React `19.2.4` + Vite `8.0.4` + React Router `7.18.5` + Tailwind CSS `3.4.19` + Recharts `3.10.1` + Lucide React `1.72.0` + Axios `1.21.1` across 8 routes (`/` Dashboard, `/projects`, `/projects/:id`, `/ingestion`, `/predictions`, `/explainable-ai`, `/simulation`, `/insights`).
-- **Legacy Root Prototype (Untouched, Unused by Active App):** `app.py`, `main.py`, `models.py`, `data_processor.py`, `confidence_estimator.py`, `recommendation_engine.py`, `sitesense_pipeline.py`, root `construction_progress_dataset.csv`.
-- **No Version Control:** No `.git` repository exists in `d:\SiteSense_R`.
+### Database, Config & Migrations (Milestone 1.1 — Implemented & Tested)
+- **Central Configuration (`backend/config.py`, `.env.example`):** Reads `DATABASE_URL`, `DEFAULT_CURRENCY`, and `DEFAULT_TIMEZONE` from environment/`.env`, resolving relative SQLite paths and normalizing `postgres://` / `postgresql://` to `postgresql+psycopg://`.
+- **SQLAlchemy 2 Engine (`backend/database.py`):** Uses `DeclarativeBase`, dialect-aware engine setup (`PRAGMA foreign_keys=ON` for SQLite; `pool_pre_ping=True` for PostgreSQL), `configure_database()`, and `create_tables()` guard against partial `create_all` on Alembic-managed DBs.
+- **Alembic Versioning (`alembic.ini`, `alembic/`, `backend/db_migrations.py`):**
+  - `0001_baseline`: Captures the 5 legacy tables (`projects`, `prediction_history`, `simulation_history`, `uploaded_datasets`, `imported_records`).
+  - `0002_m1_1_foundation`: Adds `organizations`, `users`, `project_assignments`, `working_calendars`, `project_baselines`, `activities`, `activity_dependencies`, `activity_baseline_versions`, `audit_events`, and extends `projects` additively (`organization_id`, `working_calendar_id`, `created_by`, `project_code`, `project_type`, `timezone`, `currency_code`, `Numeric(18, 2)` `approved_budget_amount`, `lifecycle_status`) with compatibility sync listeners.
+- **Dependency Validation (`backend/services/dependency_validation.py`):** Enforces Finish-to-Start (`FS`), rejects self-loops, cross-project links, and circular dependencies (`CircularDependencyError`).
+- **Live SQLite Preservation (`d:\SiteSense_R\sitesense.db`):** Pre-migration backup saved at `backups/sitesense_pre_m1_1_20261210.db`; live DB migrated to `0002_m1_1_foundation (head)` with all 25 existing project IDs (`1..25`) preserved.
+- **PostgreSQL Verification Scope:** DDL compilation (`NUMERIC(18, 2)`) and Alembic `--sql` offline script generation verified under PostgreSQL dialect; live PostgreSQL execution was **not** tested because local `postgresql-x64-17` service is stopped with no configured credentials.
 
-### Verified Database (`d:\SiteSense_R\sitesense.db`)
-- 5 tables verified read-only via `PRAGMA table_info`: `projects` (25 seeded demo rows), `prediction_history` (33 rows), `simulation_history` (8 rows), `uploaded_datasets` (4 rows), `imported_records` (40 rows).
-- No `users`, `organizations`, `project_assignments`, `activities`, `daily_reports`, `expense_entries`, or `project_baselines` tables exist yet.
+### Existing Application & Known Pre-M1.2 Issues
+- **Active Backend & ML (`backend/`):** FastAPI `0.162.5` across 7 routers (`dashboard`, `projects`, `ingestion`, `predictions`, `simulation`, `insights`, `shap_api`) and 8 ML modules (`backend/ml/`, loading `models/saved/*.pkl`).
+- **Active Frontend (`frontend/`):** React `19.2.4` + Vite `8.0.4` + Tailwind CSS `3.4.19` + Recharts `3.10.1`. Still untouched from prior MVP: `ExplainableAI.jsx`, `Predictions.jsx`, and `Dashboard.jsx` have UI/API contract mismatches; `npm run lint` failed on Dec 8 with 15 problems; `frontend/dist/` is from Nov 11; `ProjectForm.jsx` still uses the flat unsplit fields (targeted for Milestone 1.2).
+- **Legacy Root Prototype (Untouched, Unused):** `app.py`, `main.py`, `models.py`, `data_processor.py`, `confidence_estimator.py`, `recommendation_engine.py`, `sitesense_pipeline.py`, root `construction_progress_dataset.csv`.
+- **Datasets (`data/`):** Audited in `docs/DATA_AUDIT_REPORT.md` — all 4 CSVs are synthetic/transformed and insufficient for real-world ML training.
 
-### Verified Dataset Audit Findings (`docs/DATA_AUDIT_REPORT.md`)
-- `data/construction_progress_dataset.csv` (`1,800 × 12`, identical to root CSV): **15 synthetic block-floor time series** (`3` blocks × `5` floors × `120` days), not 1,800 projects; `delay_days = max(0, day_number - 1.2 * actual_progress)` (`corr = 0.999843`, exact ratio `1.2` std `4.22e-15`).
-- `data/construction_progress_mapped.csv` (`1,800 × 11`): Synthetic 1:1 transformation of those daily logs into project-shaped rows.
-- `data/construction_large_scale_dataset.csv` (`3,200 × 11`, generated by `data/generate_large_scale_dataset.py`): Synthetic snapshots with linear formula + noise and colliding `Project_Name`s (`2,353` unique names).
-- `data/sample_dataset.csv` (`10 × 11`): Synthetic demo upload fixture.
-- **ML Sufficiency Verdict:** **0 real projects, 0 completed real activities, 0 dated field logs.** Current data does **not** support genuine ML training; current `.pkl` models in `models/saved/` were trained on 125 jittered samples from the 25 seeded projects using `_compute_synthetic_delay()`.
-
-### Verified Issues & Unverified Items
-- **Verified Bugs:** `ExplainableAI.jsx` crashes rendering `result.explanation` object; `Predictions.jsx` sends `custom_inputs` (ignored by backend) and renders hardcoded fallback factors; `Dashboard.jsx` reads missing `projects_needing_attention`/`recent_predictions` keys; `ingestion.py` writes only to isolated `imported_records`; `npm run lint` failed with 15 problems (13 errors, 2 warnings) on Dec 8.
-- **Environment Notes:** `C:\Python313\python.exe` (`3.13.1`) has all `requirements.txt` packages installed except `pytest`. Servers are currently stopped.
-- **Unverified Items:** `tests/test_backend_api.py` (14/14 passed Nov 12) has **not** been re-run after Nov 12 `ingestion.py` edits; `frontend/dist/` (`11-11-2026`) has **not** been rebuilt after Nov 12 `DataIngestion.jsx` edits; live browser E2E flows remain unverified (earlier Chrome DevTools attempt lacked `--remote-debugging-port=9222`).
+### Verified Automated Tests (Executed Dec 10, 2026)
+- `python -m pytest tests/test_database_migrations.py tests/test_backend_api.py -v` -> **`20 passed, 6 warnings in 12.95s`** (`6` new M1.1 DB/migration tests + `14` existing backend API tests).
 
 ---
 
-## 4. Design Decisions Adopted for Redesign (`docs/TECHNICAL_DECISIONS.md`)
-- Separate one-time Admin project setup from daily Project Manager reports (`docs/ADMIN_PROJECT_SETUP_SPEC.md`, `docs/DAILY_REPORT_SPEC.md`).
-- Preserve `Organization -> Users -> Projects -> optional Block/Zone/Floor -> Activities -> Daily Reports -> Progress/Resources/Issues/Expenses` hierarchy.
-- Move from flat SQLite schema to **PostgreSQL + SQLAlchemy 2 + Alembic migrations** via incremental non-destructive steps.
-- Support multiple activity updates in one daily report (`Draft`/`Submit`/`Correction`/`Approval`, immutable revisions).
-- Separate physical quantities (with explicit units) from time-based delay outputs (working/calendar days) and monetary expenses (`Decimal` + ISO 4217 currency).
-- Make cumulative progress, risk, expenditure, EAC, and forecast metrics derived server-side read-only outputs (`docs/FORMULAS_AND_METRICS.md`).
-- Start with deterministic productivity + Finish-to-Start CPM baselines; only promote ML (`Productivity baseline`, `Random Forest`, `CatBoost`, `XGBoost` on `remaining_activity_duration_working_days`) after real field data satisfies the sufficiency gate (`docs/ML_MODEL_PLAN.md`).
-- Keep `Qwen3-1.7B` strictly as an explanation assistant over permission-checked backend results, never as a calculation or mutation engine.
-
----
-
-## 5. Milestone Status
-- **Milestone 0 (Complete):** Technical audit, dataset audit (`docs/DATA_AUDIT_REPORT.md`), gap analysis (`docs/FEATURE_GAP_ANALYSIS.md`), technical decisions (`docs/TECHNICAL_DECISIONS.md`), and consolidated roadmap (`docs/MILESTONE_0_REPORT.md`) completed without modifying source code, schemas, or models.
-- **Next Authorized Step (Awaiting User Approval):** Milestone 1 — Identity/RBAC, database portability + Alembic baseline, Admin project/baseline/activity setup, and `ProjectForm.jsx` separation.
+## 4. Milestone Roadmap Status
+- **Milestone 0 (Done):** Audit, dataset inspection, gap analysis, and redesign docs (`docs/DATA_AUDIT_REPORT.md`, `docs/FEATURE_GAP_ANALYSIS.md`, `docs/TECHNICAL_DECISIONS.md`, `docs/MILESTONE_0_REPORT.md`).
+- **Milestone 1.1 (Done):** Database portability, `.env.example`, Alembic baseline + foundation migration, new ORM entities, dependency cycle guard, DB migration guide (`docs/DATABASE_MIGRATION_GUIDE.md`), and tests (`tests/test_database_migrations.py`).
+- **Next Authorized Step (Awaiting User Approval):** Milestone 1.2 — Auth/JWT + password hashing, backend RBAC (`Admin` vs `Project Manager` assignment scoping), Admin setup/baseline/activity/assignment APIs, and splitting `ProjectForm.jsx`.

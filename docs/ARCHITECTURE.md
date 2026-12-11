@@ -30,12 +30,18 @@ Use a modular monolith initially: one FastAPI deployment with clear domain modul
 Admin setup -> approved baseline/schedule -> daily report -> validation and persistence -> progress/cost calculations -> schedule engine -> ML forecast (where supported) -> risk and explanations -> dashboards and Qwen narrative.
 
 ## Persistence principles
-- Project currency is explicit (ISO 4217 code) and amounts use Decimal, not floating-point.
-- Physical quantities have units; units are stored/validated per activity.
-- Dates use project timezone for UI and UTC timestamps for audit events.
+- Project currency is explicit (ISO 4217 code) and amounts use Decimal (`Numeric(18, 2)`), not floating-point as the authoritative money representation.
+- Physical quantities have units (`Numeric(18, 4)` + `unit_code`); units are stored/validated per activity.
+- Dates use project timezone for UI and UTC timestamps (`DateTime(timezone=True)`) for audit events.
 - Baseline schedule changes create versions; predictions record the baseline version they used.
 - Daily reports and expense lines retain creator, timestamps, approval/revision status and audit metadata.
 - Store raw imported files with checksums and provenance; normalized rows retain source references.
+
+## Implemented Persistence Foundation (Milestone 1.1)
+- **Central Config (`backend/config.py`, `.env.example`):** Resolves `DATABASE_URL` from environment / `.env` without hardcoded OS paths; defaults to local SQLite (`sqlite:///./sitesense.db`) and supports `postgresql+psycopg://` (`psycopg[binary]`).
+- **Database & Session Layer (`backend/database.py`):** Uses SQLAlchemy 2 `DeclarativeBase`, dialect-aware engine options (`check_same_thread=False` + `PRAGMA foreign_keys=ON` for SQLite; `pool_pre_ping=True` for PostgreSQL), and `configure_database()` for isolated test databases.
+- **Schema Versioning (`alembic.ini`, `alembic/`, `backend/db_migrations.py`):** Two-step additive migrations (`0001_baseline` -> `0002_m1_1_foundation`) supporting fresh DB creation, schema-verified stamping & adoption of pre-Alembic SQLite databases without data loss, and PostgreSQL dialect DDL generation.
+- **Domain Validation (`backend/services/dependency_validation.py`):** Finish-to-Start dependency validation preventing self-loops, cross-project edges, and circular dependency graphs.
 
 ## Suggested deployment path
 Local development first, then Docker Compose for API, frontend and PostgreSQL. Keep model runtime optional and independently configurable. No Kubernetes or microservices for the first product release.

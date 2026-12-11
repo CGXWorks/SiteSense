@@ -1,32 +1,38 @@
-# SiteSense Data Dictionary (Logical MVP)
+# SiteSense Data Dictionary (Logical MVP & Milestone 1.1 Implemented Schema)
 
-This is a logical design, not a committed migration. IDs are UUIDs or stable generated IDs. Monetary values use Decimal plus currency code. Physical quantities always store a unit.
+IDs are `Integer` autoincrement keys in the Milestone 1.1 migration (`backend/models_db.py`, `alembic/versions/0002_milestone_1_1_foundation.py`); later tables (`daily_reports`, `expense_entries`, `prediction_runs`, etc.) remain logical design targets for Milestones 2–6. Monetary values use `Numeric(18, 2)` (`Decimal`) plus ISO 4217 currency code. Physical quantities store `Numeric(18, 4)` + `unit_code`.
+
+> **Implementation Status (Milestone 1.1):** Implemented and migrated in `backend/models_db.py`: `organizations`, `users`, `project_assignments`, `working_calendars`, `projects` (with backward-compatible legacy fields retained), `project_baselines`, `activities`, `activity_dependencies`, `activity_baseline_versions`, `audit_events`, plus preserved legacy tables (`prediction_history`, `simulation_history`, `uploaded_datasets`, `imported_records`). Pending Milestones 2–6: `daily_reports`, `activity_progress_entries`, `workforce_observations`, `equipment_observations`, `material_observations`, `issue_events`, `expense_entries`, `prediction_runs`, `simulation_runs`.
 
 ## Core tables
 
-### users
-`id`, `email`, `full_name`, `password_hash/provider_id`, `is_active`, `created_at`.
+### users (Implemented M1.1)
+`id`, `organization_id` (FK `organizations.id`), `email` (unique), `full_name`, `role` (`ADMIN` | `PROJECT_MANAGER`), `is_active`, `created_at`, `updated_at`. *(Password hash / auth tokens deferred to Milestone 1.2.)*
 
-### organizations (optional for single-tenant MVP, recommended if SaaS)
-`id`, `name`, `default_currency`, `created_at`.
+### organizations (Implemented M1.1)
+`id`, `name`, `slug` (unique), `default_currency` (`INR`), `default_timezone` (`Asia/Kolkata`), `is_active`, `created_at`, `updated_at`.
 
-### user_roles / project_assignments
-Role is Admin or Project Manager (extensible). Project assignment links user to project and records assignment start/end and active status. Backend authorization must validate assignment on every project-scoped request.
+### project_assignments (Implemented M1.1)
+Role is `ADMIN`, `PROJECT_MANAGER`, or `VIEWER`. Links `project_id` and `user_id` (unique per `(project_id, user_id, assignment_role)`) with `assigned_at`, `ended_at`, `is_active`, `created_at`, `updated_at`. Backend authorization enforcement will be implemented in Milestone 1.2.
 
-### projects
-`id`, `organization_id`, `project_code`, `name`, `project_type`, `location_text`, `timezone`, `currency_code`, `approved_budget_amount`, `planned_start_date`, `baseline_completion_date`, `lifecycle_status`, `working_calendar_id`, `created_by`, timestamps.
+### working_calendars (Implemented M1.1)
+`id`, `organization_id` (FK), `name`, `timezone`, `workdays_per_week` (`1..7`), `work_hours_per_day` (`Numeric(5, 2)`), `weekend_days_json`, `holidays_json`, `is_default`, `created_at`, `updated_at`.
 
-### project_baselines
-`id`, `project_id`, `version`, `effective_from`, `approved_at`, `approved_by`, `reason`, `planned_start_date`, `planned_completion_date`, `budget_amount`, `currency_code`, `is_current`.
+### projects (Implemented M1.1 — Extended with Legacy Compatibility)
+- **M1.1 Domain Columns:** `id`, `organization_id` (FK), `working_calendar_id` (FK), `created_by` (FK `users.id`), `project_code` (unique nullable), `name`, `project_type`, `location`, `timezone`, `currency_code` (`INR`), `approved_budget_amount` (`Numeric(18, 2)`), `planned_start`, `planned_completion`, `lifecycle_status`, `created_at`, `updated_at`.
+- **Retained Legacy Columns (kept until old APIs/UI migrate):** `project_manager` (string), `actual_progress`, `planned_progress`, `total_workforce`, `available_workforce`, `equipment_availability`, `material_availability`, `weather_condition`, `budget` (`Float`, synced via SQLAlchemy event listener when `approved_budget_amount` is omitted), `status`, `risk_level`.
 
-### activities
-`id`, `project_id`, `parent_activity_id`, `activity_code`, `name`, `description`, `block_zone`, `floor_label`, `activity_type`, `tracking_method`, `planned_total_quantity`, `unit_code`, `budget_amount`, `baseline_start`, `baseline_finish`, `is_milestone`, `is_active`.
+### project_baselines (Implemented M1.1)
+`id`, `project_id` (FK), `version` (unique per project), `effective_from`, `approved_at`, `approved_by` (FK `users.id`), `reason`, `planned_start_date`, `planned_completion_date`, `budget_amount` (`Numeric(18, 2)`), `currency_code`, `is_current`, `created_at`, `updated_at`.
 
-### activity_dependencies
-`id`, `predecessor_activity_id`, `successor_activity_id`, `dependency_type` (initially Finish-to-Start; later other types), `lag_working_days`.
+### activities (Implemented M1.1)
+`id`, `project_id` (FK), `parent_activity_id` (self FK), `activity_code` (unique per project), `name`, `description`, `block_zone`, `floor_label`, `activity_type`, `tracking_method`, `planned_total_quantity` (`Numeric(18, 4)`), `unit_code`, `budget_amount` (`Numeric(18, 2)` nullable), `currency_code`, `baseline_start`, `baseline_finish`, `is_milestone`, `is_active`, `created_at`, `updated_at`.
 
-### activity_baseline_versions
-`id`, `activity_id`, `project_baseline_id`, `planned_total_quantity`, `unit_code`, `baseline_start`, `baseline_finish`, `budget_amount`, `weight`.
+### activity_dependencies (Implemented M1.1)
+`id`, `project_id` (FK), `predecessor_activity_id` (FK), `successor_activity_id` (FK), `dependency_type` (CheckConstraint `'FS'` only initially), `lag_working_days`, `created_at`, `updated_at`. Circular dependencies and cross-project edges prevented by `backend/services/dependency_validation.py`.
+
+### activity_baseline_versions (Implemented M1.1)
+`id`, `activity_id` (FK), `project_baseline_id` (FK), `planned_total_quantity` (`Numeric(18, 4)`), `unit_code`, `baseline_start`, `baseline_finish`, `budget_amount` (`Numeric(18, 2)` nullable), `weight` (`Numeric(8, 4)`), `created_at`, `updated_at`.
 
 ### daily_reports
 `id`, `project_id`, `report_date`, `submitted_by`, `status`, `summary`, `submitted_at`, `approved_by`, `approved_at`, `revision_number`, `supersedes_report_id`, timestamps.
@@ -56,8 +62,11 @@ Unique active submission rule should be enforced for project/date/shift or a cle
 ### simulation_runs
 `id`, `project_id`, optional `activity_id`, `created_by`, `baseline_prediction_id`, `scenario_inputs_json`, `assumptions_json`, `forecast_finish_date`, `delay_days`, `estimated_incremental_cost`, `created_at`.
 
-### audit_events
-`id`, `actor_id`, `entity_type`, `entity_id`, `action`, `before_json`, `after_json`, `created_at`.
+### audit_events (Implemented M1.1)
+`id`, `actor_id` (FK `users.id`), `entity_type`, `entity_id`, `action`, `before_json`, `after_json`, `created_at`.
+
+### Preserved Legacy Tables (`prediction_history`, `simulation_history`, `uploaded_datasets`, `imported_records`)
+Retained intact in `backend/models_db.py` (`0001_baseline`) so existing prediction logs, simulations, and dataset imports remain operational until superseded in Milestones 2–6.
 
 ## Data principles
 - Do not store project manager name as free text only; link to a user account.

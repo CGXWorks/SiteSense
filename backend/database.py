@@ -56,9 +56,19 @@ def configure_database(database_url: Optional[str] = None) -> Engine:
 
 
 def create_tables(target_engine: Optional[Engine] = None):
-    """Create all database tables on the target or active engine."""
+    """
+    Create all database tables on a fresh database.
+    Skips partial `create_all` if the database already contains SiteSense or Alembic tables,
+    so schema upgrades on populated databases are performed strictly via Alembic migrations.
+    """
+    from sqlalchemy import inspect
     import backend.models_db  # noqa: F401 - register all ORM models on Base.metadata
-    Base.metadata.create_all(bind=target_engine or engine)
+
+    eng = target_engine or engine
+    existing_tables = set(inspect(eng).get_table_names())
+    if "alembic_version" in existing_tables or "projects" in existing_tables:
+        return
+    Base.metadata.create_all(bind=eng)
 
 
 def get_db():

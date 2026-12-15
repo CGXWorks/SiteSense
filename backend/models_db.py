@@ -134,6 +134,7 @@ class Project(Base):
     """
     __tablename__ = "projects"
     __table_args__ = (
+        UniqueConstraint("organization_id", "project_code", name="uq_org_project_code"),
         CheckConstraint(
             "approved_budget_amount IS NULL OR approved_budget_amount >= 0",
             name="ck_projects_approved_budget_nonneg",
@@ -159,12 +160,15 @@ class Project(Base):
     created_at = Column(DateTime(timezone=True), default=utc_now)
     updated_at = Column(DateTime(timezone=True), default=utc_now, onupdate=utc_now)
 
-    # Milestone 1.1 relational & multi-currency/domain extensions (additive, nullable/defaulted)
+    # Milestone 1.1 & 1.3 relational and multi-currency/domain extensions
     organization_id = Column(Integer, ForeignKey("organizations.id", ondelete="SET NULL"), nullable=True, index=True)
     working_calendar_id = Column(Integer, ForeignKey("working_calendars.id", ondelete="SET NULL"), nullable=True, index=True)
     created_by = Column(Integer, ForeignKey("users.id", ondelete="SET NULL"), nullable=True, index=True)
-    project_code = Column(String(64), nullable=True, unique=True, index=True)
+    project_code = Column(String(64), nullable=True, index=True)
     project_type = Column(String(64), nullable=True)
+    description = Column(Text, nullable=True)
+    site_address = Column(String(255), nullable=True)
+    reference_number = Column(String(100), nullable=True)
     timezone = Column(String(64), nullable=False, default="Asia/Kolkata", server_default="Asia/Kolkata")
     currency_code = Column(String(3), nullable=False, default="INR", server_default="INR")
     approved_budget_amount = Column(Numeric(18, 2), nullable=True)
@@ -207,10 +211,12 @@ class ProjectBaseline(Base):
 
     id = Column(Integer, primary_key=True, autoincrement=True)
     project_id = Column(Integer, ForeignKey("projects.id", ondelete="CASCADE"), nullable=False, index=True)
+    working_calendar_id = Column(Integer, ForeignKey("working_calendars.id", ondelete="SET NULL"), nullable=True, index=True)
     version = Column(Integer, nullable=False, default=1)
     effective_from = Column(Date, nullable=False)
     approved_at = Column(DateTime(timezone=True), nullable=True)
     approved_by = Column(Integer, ForeignKey("users.id", ondelete="SET NULL"), nullable=True)
+    approval_status = Column(String(32), nullable=False, default="APPROVED", server_default="APPROVED")
     reason = Column(Text, nullable=True)
     planned_start_date = Column(Date, nullable=False)
     planned_completion_date = Column(Date, nullable=False)
@@ -221,6 +227,7 @@ class ProjectBaseline(Base):
     updated_at = Column(DateTime(timezone=True), nullable=False, default=utc_now, onupdate=utc_now)
 
     project = relationship("Project", back_populates="baselines")
+    working_calendar = relationship("WorkingCalendar")
     activity_versions = relationship(
         "ActivityBaselineVersion", back_populates="project_baseline", cascade="all, delete-orphan"
     )
@@ -244,6 +251,7 @@ class Activity(Base):
     description = Column(Text, nullable=True)
     block_zone = Column(String(100), nullable=True)
     floor_label = Column(String(100), nullable=True)
+    zone_label = Column(String(100), nullable=True)
     activity_type = Column(String(64), nullable=False, default="CONSTRUCTION", server_default="CONSTRUCTION")
     tracking_method = Column(String(32), nullable=False, default="QUANTITY", server_default="QUANTITY")
     planned_total_quantity = Column(Numeric(18, 4), nullable=False)
@@ -252,6 +260,8 @@ class Activity(Base):
     currency_code = Column(String(3), nullable=True)
     baseline_start = Column(Date, nullable=False)
     baseline_finish = Column(Date, nullable=False)
+    sort_order = Column(Integer, nullable=False, default=0, server_default="0")
+    status = Column(String(32), nullable=False, default="Planned", server_default="Planned")
     is_milestone = Column(Boolean, nullable=False, default=False, server_default=sa_false())
     is_active = Column(Boolean, nullable=False, default=True, server_default=sa_true())
     created_at = Column(DateTime(timezone=True), nullable=False, default=utc_now)
@@ -290,6 +300,7 @@ class ActivityDependency(Base):
     successor_activity_id = Column(Integer, ForeignKey("activities.id", ondelete="CASCADE"), nullable=False, index=True)
     dependency_type = Column(String(8), nullable=False, default="FS", server_default="FS")
     lag_working_days = Column(Integer, nullable=False, default=0, server_default="0")
+    override_reason = Column(Text, nullable=True)
     created_at = Column(DateTime(timezone=True), nullable=False, default=utc_now)
     updated_at = Column(DateTime(timezone=True), nullable=False, default=utc_now, onupdate=utc_now)
 
@@ -352,6 +363,7 @@ class PredictionHistory(Base):
 
     id = Column(Integer, primary_key=True, autoincrement=True)
     project_id = Column(Integer, ForeignKey("projects.id"), nullable=False)
+    project_baseline_id = Column(Integer, ForeignKey("project_baselines.id", ondelete="SET NULL"), nullable=True, index=True)
     predicted_delay_days = Column(Float, nullable=False)
     risk_category = Column(String, nullable=False)
     confidence = Column(String, nullable=False)

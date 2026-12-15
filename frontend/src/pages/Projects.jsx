@@ -2,13 +2,13 @@ import { useState, useEffect, useMemo } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { projectsAPI } from '../services/api'
 import { useAuth } from '../context/useAuth'
+import { formatCurrencyAmount } from '../utils/formatters'
 import LoadingSpinner from '../components/LoadingSpinner'
 import ErrorMessage from '../components/ErrorMessage'
 import EmptyState from '../components/EmptyState'
 import Modal from '../components/Modal'
 import ConfirmDialog from '../components/ConfirmDialog'
 import ProjectForm from '../components/ProjectForm'
-import ProgressBar from '../components/ProgressBar'
 import StatusBadge from '../components/StatusBadge'
 import RiskBadge from '../components/RiskBadge'
 import { Plus, Search, Edit2, Trash2, FolderKanban } from 'lucide-react'
@@ -52,11 +52,17 @@ export default function Projects() {
 
   const filteredProjects = useMemo(() => {
     return projects.filter(p => {
-      const matchSearch = (p.name || '').toLowerCase().includes(search.toLowerCase()) ||
-        (p.location || '').toLowerCase().includes(search.toLowerCase()) ||
-        (p.project_manager || '').toLowerCase().includes(search.toLowerCase())
-      const matchStatus = statusFilter === 'All' || p.status === statusFilter
-      const matchRisk = riskFilter === 'All' || p.risk_level === riskFilter
+      const q = search.toLowerCase()
+      const matchSearch =
+        (p.name || '').toLowerCase().includes(q) ||
+        (p.project_code || '').toLowerCase().includes(q) ||
+        (p.location || '').toLowerCase().includes(q) ||
+        (p.project_manager || '').toLowerCase().includes(q)
+      const effectiveStatus = p.lifecycle_status || p.status
+      const matchStatus = statusFilter === 'All' || effectiveStatus === statusFilter || p.status === statusFilter
+      const matchRisk =
+        riskFilter === 'All' ||
+        (p.has_genuine_risk && p.risk_level === riskFilter)
       return matchSearch && matchStatus && matchRisk
     })
   }, [projects, search, statusFilter, riskFilter])
@@ -83,7 +89,7 @@ export default function Projects() {
       if (editingProject) {
         await projectsAPI.update(editingProject.id, data)
       } else {
-        await projectsAPI.create(data)
+        await projectsAPI.setup(data)
       }
       setIsFormOpen(false)
       fetchProjects()
@@ -130,10 +136,12 @@ export default function Projects() {
             className="select-field w-auto text-sm"
           >
             <option value="All">All Statuses</option>
+            <option value="Planning">Planning</option>
             <option value="Active">Active</option>
-            <option value="At Risk">At Risk</option>
-            <option value="Completed">Completed</option>
             <option value="On Hold">On Hold</option>
+            <option value="Completed">Completed</option>
+            <option value="Cancelled">Cancelled</option>
+            <option value="At Risk">At Risk (Legacy)</option>
           </select>
 
           <select
@@ -183,10 +191,11 @@ export default function Projects() {
           <table className="w-full text-left text-sm">
             <thead className="bg-dark-700/60 text-gray-400 border-b border-dark-600 text-xs uppercase tracking-wider">
               <tr>
-                <th className="py-3 px-4">Project</th>
+                <th className="py-3 px-4">Project / Code</th>
                 <th className="py-3 px-4">Location</th>
                 <th className="py-3 px-4">Manager</th>
-                <th className="py-3 px-4 min-w-[150px]">Progress (Act / Plan)</th>
+                <th className="py-3 px-4">Approved Budget</th>
+                <th className="py-3 px-4">Planned Dates</th>
                 <th className="py-3 px-4">Status</th>
                 <th className="py-3 px-4">Risk</th>
                 {isAdmin && <th className="py-3 px-4 text-right">Actions</th>}
@@ -200,26 +209,30 @@ export default function Projects() {
                   className="hover:bg-dark-700/40 cursor-pointer transition-colors"
                 >
                   <td className="py-3.5 px-4">
-                    <span className="font-semibold text-gray-200 hover:text-accent-blue transition-colors">
+                    <div className="font-semibold text-gray-200 hover:text-accent-blue transition-colors">
                       {p.name}
-                    </span>
+                    </div>
+                    {p.project_code && (
+                      <span className="text-[11px] font-mono text-gray-500">{p.project_code}</span>
+                    )}
                   </td>
                   <td className="py-3.5 px-4 text-gray-400">{p.location || '-'}</td>
-                  <td className="py-3.5 px-4 text-gray-400">{p.project_manager || '-'}</td>
-                  <td className="py-3.5 px-4">
-                    <div className="space-y-1">
-                      <div className="flex justify-between text-xs text-gray-400">
-                        <span>{p.actual_progress?.toFixed(0)}%</span>
-                        <span className="text-gray-500">plan: {p.planned_progress?.toFixed(0)}%</span>
-                      </div>
-                      <ProgressBar value={p.actual_progress} planned={p.planned_progress} />
-                    </div>
+                  <td className="py-3.5 px-4 text-gray-400">{p.project_manager || 'Unassigned'}</td>
+                  <td className="py-3.5 px-4 text-gray-200 font-medium whitespace-nowrap">
+                    {formatCurrencyAmount(p.approved_budget_amount ?? p.budget, p.currency_code)}
+                  </td>
+                  <td className="py-3.5 px-4 text-xs text-gray-400 whitespace-nowrap">
+                    {p.planned_start} → {p.planned_completion}
                   </td>
                   <td className="py-3.5 px-4">
-                    <StatusBadge status={p.status} />
+                    <StatusBadge status={p.lifecycle_status || p.status} />
                   </td>
                   <td className="py-3.5 px-4">
-                    <RiskBadge risk={p.risk_level} />
+                    {p.has_genuine_risk ? (
+                      <RiskBadge risk={p.risk_level} />
+                    ) : (
+                      <span className="text-xs text-gray-500 italic">Not Evaluated</span>
+                    )}
                   </td>
                   {isAdmin && (
                     <td className="py-3.5 px-4 text-right">
@@ -252,8 +265,8 @@ export default function Projects() {
       <Modal
         isOpen={isFormOpen}
         onClose={() => setIsFormOpen(false)}
-        title={editingProject ? 'Edit Project' : 'Create New Project'}
-        size="lg"
+        title={editingProject ? `Edit Project — ${editingProject.name}` : 'New Construction Project Setup'}
+        size="xl"
       >
         <ProjectForm
           initialData={editingProject}

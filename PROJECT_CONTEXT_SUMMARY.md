@@ -1,7 +1,7 @@
-# SiteSense — Project Context Summary (Redesign Baseline & Milestone 1.2 State)
+# SiteSense — Project Context Summary (Redesign Baseline & Milestone 1.3 State)
 
 **Product:** SiteSense — AI-Powered Construction Progress Monitoring, Budget Intelligence and Delay Forecasting Platform.  
-**Last Updated:** December 11, 2026 (Milestone 1.2 Complete — Authentication, Role-Based Access Control & Project Assignment).
+**Last Updated:** December 15, 2026 (Milestone 1.3 Complete — Admin Project Setup, Working Calendars, Baseline Versioning & Activity Schedule).
 
 ---
 
@@ -40,20 +40,26 @@ SiteSense has two primary roles:
 - **RBAC Enforcement (`backend/dependencies.py`, `backend/api/auth.py`, `backend/api/admin.py`, updated routers):** `get_current_user`, `require_admin`, and `verify_project_access` reload role/active/org status from DB on every request across `auth`, `admin`, `projects`, `dashboard`, `predictions`, `simulation`, `insights`, `shap_api`, and `ingestion`. Project Managers see only active assigned projects and cannot mutate Admin-only project fields or access Admin endpoints.
 - **Role-Aware Frontend Auth (`frontend/src/context/AuthContext.jsx`, `frontend/src/context/useAuth.js`, `frontend/src/components/ProtectedRoute.jsx`, `frontend/src/pages/Login.jsx`, `AdminUsers.jsx`, `AdminAssignments.jsx`, `PlaceholderPage.jsx`, updated `Sidebar.jsx`, `TopBar.jsx`, `Projects.jsx`, `App.jsx`, `api.js`):** Cookie-authenticated sessions with CSRF headers (zero token storage in `localStorage`/`sessionStorage`), protected routes, and role-filtered navigation.
 
-### Existing Application & Pre-M1.2 Remaining Items
-- **Active Backend & ML (`backend/`):** FastAPI across 9 routers (`auth`, `admin`, `dashboard`, `projects`, `ingestion`, `predictions`, `simulation`, `insights`, `shap_api`) and 8 ML modules (`backend/ml/`, loading `models/saved/*.pkl`).
-- **Active Frontend (`frontend/`):** React `19.2.4` + Vite `8.0.4` + Tailwind CSS `3.4.19` + Recharts `3.10.1`. `npm run build` passes cleanly (`dist/` rebuilt); all Milestone 1.2 files have 0 ESLint errors, while untouched pre-existing M0/MVP files (`EmptyState.jsx`, `ProjectForm.jsx`, `AIInsights.jsx`, `Dashboard.jsx`, `ExplainableAI.jsx`, `Predictions.jsx`, `ProjectDetail.jsx`, `Simulation.jsx`) retain 10 pre-existing lint errors and 2 warnings for their upcoming milestones (`ProjectForm.jsx` split in M1.3, analytics pages in M3–M6).
+### Admin Project Setup, Calendars & Schedule Management (Milestone 1.3 — Implemented & Tested)
+- **Schema & Migration (`alembic/versions/0004_admin_project_setup.py`, `backend/models_db.py`):** Adds `projects.description|site_address|reference_number` and org-scoped `uq_org_project_code`, `project_baselines.working_calendar_id|approval_status`, `activities.zone_label|sort_order|status`, `activity_dependencies.override_reason`, and `prediction_history.project_baseline_id`. Live `sitesense.db` upgraded cleanly to `0004_admin_project_setup (head)` with pre-M1.3 backup at `backups/sitesense_pre_m1_3_20261215.db`.
+- **Domain Services & Routers (`backend/services/project_setup_service.py`, `backend/api/calendars.py`, `backend/api/schedule.py`, updated `projects.py` & `predictions.py`):** Centralizes currency (`INR`, `USD`, ...), unit (`m3`, `m2`, `m`, `kg`, `tonnes`, `numbers`, `units`, `lots`), working calendar weekday/holiday calculations (`count_working_days`), Decimal budget allocation checks (`allocated <= approved`), atomic multi-step creation (`POST /api/projects/setup`), immutable baseline versioning, and Finish-to-Start dependency validation reusing `validate_and_create_dependency()`.
+- **4-Step Wizard & Schedule UI (`ProjectForm.jsx`, `Projects.jsx`, `ProjectDetail.jsx`, `ScheduleManagement.jsx`, `formatters.js`):** Separates Admin setup from daily observations and computed progress/risk values; exposes read-only assigned project schedules to Project Managers without Admin controls.
+
+### Existing Application & Pre-Existing Remaining Items
+- **Active Backend & ML (`backend/`):** FastAPI across 11 routers (`auth`, `admin`, `calendars`, `schedule`, `projects`, `dashboard`, `ingestion`, `predictions`, `simulation`, `insights`, `shap_api`) and 8 ML modules (`backend/ml/`, loading `models/saved/*.pkl`).
+- **Active Frontend (`frontend/`):** React `19.2.4` + Vite `8.0.4` + Tailwind CSS `3.4.19` + Recharts `3.10.1`. `npm run build` passes cleanly (`2551 modules`, `1.64s`); all M1.2 & M1.3 files have 0 ESLint errors/warnings (`npm run lint` reduced from 12 problems in M1.2 to 7 problems [6 errors, 1 warning] strictly in untouched pre-existing M0 files: `EmptyState.jsx`, `AIInsights.jsx`, `Dashboard.jsx`, `ExplainableAI.jsx`, `Predictions.jsx`, `Simulation.jsx`).
 - **Legacy Root Prototype (Untouched, Unused):** `app.py`, `main.py`, `models.py`, `data_processor.py`, `confidence_estimator.py`, `recommendation_engine.py`, `sitesense_pipeline.py`, root `construction_progress_dataset.csv`.
 - **Datasets (`data/`):** Audited in `docs/DATA_AUDIT_REPORT.md` — all 4 CSVs are synthetic/transformed and insufficient for real-world ML training.
 
-### Verified Automated Tests (Executed Dec 11, 2026)
-- `python -m pytest -v` (isolated `tmp_path` DBs; `sitesense.db` SHA-256 verified unchanged before/after) -> **`35 passed, 1 warning in 17.54s`** (`15` M1.2 auth/RBAC/assignment/migration/route-contract tests + `14` isolated backend API compatibility tests + `6` M1.1 DB/migration tests).
-- `cd frontend; npm run build` -> **Passed** (`vite build`, 2550 modules). `npm run lint` -> **0 errors in M1.2 files** (`12 problems (10 errors, 2 warnings)` in pre-existing untouched M0 components/pages).
+### Verified Automated Tests (Executed Dec 15, 2026)
+- `python -m pytest -v` (isolated `tmp_path` DBs; `sitesense.db` SHA-256 verified unchanged before/after) -> **`42 passed, 5 warnings in 47.40s`** (`7` M1.3 tests + `15` M1.2 tests + `14` isolated backend API compatibility tests + `6` M1.1 DB/migration tests).
+- `cd frontend; npm run build` -> **Passed** (`vite build`, `2551 modules`). `npm run lint` -> **0 errors in M1.3 files** (`7 problems (6 errors, 1 warning)` remaining in pre-existing untouched M0 components/pages).
 
 ---
 
 ## 4. Milestone Roadmap Status
-- **Milestone 0 (Done):** Audit, dataset inspection, gap analysis, and redesign docs (`docs/DATA_AUDIT_REPORT.md`, `docs/FEATURE_GAP_ANALYSIS.md`, `docs/TECHNICAL_DECISIONS.md`, `docs/MILESTONE_0_REPORT.md`).
-- **Milestone 1.1 (Done):** Database portability, `.env.example`, Alembic baseline + foundation migration, new ORM entities, dependency cycle guard, DB migration guide (`docs/DATABASE_MIGRATION_GUIDE.md`), and tests (`tests/test_database_migrations.py`).
-- **Milestone 1.2 (Done):** Password hashing + JWT HttpOnly cookies + CSRF protection, controlled initial Admin bootstrap, backend RBAC + cross-org & assignment isolation, Admin user/assignment management APIs & UI, role-aware navigation, isolated tests (`tests/test_auth_rbac_assignments.py`), and security docs (`docs/AUTHENTICATION_AND_RBAC.md`, `docs/MILESTONE_1_2_REPORT.md`).
-- **Next Authorized Step (Awaiting User Approval):** Milestone 1.3 — Admin Project Setup, Working Calendars, Project Baselines, Activities & Finish-to-Start Dependency APIs, and `ProjectForm.jsx` split per `docs/ADMIN_PROJECT_SETUP_SPEC.md`.
+- **Milestone 0 (Done):** Audit, dataset inspection, gap analysis, and redesign docs.
+- **Milestone 1.1 (Done):** Database portability, Alembic baseline + foundation migration, dependency cycle guard.
+- **Milestone 1.2 (Done):** Password hashing + HttpOnly cookies + CSRF protection, controlled Admin bootstrap, backend RBAC, Admin user & assignment endpoints, and role-aware navigation.
+- **Milestone 1.3 (Done):** Working calendars, 4-step Admin project setup wizard, immutable baseline schedule versioning, activity & FS dependency management, budget allocation validation, and updated project detail/listing views (`docs/MILESTONE_1_3_REPORT.md`, `docs/PROJECT_SETUP_USER_GUIDE.md`).
+- **Next Authorized Step (Awaiting User Approval):** Milestone 2 — Daily Site Reporting (activity progress quantities, workforce/equipment/material observations, interruptions, and categorized daily expenses).

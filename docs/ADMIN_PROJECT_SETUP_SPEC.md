@@ -63,3 +63,7 @@ The supplied screenshot is best treated as an existing **project create/edit for
 - Project Manager must be an active user and project assignment must be recorded.
 - Activity total quantity must be positive for quantity-based tracking.
 - A project can be saved as Planning without a complete activity schedule; it cannot produce meaningful activity-based forecasts until a baseline schedule is configured.
+
+## Implementation Status (Milestone 1.3)
+- Implemented via [ProjectForm.jsx](file:///d:/SiteSense_R/frontend/src/components/ProjectForm.jsx) (4-step Admin Setup Wizard + Admin Edit Basic Details mode), [Projects.jsx](file:///d:/SiteSense_R/frontend/src/pages/Projects.jsx), [ProjectDetail.jsx](file:///d:/SiteSense_R/frontend/src/pages/ProjectDetail.jsx), and [ScheduleManagement.jsx](file:///d:/SiteSense_R/frontend/src/pages/ScheduleManagement.jsx), backed transactionally by `POST /api/projects/setup`, `GET/POST/PUT/DELETE /api/calendars`, `GET/POST /api/projects/{id}/baselines`, `GET/POST/PUT/DELETE /api/projects/{id}/activities`, and `GET/POST/DELETE /api/projects/{id}/dependencies`.
+- Daily observation fields and calculated progress/risk outputs have been removed from Admin project setup forms and deferred to Milestones 2–5.

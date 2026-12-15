@@ -67,12 +67,31 @@ export const dashboardAPI = {
   getMonthlyPerformance: () => api.get('/dashboard/monthly-performance'),
 };
 
+export const calendarsAPI = {
+  getMetadata: () => api.get('/calendars/metadata'),
+  getAll: () => api.get('/calendars'),
+  create: (data) => api.post('/calendars', data),
+  update: (id, data) => api.put(`/calendars/${id}`, data),
+  delete: (id) => api.delete(`/calendars/${id}`),
+};
+
 export const projectsAPI = {
   getAll: (params) => api.get('/projects', { params }),
   getById: (id) => api.get(`/projects/${id}`),
   create: (data) => api.post('/projects', data),
+  setup: (data) => api.post('/projects/setup', data),
   update: (id, data) => api.put(`/projects/${id}`, data),
   delete: (id) => api.delete(`/projects/${id}`),
+  getSchedule: (id) => api.get(`/projects/${id}/schedule`),
+  getBaselines: (id) => api.get(`/projects/${id}/baselines`),
+  createBaseline: (id, data) => api.post(`/projects/${id}/baselines`, data),
+  getActivities: (id) => api.get(`/projects/${id}/activities`),
+  createActivity: (id, data) => api.post(`/projects/${id}/activities`, data),
+  updateActivity: (id, activityId, data) => api.put(`/projects/${id}/activities/${activityId}`, data),
+  deleteActivity: (id, activityId) => api.delete(`/projects/${id}/activities/${activityId}`),
+  getDependencies: (id) => api.get(`/projects/${id}/dependencies`),
+  createDependency: (id, data) => api.post(`/projects/${id}/dependencies`, data),
+  deleteDependency: (id, depId) => api.delete(`/projects/${id}/dependencies/${depId}`),
 };
 
 export const ingestionAPI = {

@@ -1,8 +1,8 @@
-# SiteSense Data Dictionary (Logical MVP & Milestone 1.2 Implemented Schema)
+# SiteSense Data Dictionary (Logical MVP & Milestone 1.3 Implemented Schema)
 
-IDs are `Integer` autoincrement keys across Milestone 1.1–1.2 migrations (`backend/models_db.py`, `alembic/versions/0002_milestone_1_1_foundation.py`, `alembic/versions/0003_identity_auth.py`); later tables (`daily_reports`, `expense_entries`, `prediction_runs`, etc.) remain logical design targets for Milestones 2–6. Monetary values use `Numeric(18, 2)` (`Decimal`) plus ISO 4217 currency code. Physical quantities store `Numeric(18, 4)` + `unit_code`.
+IDs are `Integer` autoincrement keys across Milestone 1.1–1.3 migrations (`backend/models_db.py`, `0002_milestone_1_1_foundation.py`, `0003_identity_auth.py`, `0004_admin_project_setup.py`); later tables (`daily_reports`, `expense_entries`, `prediction_runs`, etc.) remain logical design targets for Milestones 2–6. Monetary values use `Numeric(18, 2)` (`Decimal`) plus ISO 4217 currency code. Physical quantities store `Numeric(18, 4)` + `unit_code`.
 
-> **Implementation Status (Milestone 1.2):** Implemented and migrated in `backend/models_db.py` (`0003_identity_auth`): `organizations`, `users` (including `password_hash`), `project_assignments` (enforced by backend RBAC), `working_calendars`, `projects` (with backward-compatible legacy fields retained), `project_baselines`, `activities`, `activity_dependencies`, `activity_baseline_versions`, `audit_events`, plus preserved legacy tables (`prediction_history`, `simulation_history`, `uploaded_datasets`, `imported_records`). Pending Milestones 2–6: `daily_reports`, `activity_progress_entries`, `workforce_observations`, `equipment_observations`, `material_observations`, `issue_events`, `expense_entries`, `prediction_runs`, `simulation_runs`.
+> **Implementation Status (Milestone 1.3):** Implemented and migrated in `backend/models_db.py` (`0004_admin_project_setup`): `organizations`, `users`, `project_assignments`, `working_calendars`, `projects` (extended with `description`, `site_address`, `reference_number`, org-scoped unique `uq_org_project_code`), `project_baselines` (`working_calendar_id`, `approval_status`), `activities` (`zone_label`, `sort_order`, `status`), `activity_dependencies` (`override_reason`), `activity_baseline_versions`, `audit_events`, plus preserved legacy tables (`prediction_history` extended with `project_baseline_id`, `simulation_history`, `uploaded_datasets`, `imported_records`). Pending Milestones 2–6: `daily_reports`, `activity_progress_entries`, `workforce_observations`, `equipment_observations`, `material_observations`, `issue_events`, `expense_entries`, `prediction_runs`, `simulation_runs`.
 
 ## Core tables
 
@@ -18,18 +18,18 @@ Role is `ADMIN`, `PROJECT_MANAGER`, or `VIEWER`. Links `project_id` and `user_id
 ### working_calendars (Implemented M1.1)
 `id`, `organization_id` (FK), `name`, `timezone`, `workdays_per_week` (`1..7`), `work_hours_per_day` (`Numeric(5, 2)`), `weekend_days_json`, `holidays_json`, `is_default`, `created_at`, `updated_at`.
 
-### projects (Implemented M1.1 — Extended with Legacy Compatibility)
-- **M1.1 Domain Columns:** `id`, `organization_id` (FK), `working_calendar_id` (FK), `created_by` (FK `users.id`), `project_code` (unique nullable), `name`, `project_type`, `location`, `timezone`, `currency_code` (`INR`), `approved_budget_amount` (`Numeric(18, 2)`), `planned_start`, `planned_completion`, `lifecycle_status`, `created_at`, `updated_at`.
-- **Retained Legacy Columns (kept until old APIs/UI migrate):** `project_manager` (string), `actual_progress`, `planned_progress`, `total_workforce`, `available_workforce`, `equipment_availability`, `material_availability`, `weather_condition`, `budget` (`Float`, synced via SQLAlchemy event listener when `approved_budget_amount` is omitted), `status`, `risk_level`.
+### projects (Implemented M1.1; Extended M1.3 via `0004_admin_project_setup`)
+- **M1.1 & M1.3 Domain Columns:** `id`, `organization_id` (FK), `working_calendar_id` (FK), `created_by` (FK `users.id`), `project_code` (unique within organization via `uq_org_project_code`), `name`, `project_type`, `location`, `description`, `site_address`, `reference_number`, `timezone`, `currency_code` (`INR`), `approved_budget_amount` (`Numeric(18, 2)`), `planned_start`, `planned_completion`, `lifecycle_status`, `created_at`, `updated_at`.
+- **Retained Legacy Columns (kept until old APIs/UI migrate):** `project_manager` (string), `actual_progress`, `planned_progress`, `total_workforce`, `available_workforce`, `equipment_availability`, `material_availability`, `weather_condition`, `budget` (`Float`), `status`, `risk_level`.
 
-### project_baselines (Implemented M1.1)
-`id`, `project_id` (FK), `version` (unique per project), `effective_from`, `approved_at`, `approved_by` (FK `users.id`), `reason`, `planned_start_date`, `planned_completion_date`, `budget_amount` (`Numeric(18, 2)`), `currency_code`, `is_current`, `created_at`, `updated_at`.
+### project_baselines (Implemented M1.1; Extended M1.3 via `0004_admin_project_setup`)
+`id`, `project_id` (FK), `working_calendar_id` (FK `working_calendars.id`), `version` (unique per project), `effective_from`, `approved_at`, `approved_by` (FK `users.id`), `approval_status` (`APPROVED`), `reason`, `planned_start_date`, `planned_completion_date`, `budget_amount` (`Numeric(18, 2)`), `currency_code`, `is_current`, `created_at`, `updated_at`.
 
-### activities (Implemented M1.1)
-`id`, `project_id` (FK), `parent_activity_id` (self FK), `activity_code` (unique per project), `name`, `description`, `block_zone`, `floor_label`, `activity_type`, `tracking_method`, `planned_total_quantity` (`Numeric(18, 4)`), `unit_code`, `budget_amount` (`Numeric(18, 2)` nullable), `currency_code`, `baseline_start`, `baseline_finish`, `is_milestone`, `is_active`, `created_at`, `updated_at`.
+### activities (Implemented M1.1; Extended M1.3 via `0004_admin_project_setup`)
+`id`, `project_id` (FK), `parent_activity_id` (self FK), `activity_code` (unique per project), `name`, `description`, `block_zone`, `floor_label`, `zone_label`, `activity_type`, `tracking_method`, `planned_total_quantity` (`Numeric(18, 4)`), `unit_code` (`m3|m2|m|kg|tonnes|numbers|units|lots`), `budget_amount` (`Numeric(18, 2)` nullable), `currency_code`, `baseline_start`, `baseline_finish`, `sort_order`, `status`, `is_milestone`, `is_active`, `created_at`, `updated_at`.
 
-### activity_dependencies (Implemented M1.1)
-`id`, `project_id` (FK), `predecessor_activity_id` (FK), `successor_activity_id` (FK), `dependency_type` (CheckConstraint `'FS'` only initially), `lag_working_days`, `created_at`, `updated_at`. Circular dependencies and cross-project edges prevented by `backend/services/dependency_validation.py`.
+### activity_dependencies (Implemented M1.1; Extended M1.3 via `0004_admin_project_setup`)
+`id`, `project_id` (FK), `predecessor_activity_id` (FK), `successor_activity_id` (FK), `dependency_type` (CheckConstraint `'FS'` only initially), `lag_working_days`, `override_reason`, `created_at`, `updated_at`. Circular dependencies and cross-project edges prevented by `backend/services/dependency_validation.py`.
 
 ### activity_baseline_versions (Implemented M1.1)
 `id`, `activity_id` (FK), `project_baseline_id` (FK), `planned_total_quantity` (`Numeric(18, 4)`), `unit_code`, `baseline_start`, `baseline_finish`, `budget_amount` (`Numeric(18, 2)` nullable), `weight` (`Numeric(8, 4)`), `created_at`, `updated_at`.

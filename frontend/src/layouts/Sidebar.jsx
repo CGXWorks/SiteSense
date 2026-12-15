@@ -86,7 +86,7 @@ export default function Sidebar() {
       <div className="px-5 py-4 border-t border-dark-600">
         <p className="text-xs text-gray-500">AI Construction Analytics</p>
         <span className="inline-block mt-1 text-xs bg-dark-700 text-gray-500 border border-dark-500 px-2 py-0.5 rounded-full">
-          v1.2 RBAC
+          v1.3 Project Setup
         </span>
       </div>
     </aside>

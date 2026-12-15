@@ -1,6 +1,6 @@
-# SiteSense API Contracts (Implemented Milestone 1.2 & Target Roadmap)
+# SiteSense API Contracts (Implemented Milestone 1.3 & Target Roadmap)
 
-Routes under **Implemented Endpoints (Milestone 1.2)** reflect live FastAPI routers under `backend/api/`. Remaining sections represent logical roadmap targets for Milestones 1.3–7.
+Routes under **Implemented Endpoints (Milestone 1.2–1.3)** reflect live FastAPI routers under `backend/api/`. Remaining sections represent logical roadmap targets for Milestones 2–7.
 
 ## Implemented Authentication & Session Endpoints (Milestone 1.2 — `backend/api/auth.py`)
 - `POST /api/auth/login` — Public. Accepts `LoginRequest` (`email`, `password`). Verifies Argon2id hash via `pwdlib[argon2]`; rejects unknown emails, bad passwords, and inactive users with an identical generic `401`. Issues an HttpOnly JWT cookie (`sitesense_access_token`) plus a readable double-submit CSRF cookie (`sitesense_csrf_token`), and returns `AuthUserResponse`.
@@ -28,11 +28,18 @@ All project, analytics, prediction, simulation, insight, SHAP, and ingestion rou
 - `GET /api/dashboard/*` — Aggregated strictly over Admin's org projects or PM's assigned projects.
 - `POST /api/predictions/predict`, `GET /api/predictions/history`, `POST /api/simulation/simulate`, `GET /api/insights/{project_id}`, `GET /api/shap/{project_id}`, `GET /api/shap/global/importance` — Require authentication; project-scoped actions verify org & assignment (`POST /api/predictions/train` and `POST /api/ingestion/*` require Admin).
 
-## Target Schedule and activities (Milestone 1.3+)
-- `GET /api/projects/{project_id}/activities`
-- `POST /api/projects/{project_id}/activities` — Admin.
-- `GET /api/projects/{project_id}/schedule`
-- `POST /api/projects/{project_id}/baselines` — approved baseline revision, Admin.
+## Implemented Working Calendars, Project Setup, Baselines, Activities & Dependencies (Milestone 1.3 — `backend/api/calendars.py`, `backend/api/schedule.py`)
+- `GET /api/calendars/metadata` — Authenticated. Returns configured ISO currencies, supported physical quantity units (`m3`, `m2`, `m`, `kg`, `tonnes`, `numbers`, `units`, `lots`), project types, lifecycle statuses, and activity statuses.
+- `GET /api/calendars` — Authenticated. Lists organization working calendars (auto-provisions configurable Mon–Sat default if none exist).
+- `POST /api/calendars`, `PUT /api/calendars/{calendar_id}`, `DELETE /api/calendars/{calendar_id}` — Admin only within organization. Validates weekdays, timezone (`zoneinfo`), work hours (`0..24`), and duplicate holiday dates.
+- `POST /api/projects/setup` — Admin only (`201`). Atomically creates Project, initial `ProjectBaseline` (`v1`, `APPROVED`), `Activity` rows, Finish-to-Start `ActivityDependency` edges, `ActivityBaselineVersion` snapshots, optional active PM `ProjectAssignment`, and `AuditEvent` inside a single transaction.
+- `GET /api/projects/{project_id}/schedule` — Admin or actively assigned PM. Returns project details, working calendar, current baseline, baseline version history, activities (with working-day durations), dependencies, budget allocation summary (`approved_budget`, `allocated_budget`, `unallocated_budget`), schedule warnings, and active assignments.
+- `GET /api/projects/{project_id}/baselines` — Admin or actively assigned PM. Lists immutable baseline version history (`version DESC`).
+- `POST /api/projects/{project_id}/baselines` — Admin only (`201`). Marks prior baselines `is_current=False` without mutating them and creates an incremented approved version recording `reason` and `approved_by`.
+- `GET /api/projects/{project_id}/activities` — Admin or assigned PM. Lists project activities, FS dependencies, and budget allocation summary.
+- `POST /api/projects/{project_id}/activities`, `PUT /api/projects/{project_id}/activities/{activity_id}`, `DELETE /api/projects/{project_id}/activities/{activity_id}` — Admin only. Validates units, dates, positive quantities, and enforces `allocated_budget <= approved_budget`.
+- `GET /api/projects/{project_id}/dependencies` — Admin or assigned PM. Lists Finish-to-Start edges and any schedule date-contradiction warnings.
+- `POST /api/projects/{project_id}/dependencies`, `DELETE /api/projects/{project_id}/dependencies/{dependency_id}` — Admin only. Reuses `validate_and_create_dependency()` to reject self-loops, cross-project links, circular graphs, and duplicate edges (`409`), recording optional `override_reason`.
 
 ## Daily reporting
 - `GET /api/projects/{project_id}/daily-reports?from=&to=`

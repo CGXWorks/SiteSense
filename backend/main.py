@@ -12,11 +12,13 @@ from backend.ml.predictor import ProjectPredictor
 from backend.api import (
     admin,
     auth,
+    calendars,
     dashboard,
     ingestion,
     insights,
     predictions,
     projects,
+    schedule,
     shap_api,
     simulation,
 )
@@ -80,6 +82,8 @@ app.add_middleware(
 
 app.include_router(auth.router, prefix="/api")
 app.include_router(admin.router, prefix="/api")
+app.include_router(calendars.router, prefix="/api")
+app.include_router(schedule.router, prefix="/api")
 app.include_router(projects.router, prefix="/api")
 app.include_router(dashboard.router, prefix="/api")
 app.include_router(ingestion.router, prefix="/api/ingestion")

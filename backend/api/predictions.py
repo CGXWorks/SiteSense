@@ -10,7 +10,7 @@ from sqlalchemy.orm import Session
 from sqlalchemy import desc
 from backend.database import get_db
 from backend.dependencies import get_current_user, require_admin, verify_project_access
-from backend.models_db import Project, ProjectAssignment, PredictionHistory, User
+from backend.models_db import Project, ProjectAssignment, ProjectBaseline, PredictionHistory, User
 from backend.schemas import (
     PredictionRequest,
     PredictionResponse,
@@ -74,8 +74,14 @@ def predict(
     now = datetime.now(timezone.utc)
 
     if request.project_id:
+        current_baseline = (
+            db.query(ProjectBaseline.id)
+            .filter(ProjectBaseline.project_id == request.project_id, ProjectBaseline.is_current.is_(True))
+            .first()
+        )
         history_entry = PredictionHistory(
             project_id=request.project_id,
+            project_baseline_id=current_baseline[0] if current_baseline else None,
             predicted_delay_days=delay,
             risk_category=risk,
             confidence=confidence,

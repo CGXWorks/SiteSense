@@ -1,5 +1,5 @@
 """Pydantic v2 schemas for SiteSense API."""
-from datetime import datetime
+from datetime import date, datetime
 from typing import List, Optional, Literal
 from pydantic import BaseModel, Field, ConfigDict
 
@@ -97,7 +97,12 @@ class ProjectUpdate(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     name: Optional[str] = None
+    project_code: Optional[str] = None
+    project_type: Optional[str] = None
     location: Optional[str] = None
+    description: Optional[str] = None
+    site_address: Optional[str] = None
+    reference_number: Optional[str] = None
     project_manager: Optional[str] = None
     planned_start: Optional[str] = None
     planned_completion: Optional[str] = None
@@ -108,14 +113,25 @@ class ProjectUpdate(BaseModel):
     equipment_availability: Optional[float] = Field(default=None, ge=0, le=100)
     material_availability: Optional[float] = Field(default=None, ge=0, le=100)
     weather_condition: Optional[str] = None
-    budget: Optional[float] = Field(default=None, gt=0)
+    budget: Optional[float] = Field(default=None, ge=0)
+    approved_budget_amount: Optional[float] = Field(default=None, ge=0)
+    currency_code: Optional[str] = None
+    timezone: Optional[str] = None
+    working_calendar_id: Optional[int] = None
     status: Optional[str] = None
+    lifecycle_status: Optional[str] = None
     risk_level: Optional[str] = None
 
 
 class ProjectResponse(BaseModel):
     id: int
     organization_id: Optional[int] = None
+    working_calendar_id: Optional[int] = None
+    project_code: Optional[str] = None
+    project_type: Optional[str] = None
+    description: Optional[str] = None
+    site_address: Optional[str] = None
+    reference_number: Optional[str] = None
     name: str
     location: str
     project_manager: str
@@ -129,10 +145,14 @@ class ProjectResponse(BaseModel):
     material_availability: float
     weather_condition: str
     budget: float
+    approved_budget_amount: Optional[float] = None
     currency_code: str = "INR"
+    timezone: str = "Asia/Kolkata"
     status: str
     lifecycle_status: str = "Active"
     risk_level: str
+    has_genuine_risk: bool = False
+    assigned_pm_names: List[str] = []
     created_at: datetime
     updated_at: datetime
     model_config = ConfigDict(from_attributes=True)
@@ -276,3 +296,241 @@ class TrainingMetrics(BaseModel):
     rmse: float
     samples: int
     message: str
+
+
+# ---------------------------------------------------------------------------
+# Milestone 1.3: Working Calendars, Baselines, Activities & Setup Schemas
+# ---------------------------------------------------------------------------
+
+class WorkingCalendarCreate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    name: str = Field(min_length=1, max_length=150)
+    timezone: str = Field(default="Asia/Kolkata", min_length=1, max_length=64)
+    working_weekdays: Optional[List[int]] = None
+    weekend_days: Optional[List[int]] = None
+    work_hours_per_day: float = Field(default=8.0, gt=0, le=24)
+    holidays: List[str] = []
+    is_default: bool = False
+
+
+class WorkingCalendarUpdate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    name: Optional[str] = Field(default=None, min_length=1, max_length=150)
+    timezone: Optional[str] = Field(default=None, min_length=1, max_length=64)
+    working_weekdays: Optional[List[int]] = None
+    weekend_days: Optional[List[int]] = None
+    work_hours_per_day: Optional[float] = Field(default=None, gt=0, le=24)
+    holidays: Optional[List[str]] = None
+    is_default: Optional[bool] = None
+
+
+class WorkingCalendarResponse(BaseModel):
+    id: int
+    organization_id: Optional[int] = None
+    name: str
+    timezone: str
+    workdays_per_week: int
+    work_hours_per_day: float
+    working_weekdays: List[int]
+    weekend_days: List[int]
+    holidays: List[str]
+    is_default: bool
+    created_at: datetime
+    updated_at: datetime
+
+
+class ActivityCreate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    client_key: Optional[str] = None
+    parent_activity_id: Optional[int] = None
+    parent_activity_code: Optional[str] = None
+    activity_code: Optional[str] = Field(default=None, max_length=64)
+    name: str = Field(min_length=1, max_length=255)
+    description: Optional[str] = None
+    block_zone: Optional[str] = Field(default=None, max_length=100)
+    floor_label: Optional[str] = Field(default=None, max_length=100)
+    zone_label: Optional[str] = Field(default=None, max_length=100)
+    activity_type: str = Field(default="CONSTRUCTION", max_length=64)
+    planned_total_quantity: float = Field(ge=0)
+    unit_code: str = Field(min_length=1, max_length=32)
+    budget_amount: Optional[float] = Field(default=None, ge=0)
+    baseline_start: date
+    baseline_finish: date
+    sort_order: Optional[int] = Field(default=None, ge=0)
+    status: str = Field(default="Planned", max_length=32)
+    is_milestone: bool = False
+
+
+class ActivityUpdate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    parent_activity_id: Optional[int] = None
+    activity_code: Optional[str] = Field(default=None, max_length=64)
+    name: Optional[str] = Field(default=None, min_length=1, max_length=255)
+    description: Optional[str] = None
+    block_zone: Optional[str] = Field(default=None, max_length=100)
+    floor_label: Optional[str] = Field(default=None, max_length=100)
+    zone_label: Optional[str] = Field(default=None, max_length=100)
+    activity_type: Optional[str] = Field(default=None, max_length=64)
+    planned_total_quantity: Optional[float] = Field(default=None, ge=0)
+    unit_code: Optional[str] = Field(default=None, min_length=1, max_length=32)
+    budget_amount: Optional[float] = Field(default=None, ge=0)
+    baseline_start: Optional[date] = None
+    baseline_finish: Optional[date] = None
+    sort_order: Optional[int] = Field(default=None, ge=0)
+    status: Optional[str] = Field(default=None, max_length=32)
+    is_milestone: Optional[bool] = None
+
+
+class ActivityResponse(BaseModel):
+    id: int
+    project_id: int
+    parent_activity_id: Optional[int] = None
+    activity_code: str
+    name: str
+    description: Optional[str] = None
+    block_zone: Optional[str] = None
+    floor_label: Optional[str] = None
+    zone_label: Optional[str] = None
+    activity_type: str
+    tracking_method: str
+    planned_total_quantity: float
+    unit_code: str
+    budget_amount: Optional[float] = None
+    currency_code: Optional[str] = None
+    baseline_start: date
+    baseline_finish: date
+    planned_working_days: int
+    sort_order: int
+    status: str
+    is_milestone: bool
+    is_active: bool
+    created_at: datetime
+    updated_at: datetime
+
+
+class DependencySetupItem(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    predecessor_key: str
+    successor_key: str
+    dependency_type: Literal["FS"] = "FS"
+    lag_working_days: int = Field(default=0, ge=0)
+    override_reason: Optional[str] = None
+
+
+class ActivityDependencyCreate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    predecessor_activity_id: int = Field(gt=0)
+    successor_activity_id: int = Field(gt=0)
+    dependency_type: str = Field(default="FS", max_length=8)
+    lag_working_days: int = Field(default=0, ge=0)
+    override_reason: Optional[str] = None
+
+
+class ActivityDependencyResponse(BaseModel):
+    id: int
+    project_id: int
+    predecessor_activity_id: int
+    predecessor_code: str
+    predecessor_name: str
+    successor_activity_id: int
+    successor_code: str
+    successor_name: str
+    dependency_type: str
+    lag_working_days: int
+    override_reason: Optional[str] = None
+    date_warning: Optional[str] = None
+
+
+class ProjectBaselineRevisionCreate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    planned_start_date: date
+    planned_completion_date: date
+    budget_amount: float = Field(ge=0)
+    currency_code: str = Field(min_length=3, max_length=3)
+    working_calendar_id: Optional[int] = None
+    reason: str = Field(min_length=3, max_length=1000)
+
+
+class ProjectBaselineResponse(BaseModel):
+    id: int
+    project_id: int
+    working_calendar_id: Optional[int] = None
+    working_calendar_name: Optional[str] = None
+    version: int
+    effective_from: date
+    approved_at: Optional[datetime] = None
+    approved_by: Optional[int] = None
+    approved_by_name: Optional[str] = None
+    approval_status: str
+    reason: Optional[str] = None
+    planned_start_date: date
+    planned_completion_date: date
+    planned_working_days: int
+    budget_amount: float
+    currency_code: str
+    is_current: bool
+    created_at: datetime
+
+
+class ProjectSetupCreate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    name: str = Field(min_length=1, max_length=255)
+    project_code: str = Field(min_length=1, max_length=64)
+    project_type: str = Field(default="Commercial", max_length=64)
+    location: str = Field(min_length=1, max_length=255)
+    description: Optional[str] = None
+    site_address: Optional[str] = Field(default=None, max_length=255)
+    reference_number: Optional[str] = Field(default=None, max_length=100)
+    currency_code: str = Field(default="INR", min_length=3, max_length=3)
+    timezone: str = Field(default="Asia/Kolkata", min_length=1, max_length=64)
+    approved_budget_amount: float = Field(ge=0)
+    planned_start: date
+    planned_completion: date
+    working_calendar_id: Optional[int] = None
+    lifecycle_status: str = Field(default="Planning", max_length=32)
+    project_manager_user_id: Optional[int] = None
+    baseline_reason: Optional[str] = "Initial approved project baseline"
+    activities: List[ActivityCreate] = []
+    dependencies: List[DependencySetupItem] = []
+
+
+class BudgetAllocationSummary(BaseModel):
+    approved_budget: float
+    allocated_budget: float
+    unallocated_budget: float
+    exceeds_budget: bool
+
+
+class ActivityListResponse(BaseModel):
+    project_id: int
+    currency_code: str
+    budget_summary: BudgetAllocationSummary
+    activities: List[ActivityResponse]
+    dependencies: List[ActivityDependencyResponse]
+
+
+class ProjectSetupResult(BaseModel):
+    project: ProjectResponse
+    current_baseline: ProjectBaselineResponse
+    budget_summary: BudgetAllocationSummary
+    schedule_warnings: List[str] = []
+
+
+class ProjectScheduleOverviewResponse(BaseModel):
+    project: ProjectResponse
+    working_calendar: Optional[WorkingCalendarResponse] = None
+    current_baseline: Optional[ProjectBaselineResponse] = None
+    baselines: List[ProjectBaselineResponse] = []
+    activities: List[ActivityResponse] = []
+    dependencies: List[ActivityDependencyResponse] = []
+    budget_summary: BudgetAllocationSummary
+    schedule_warnings: List[str] = []
+    assigned_managers: List[ProjectAssignmentResponse] = []

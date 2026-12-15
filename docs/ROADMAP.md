@@ -16,15 +16,15 @@ Acceptance:
 - Unknown data provenance/target quality is explicitly identified.
 - No application source/schema is modified during this audit.
 
-## Milestone 1 — Identity, roles and project setup
-- Admin and Project Manager roles.
-- Project assignment and backend authorization.
-- Project create/edit form using `ADMIN_PROJECT_SETUP_SPEC.md`.
-- Currency, approved budget, date baseline and lifecycle status.
-- Activity/work-package baseline setup and dependencies.
-- PostgreSQL/Alembic migration strategy.
+## Milestone 1 — Identity, roles and project setup *(Completed — M1.1, M1.2, M1.3)*
+- Admin and Project Manager roles (`M1.2`).
+- Project assignment and backend authorization (`M1.2`).
+- Project create/edit form using `ADMIN_PROJECT_SETUP_SPEC.md` (`M1.3`).
+- Currency, approved budget, date baseline, working calendars, and lifecycle status (`M1.3`).
+- Activity/work-package baseline setup and Finish-to-Start dependencies (`M1.3`).
+- PostgreSQL/Alembic migration strategy (`M1.1` + additive `M1.2`/`M1.3` migrations; live PG test pending credentials).
 
-Acceptance: Admin can create multiple projects and assign managers; a manager can only access assigned projects; baseline schedule and budget are versioned.
+Acceptance: Admin can create multiple projects and assign managers; a manager can only access assigned projects; baseline schedule and budget are versioned. *(Met via M1.1–M1.3; ready for Milestone 2 approval.)*
 
 ## Milestone 2 — Daily reporting and expenses
 - Responsive daily report flow with multiple activity rows.

@@ -9,6 +9,7 @@ import Projects from './pages/Projects'
 import ProjectDetail from './pages/ProjectDetail'
 import AdminUsers from './pages/AdminUsers'
 import AdminAssignments from './pages/AdminAssignments'
+import ScheduleManagement from './pages/ScheduleManagement'
 import PlaceholderPage from './pages/PlaceholderPage'
 import DataIngestion from './pages/DataIngestion'
 import Predictions from './pages/Predictions'
@@ -65,11 +66,7 @@ function App() {
               path="schedule"
               element={
                 <ProtectedRoute allowedRoles={['ADMIN']}>
-                  <PlaceholderPage
-                    title="Schedule & Activity Baseline Management"
-                    milestone="Milestone 1.3 & Milestone 3"
-                    description="Activity setup, Finish-to-Start dependencies, baseline versioning, and Critical Path Method scheduling will be available here after Milestone 1.2."
-                  />
+                  <ScheduleManagement />
                 </ProtectedRoute>
               }
             />

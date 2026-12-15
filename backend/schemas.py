@@ -1,5 +1,6 @@
 """Pydantic v2 schemas for SiteSense API."""
-from datetime import date, datetime
+from datetime import date, datetime, time
+from decimal import Decimal
 from typing import List, Optional, Literal
 from pydantic import BaseModel, Field, ConfigDict
 
@@ -534,3 +535,244 @@ class ProjectScheduleOverviewResponse(BaseModel):
     budget_summary: BudgetAllocationSummary
     schedule_warnings: List[str] = []
     assigned_managers: List[ProjectAssignmentResponse] = []
+
+
+# ---------------------------------------------------------------------------
+# Milestone 2: Daily Construction Reporting & Expense Schemas
+# ---------------------------------------------------------------------------
+
+class DailyActivityProgressInput(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    activity_id: int = Field(gt=0)
+    completed_quantity_today: float = Field(ge=0)
+    unit_code: Optional[str] = Field(default=None, max_length=32)
+    work_hours: Optional[float] = Field(default=None, ge=0, le=24)
+    remarks: Optional[str] = None
+
+
+class DailyActivityProgressResponse(BaseModel):
+    id: int
+    activity_id: int
+    activity_code: str
+    activity_name: str
+    block_zone: Optional[str] = None
+    floor_label: Optional[str] = None
+    zone_label: Optional[str] = None
+    planned_total_quantity: float
+    completed_quantity_today: float
+    unit_code_snapshot: str
+    work_hours: Optional[float] = None
+    remarks: Optional[str] = None
+
+
+class WorkforceObservationInput(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    workers_present: int = Field(ge=0)
+    skilled_workers_present: Optional[int] = Field(default=None, ge=0)
+    unskilled_workers_present: Optional[int] = Field(default=None, ge=0)
+    actual_work_hours: Optional[float] = Field(default=None, ge=0)
+    overtime_hours: Optional[float] = Field(default=None, ge=0)
+    remarks: Optional[str] = None
+
+
+class WorkforceObservationResponse(BaseModel):
+    id: int
+    workers_present: int
+    skilled_workers_present: Optional[int] = None
+    unskilled_workers_present: Optional[int] = None
+    actual_work_hours: Optional[float] = None
+    overtime_hours: Optional[float] = None
+    remarks: Optional[str] = None
+
+
+class EquipmentObservationInput(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    equipment_type: str = Field(min_length=1, max_length=150)
+    required_count: Optional[int] = Field(default=None, ge=0)
+    available_count: int = Field(ge=0)
+    operating_hours: Optional[float] = Field(default=None, ge=0, le=24)
+    downtime_hours: Optional[float] = Field(default=None, ge=0, le=24)
+    breakdown_count: int = Field(default=0, ge=0)
+    remarks: Optional[str] = None
+
+
+class EquipmentObservationResponse(BaseModel):
+    id: int
+    equipment_type: str
+    required_count: Optional[int] = None
+    available_count: int
+    operating_hours: Optional[float] = None
+    downtime_hours: Optional[float] = None
+    breakdown_count: int
+    remarks: Optional[str] = None
+
+
+class MaterialObservationInput(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    material_name: str = Field(min_length=1, max_length=150)
+    quantity_received: float = Field(default=0, ge=0)
+    quantity_consumed: float = Field(default=0, ge=0)
+    closing_stock: Optional[float] = Field(default=None, ge=0)
+    unit_code: str = Field(min_length=1, max_length=32)
+    availability_status: str = Field(default="SUFFICIENT", max_length=32)
+    remarks: Optional[str] = None
+
+
+class MaterialObservationResponse(BaseModel):
+    id: int
+    material_name: str
+    quantity_received: float
+    quantity_consumed: float
+    closing_stock: Optional[float] = None
+    unit_code: str
+    availability_status: str
+    remarks: Optional[str] = None
+
+
+class DelayEventInput(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    activity_id: Optional[int] = Field(default=None, gt=0)
+    category: str = Field(min_length=1, max_length=64)
+    description: str = Field(min_length=1)
+    duration_hours: float = Field(gt=0, le=24)
+    start_time: Optional[time] = None
+    end_time: Optional[time] = None
+    resolved: bool = False
+
+
+class DelayEventResponse(BaseModel):
+    id: int
+    activity_id: Optional[int] = None
+    activity_code: Optional[str] = None
+    activity_name: Optional[str] = None
+    category: str
+    description: str
+    duration_hours: float
+    start_time: Optional[time] = None
+    end_time: Optional[time] = None
+    resolved: bool
+    created_at: datetime
+
+
+class ExpenseEntryInput(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    activity_id: Optional[int] = Field(default=None, gt=0)
+    expense_category: str = Field(min_length=1, max_length=64)
+    description: str = Field(min_length=1)
+    amount: Decimal = Field(gt=0)
+    currency_code: Optional[str] = Field(default=None, min_length=3, max_length=3)
+    vendor_name: Optional[str] = Field(default=None, max_length=200)
+    reference_number: Optional[str] = Field(default=None, max_length=100)
+    expense_date: Optional[date] = None
+
+
+class ExpenseEntryResponse(BaseModel):
+    id: int
+    activity_id: Optional[int] = None
+    activity_code: Optional[str] = None
+    activity_name: Optional[str] = None
+    expense_category: str
+    description: str
+    amount: float
+    amount_decimal: str
+    currency_code: str
+    vendor_name: Optional[str] = None
+    reference_number: Optional[str] = None
+    expense_date: date
+    created_at: datetime
+
+
+class DailyReportCreate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    project_id: int = Field(gt=0)
+    report_date: date
+    general_remarks: Optional[str] = None
+    no_work_performed: bool = False
+    no_work_reason: Optional[str] = None
+    weather_condition: Optional[str] = Field(default=None, max_length=64)
+    rainfall_mm: Optional[float] = Field(default=None, ge=0)
+    weather_stoppage_hours: Optional[float] = Field(default=None, ge=0, le=24)
+    submit_now: bool = False
+    activity_progress: List[DailyActivityProgressInput] = []
+    workforce_observation: Optional[WorkforceObservationInput] = None
+    equipment_observations: List[EquipmentObservationInput] = []
+    material_observations: List[MaterialObservationInput] = []
+    delay_events: List[DelayEventInput] = []
+    expense_entries: List[ExpenseEntryInput] = []
+
+
+class DailyReportUpdate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    expected_version: Optional[int] = Field(default=None, ge=1)
+    general_remarks: Optional[str] = None
+    no_work_performed: bool = False
+    no_work_reason: Optional[str] = None
+    weather_condition: Optional[str] = Field(default=None, max_length=64)
+    rainfall_mm: Optional[float] = Field(default=None, ge=0)
+    weather_stoppage_hours: Optional[float] = Field(default=None, ge=0, le=24)
+    activity_progress: List[DailyActivityProgressInput] = []
+    workforce_observation: Optional[WorkforceObservationInput] = None
+    equipment_observations: List[EquipmentObservationInput] = []
+    material_observations: List[MaterialObservationInput] = []
+    delay_events: List[DelayEventInput] = []
+    expense_entries: List[ExpenseEntryInput] = []
+
+
+class DailyReportSummaryResponse(BaseModel):
+    id: int
+    project_id: int
+    project_name: str
+    project_code: Optional[str] = None
+    currency_code: str
+    report_date: date
+    submitted_by_user_id: Optional[int] = None
+    submitted_by_name: Optional[str] = None
+    status: str
+    version: int
+    no_work_performed: bool
+    activity_count: int
+    interruption_count: int
+    expense_count: int
+    daily_expense_total: float
+    daily_expense_total_decimal: str
+    review_note: Optional[str] = None
+    submitted_at: Optional[datetime] = None
+    reviewed_at: Optional[datetime] = None
+    updated_at: datetime
+
+
+class DailyReportDetailResponse(DailyReportSummaryResponse):
+    general_remarks: Optional[str] = None
+    no_work_reason: Optional[str] = None
+    weather_condition: Optional[str] = None
+    rainfall_mm: Optional[float] = None
+    weather_stoppage_hours: Optional[float] = None
+    reviewed_by_user_id: Optional[int] = None
+    reviewed_by_name: Optional[str] = None
+    created_at: datetime
+    activity_progress: List[DailyActivityProgressResponse] = []
+    workforce_observation: Optional[WorkforceObservationResponse] = None
+    equipment_observations: List[EquipmentObservationResponse] = []
+    material_observations: List[MaterialObservationResponse] = []
+    delay_events: List[DelayEventResponse] = []
+    expense_entries: List[ExpenseEntryResponse] = []
+
+
+class DailyReportReviewRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    review_note: Optional[str] = Field(default=None, max_length=2000)
+
+
+class DailyReportReturnRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    review_note: str = Field(min_length=3, max_length=2000)

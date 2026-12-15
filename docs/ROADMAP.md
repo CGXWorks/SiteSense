@@ -26,14 +26,14 @@ Acceptance:
 
 Acceptance: Admin can create multiple projects and assign managers; a manager can only access assigned projects; baseline schedule and budget are versioned. *(Met via M1.1–M1.3; ready for Milestone 2 approval.)*
 
-## Milestone 2 — Daily reporting and expenses
-- Responsive daily report flow with multiple activity rows.
+## Milestone 2 — Daily reporting and expenses *(Completed)*
+- Responsive daily report flow with multiple activity rows (`/daily-reports`).
 - Workforce, equipment, materials and interruption inputs.
-- Categorized expenses with currency and optional activity allocation.
-- Draft/submit/review/correction history.
-- Server-side validation and duplicate protection.
+- Categorized expenses with project currency (`Decimal`) and optional activity allocation.
+- Draft/submit/review/return/resubmit history with optimistic concurrency and audit trail.
+- Server-side validation and duplicate protection (`0005_daily_reporting`).
 
-Acceptance: Assigned manager can submit a daily report and expenses without uploading a dataset; records link to project/activity and preserve history.
+Acceptance: Assigned manager can submit a daily report and expenses without uploading a dataset; records link to project/activity and preserve history. *(Met via Milestone 2; ready for Milestone 3 approval.)*
 
 ## Milestone 3 — Progress, cost and schedule engine
 - Planned/actual activity progress and weighted project progress.

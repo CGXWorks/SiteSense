@@ -1,6 +1,6 @@
-# SiteSense API Contracts (Implemented Milestone 1.3 & Target Roadmap)
+# SiteSense API Contracts (Implemented Milestone 2 & Target Roadmap)
 
-Routes under **Implemented Endpoints (Milestone 1.2–1.3)** reflect live FastAPI routers under `backend/api/`. Remaining sections represent logical roadmap targets for Milestones 2–7.
+Routes under **Implemented Endpoints (Milestone 1.2–2)** reflect live FastAPI routers under `backend/api/`. Remaining sections represent logical roadmap targets for Milestones 3–7.
 
 ## Implemented Authentication & Session Endpoints (Milestone 1.2 — `backend/api/auth.py`)
 - `POST /api/auth/login` — Public. Accepts `LoginRequest` (`email`, `password`). Verifies Argon2id hash via `pwdlib[argon2]`; rejects unknown emails, bad passwords, and inactive users with an identical generic `401`. Issues an HttpOnly JWT cookie (`sitesense_access_token`) plus a readable double-submit CSRF cookie (`sitesense_csrf_token`), and returns `AuthUserResponse`.
@@ -41,17 +41,16 @@ All project, analytics, prediction, simulation, insight, SHAP, and ingestion rou
 - `GET /api/projects/{project_id}/dependencies` — Admin or assigned PM. Lists Finish-to-Start edges and any schedule date-contradiction warnings.
 - `POST /api/projects/{project_id}/dependencies`, `DELETE /api/projects/{project_id}/dependencies/{dependency_id}` — Admin only. Reuses `validate_and_create_dependency()` to reject self-loops, cross-project links, circular graphs, and duplicate edges (`409`), recording optional `override_reason`.
 
-## Daily reporting
-- `GET /api/projects/{project_id}/daily-reports?from=&to=`
-- `POST /api/projects/{project_id}/daily-reports` — create draft/header and activity rows or use a staged draft flow.
-- `PATCH /api/daily-reports/{report_id}` — draft/correction workflow only.
-- `POST /api/daily-reports/{report_id}/submit`
-- `POST /api/daily-reports/{report_id}/approve` — Admin/reviewer if configured.
-- `POST /api/daily-reports/{report_id}/request-correction` — Admin/reviewer if configured.
-
-## Expenses
-- `POST /api/daily-reports/{report_id}/expenses`
-- `GET /api/projects/{project_id}/expenses?from=&to=&category=`
+## Implemented Daily Reporting & Expense Endpoints (Milestone 2 — `backend/api/daily_reports.py`)
+- `GET /api/daily-reports/metadata` — Authenticated. Returns statuses (`DRAFT`, `SUBMITTED`, `REVIEWED`, `RETURNED`), weather conditions, material availability statuses, units, delay event categories, and expense categories.
+- `GET /api/daily-reports` — Authenticated. Lists reports scoped to active assigned projects (PM) or organization (Admin), filterable by `project_id`, `status`, `from_date`, `to_date`.
+- `GET /api/daily-reports/{report_id}` — Enforces `verify_project_access()`; returns full nested progress, workforce, equipment, materials, delay events, expense entries, and backend-computed `daily_expense_total` / `daily_expense_total_decimal`.
+- `POST /api/daily-reports` — Active assigned PM only (`403` otherwise). Validates project timezone report date (`>= planned_start` and `<= project_local_today`), rejects duplicate `(project_id, report_date)` (`409`), enforces nested activity ownership, unit compatibility, workforce/equipment/material/interruption rules, and Decimal expenses in project currency.
+- `PUT /api/daily-reports/{report_id}` — Assigned PM only when `status` is `DRAFT` or `RETURNED` (`409` on `SUBMITTED`/`REVIEWED` or stale `expected_version`).
+- `POST /api/daily-reports/{report_id}/submit` — Assigned PM only. Validates either non-work reason or activity progress rows and transitions `DRAFT`/`RETURNED` -> `SUBMITTED`, recording `DAILY_REPORT_SUBMITTED` or `DAILY_REPORT_RESUBMITTED` in `audit_events`.
+- `GET /api/admin/daily-reports`, `GET /api/admin/daily-reports/{report_id}` — `require_admin`. Lists/inspects organization reports filtered by `project_id`, `submitted_by_user_id`, `report_date`, `from_date`, `to_date`, and `status`.
+- `POST /api/admin/daily-reports/{report_id}/review` — `require_admin`. Transitions `SUBMITTED` -> `REVIEWED` with optional `review_note` (never mutating PM observations).
+- `POST /api/admin/daily-reports/{report_id}/return` — `require_admin`. Transitions `SUBMITTED` -> `RETURNED` with mandatory `review_note` (`>= 3` chars).
 
 ## Analytics and forecasting
 - `GET /api/projects/{project_id}/analytics/progress`

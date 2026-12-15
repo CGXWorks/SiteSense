@@ -13,6 +13,7 @@ from backend.api import (
     admin,
     auth,
     calendars,
+    daily_reports,
     dashboard,
     ingestion,
     insights,
@@ -82,6 +83,8 @@ app.add_middleware(
 
 app.include_router(auth.router, prefix="/api")
 app.include_router(admin.router, prefix="/api")
+app.include_router(daily_reports.pm_router, prefix="/api")
+app.include_router(daily_reports.admin_router, prefix="/api")
 app.include_router(calendars.router, prefix="/api")
 app.include_router(schedule.router, prefix="/api")
 app.include_router(projects.router, prefix="/api")

@@ -18,6 +18,7 @@ from sqlalchemy import (
     Numeric,
     String,
     Text,
+    Time,
     UniqueConstraint,
     event,
     false as sa_false,
@@ -180,6 +181,7 @@ class Project(Base):
     assignments = relationship("ProjectAssignment", back_populates="project", cascade="all, delete-orphan")
     baselines = relationship("ProjectBaseline", back_populates="project", cascade="all, delete-orphan")
     activities = relationship("Activity", back_populates="project", cascade="all, delete-orphan")
+    daily_reports = relationship("DailyReport", back_populates="project", cascade="all, delete-orphan")
     predictions = relationship("PredictionHistory", back_populates="project", cascade="all, delete-orphan")
     simulations = relationship("SimulationHistory", back_populates="project", cascade="all, delete-orphan")
 
@@ -421,3 +423,210 @@ class ImportedRecord(Base):
     imported_at = Column(DateTime(timezone=True), default=utc_now)
 
     dataset = relationship("UploadedDataset", back_populates="records")
+
+
+# ---------------------------------------------------------------------------
+# Milestone 2: Daily Construction Reporting & Expense Capture
+# ---------------------------------------------------------------------------
+
+class DailyReport(Base):
+    __tablename__ = "daily_reports"
+    __table_args__ = (
+        UniqueConstraint("project_id", "report_date", name="uq_daily_report_project_date"),
+        CheckConstraint("status IN ('DRAFT', 'SUBMITTED', 'REVIEWED', 'RETURNED')", name="ck_daily_report_status"),
+        CheckConstraint("rainfall_mm IS NULL OR rainfall_mm >= 0", name="ck_daily_report_rainfall_nonneg"),
+        CheckConstraint(
+            "weather_stoppage_hours IS NULL OR (weather_stoppage_hours >= 0 AND weather_stoppage_hours <= 24)",
+            name="ck_daily_report_stoppage_range",
+        ),
+        CheckConstraint("version >= 1", name="ck_daily_report_version_pos"),
+        Index("ix_daily_reports_project_date", "project_id", "report_date"),
+        Index("ix_daily_reports_status", "status"),
+    )
+
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    project_id = Column(Integer, ForeignKey("projects.id", ondelete="CASCADE"), nullable=False, index=True)
+    report_date = Column(Date, nullable=False)
+    submitted_by_user_id = Column(Integer, ForeignKey("users.id", ondelete="SET NULL"), nullable=True, index=True)
+    status = Column(String(32), nullable=False, default="DRAFT", server_default="DRAFT")
+    version = Column(Integer, nullable=False, default=1, server_default="1")
+    general_remarks = Column(Text, nullable=True)
+    no_work_performed = Column(Boolean, nullable=False, default=False, server_default=sa_false())
+    no_work_reason = Column(Text, nullable=True)
+    weather_condition = Column(String(64), nullable=True)
+    rainfall_mm = Column(Numeric(8, 2), nullable=True)
+    weather_stoppage_hours = Column(Numeric(6, 2), nullable=True)
+    submitted_at = Column(DateTime(timezone=True), nullable=True)
+    reviewed_by_user_id = Column(Integer, ForeignKey("users.id", ondelete="SET NULL"), nullable=True)
+    reviewed_at = Column(DateTime(timezone=True), nullable=True)
+    review_note = Column(Text, nullable=True)
+    created_at = Column(DateTime(timezone=True), nullable=False, default=utc_now)
+    updated_at = Column(DateTime(timezone=True), nullable=False, default=utc_now, onupdate=utc_now)
+
+    project = relationship("Project", back_populates="daily_reports")
+    submitted_by = relationship("User", foreign_keys=[submitted_by_user_id])
+    reviewed_by = relationship("User", foreign_keys=[reviewed_by_user_id])
+    activity_progress = relationship(
+        "DailyActivityProgress", back_populates="daily_report", cascade="all, delete-orphan"
+    )
+    workforce_observation = relationship(
+        "WorkforceObservation", back_populates="daily_report", uselist=False, cascade="all, delete-orphan"
+    )
+    equipment_observations = relationship(
+        "EquipmentObservation", back_populates="daily_report", cascade="all, delete-orphan"
+    )
+    material_observations = relationship(
+        "MaterialObservation", back_populates="daily_report", cascade="all, delete-orphan"
+    )
+    delay_events = relationship("DelayEvent", back_populates="daily_report", cascade="all, delete-orphan")
+    expense_entries = relationship("ExpenseEntry", back_populates="daily_report", cascade="all, delete-orphan")
+
+
+class DailyActivityProgress(Base):
+    __tablename__ = "daily_activity_progress"
+    __table_args__ = (
+        UniqueConstraint("daily_report_id", "activity_id", name="uq_daily_activity_once_per_report"),
+        CheckConstraint("completed_quantity_today >= 0", name="ck_dap_qty_nonneg"),
+        CheckConstraint("work_hours IS NULL OR (work_hours >= 0 AND work_hours <= 24)", name="ck_dap_hours_range"),
+    )
+
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    daily_report_id = Column(Integer, ForeignKey("daily_reports.id", ondelete="CASCADE"), nullable=False, index=True)
+    activity_id = Column(Integer, ForeignKey("activities.id", ondelete="CASCADE"), nullable=False, index=True)
+    completed_quantity_today = Column(Numeric(18, 4), nullable=False)
+    unit_code_snapshot = Column(String(32), nullable=False)
+    work_hours = Column(Numeric(6, 2), nullable=True)
+    remarks = Column(Text, nullable=True)
+    created_at = Column(DateTime(timezone=True), nullable=False, default=utc_now)
+    updated_at = Column(DateTime(timezone=True), nullable=False, default=utc_now, onupdate=utc_now)
+
+    daily_report = relationship("DailyReport", back_populates="activity_progress")
+    activity = relationship("Activity")
+
+
+class WorkforceObservation(Base):
+    __tablename__ = "workforce_observations"
+    __table_args__ = (
+        CheckConstraint("workers_present >= 0", name="ck_wo_workers_nonneg"),
+        CheckConstraint(
+            "skilled_workers_present IS NULL OR skilled_workers_present >= 0", name="ck_wo_skilled_nonneg"
+        ),
+        CheckConstraint(
+            "unskilled_workers_present IS NULL OR unskilled_workers_present >= 0", name="ck_wo_unskilled_nonneg"
+        ),
+        CheckConstraint("actual_work_hours IS NULL OR actual_work_hours >= 0", name="ck_wo_hours_nonneg"),
+        CheckConstraint("overtime_hours IS NULL OR overtime_hours >= 0", name="ck_wo_overtime_nonneg"),
+    )
+
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    daily_report_id = Column(
+        Integer, ForeignKey("daily_reports.id", ondelete="CASCADE"), nullable=False, unique=True, index=True
+    )
+    workers_present = Column(Integer, nullable=False, default=0)
+    skilled_workers_present = Column(Integer, nullable=True)
+    unskilled_workers_present = Column(Integer, nullable=True)
+    actual_work_hours = Column(Numeric(8, 2), nullable=True)
+    overtime_hours = Column(Numeric(8, 2), nullable=True)
+    remarks = Column(Text, nullable=True)
+
+    daily_report = relationship("DailyReport", back_populates="workforce_observation")
+
+
+class EquipmentObservation(Base):
+    __tablename__ = "equipment_observations"
+    __table_args__ = (
+        CheckConstraint("required_count IS NULL OR required_count >= 0", name="ck_eo_req_nonneg"),
+        CheckConstraint("available_count >= 0", name="ck_eo_avail_nonneg"),
+        CheckConstraint("operating_hours IS NULL OR (operating_hours >= 0 AND operating_hours <= 24)", name="ck_eo_op_hrs"),
+        CheckConstraint("downtime_hours IS NULL OR (downtime_hours >= 0 AND downtime_hours <= 24)", name="ck_eo_dt_hrs"),
+        CheckConstraint("breakdown_count >= 0", name="ck_eo_breakdown_nonneg"),
+    )
+
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    daily_report_id = Column(Integer, ForeignKey("daily_reports.id", ondelete="CASCADE"), nullable=False, index=True)
+    equipment_type = Column(String(150), nullable=False)
+    required_count = Column(Integer, nullable=True)
+    available_count = Column(Integer, nullable=False, default=0)
+    operating_hours = Column(Numeric(8, 2), nullable=True)
+    downtime_hours = Column(Numeric(8, 2), nullable=True)
+    breakdown_count = Column(Integer, nullable=False, default=0)
+    remarks = Column(Text, nullable=True)
+
+    daily_report = relationship("DailyReport", back_populates="equipment_observations")
+
+
+class MaterialObservation(Base):
+    __tablename__ = "material_observations"
+    __table_args__ = (
+        CheckConstraint("quantity_received >= 0", name="ck_mo_rec_nonneg"),
+        CheckConstraint("quantity_consumed >= 0", name="ck_mo_cons_nonneg"),
+        CheckConstraint("closing_stock IS NULL OR closing_stock >= 0", name="ck_mo_stock_nonneg"),
+        CheckConstraint(
+            "availability_status IN ('SUFFICIENT', 'LOW', 'SHORTAGE')",
+            name="ck_mo_avail_status",
+        ),
+    )
+
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    daily_report_id = Column(Integer, ForeignKey("daily_reports.id", ondelete="CASCADE"), nullable=False, index=True)
+    material_name = Column(String(150), nullable=False)
+    quantity_received = Column(Numeric(18, 4), nullable=False, default=Decimal("0"))
+    quantity_consumed = Column(Numeric(18, 4), nullable=False, default=Decimal("0"))
+    closing_stock = Column(Numeric(18, 4), nullable=True)
+    unit_code = Column(String(32), nullable=False)
+    availability_status = Column(String(32), nullable=False, default="SUFFICIENT", server_default="SUFFICIENT")
+    remarks = Column(Text, nullable=True)
+
+    daily_report = relationship("DailyReport", back_populates="material_observations")
+
+
+class DelayEvent(Base):
+    __tablename__ = "delay_events"
+    __table_args__ = (
+        CheckConstraint(
+            "category IN ('WORKFORCE_SHORTAGE', 'EQUIPMENT_BREAKDOWN', 'MATERIAL_SHORTAGE', "
+            "'WEATHER', 'DESIGN_CHANGE', 'APPROVAL_DELAY', 'SITE_ACCESS', 'REWORK', 'OTHER')",
+            name="ck_delay_event_category",
+        ),
+        CheckConstraint("duration_hours > 0 AND duration_hours <= 24", name="ck_delay_event_duration_pos"),
+    )
+
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    daily_report_id = Column(Integer, ForeignKey("daily_reports.id", ondelete="CASCADE"), nullable=False, index=True)
+    activity_id = Column(Integer, ForeignKey("activities.id", ondelete="SET NULL"), nullable=True, index=True)
+    category = Column(String(64), nullable=False)
+    description = Column(Text, nullable=False)
+    duration_hours = Column(Numeric(6, 2), nullable=False)
+    start_time = Column(Time, nullable=True)
+    end_time = Column(Time, nullable=True)
+    resolved = Column(Boolean, nullable=False, default=False, server_default=sa_false())
+    created_at = Column(DateTime(timezone=True), nullable=False, default=utc_now)
+
+    daily_report = relationship("DailyReport", back_populates="delay_events")
+    activity = relationship("Activity")
+
+
+class ExpenseEntry(Base):
+    __tablename__ = "expense_entries"
+    __table_args__ = (
+        CheckConstraint(
+            "expense_category IN ('LABOUR', 'MATERIALS', 'EQUIPMENT', 'SUBCONTRACTOR', 'TRANSPORTATION', 'OTHER')",
+            name="ck_expense_category",
+        ),
+        CheckConstraint("amount > 0", name="ck_expense_amount_pos"),
+    )
+
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    daily_report_id = Column(Integer, ForeignKey("daily_reports.id", ondelete="CASCADE"), nullable=False, index=True)
+    activity_id = Column(Integer, ForeignKey("activities.id", ondelete="SET NULL"), nullable=True, index=True)
+    expense_category = Column(String(64), nullable=False)
+    description = Column(Text, nullable=False)
+    amount = Column(Numeric(18, 2), nullable=False)
+    currency_code = Column(String(3), nullable=False)
+    vendor_name = Column(String(200), nullable=True)
+    reference_number = Column(String(100), nullable=True)
+    expense_date = Column(Date, nullable=False)
+    created_at = Column(DateTime(timezone=True), nullable=False, default=utc_now)
+
+    daily_report = relationship("DailyReport", back_populates="expense_entries")
+    activity = relationship("Activity")

@@ -6,8 +6,8 @@ import {
   Users,
   FolderKey,
   CalendarClock,
-  Wallet,
   ClipboardCheck,
+  History,
   Brain,
   Sparkles,
   Building2,
@@ -18,13 +18,14 @@ const ADMIN_NAV_ITEMS = [
   { label: 'Projects', path: '/projects', icon: FolderKanban },
   { label: 'User Management', path: '/admin/users', icon: Users },
   { label: 'Project Assignments', path: '/admin/assignments', icon: FolderKey },
+  { label: 'Daily Reports', path: '/admin/daily-reports', icon: ClipboardCheck },
   { label: 'Schedule Management', path: '/schedule', icon: CalendarClock },
-  { label: 'Budget Overview', path: '/budget', icon: Wallet },
 ]
 
 const PM_NAV_ITEMS = [
   { label: 'My Projects', path: '/projects', icon: FolderKanban },
-  { label: 'Daily Reporting', path: '/daily-reporting', icon: ClipboardCheck },
+  { label: 'Daily Reporting', path: '/daily-reports', icon: ClipboardCheck },
+  { label: 'Report History', path: '/daily-reports/history', icon: History },
   { label: 'Predictions', path: '/predictions', icon: Brain },
   { label: 'Insights', path: '/insights', icon: Sparkles },
 ]
@@ -60,8 +61,8 @@ export default function Sidebar() {
         {navItems.map((item) => {
           const NavIcon = item.icon
           const isActive =
-            item.path === '/'
-              ? location.pathname === '/'
+            item.path === '/' || item.path === '/daily-reports'
+              ? location.pathname === item.path
               : location.pathname.startsWith(item.path)
 
           return (
@@ -86,7 +87,7 @@ export default function Sidebar() {
       <div className="px-5 py-4 border-t border-dark-600">
         <p className="text-xs text-gray-500">AI Construction Analytics</p>
         <span className="inline-block mt-1 text-xs bg-dark-700 text-gray-500 border border-dark-500 px-2 py-0.5 rounded-full">
-          v1.3 Project Setup
+          v2.0 Daily Reports
         </span>
       </div>
     </aside>

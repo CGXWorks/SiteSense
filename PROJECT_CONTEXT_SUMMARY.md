@@ -1,7 +1,7 @@
-# SiteSense — Project Context Summary (Redesign Baseline & Milestone 1.3 State)
+# SiteSense — Project Context Summary (Redesign Baseline & Milestone 2 State)
 
 **Product:** SiteSense — AI-Powered Construction Progress Monitoring, Budget Intelligence and Delay Forecasting Platform.  
-**Last Updated:** December 15, 2026 (Milestone 1.3 Complete — Admin Project Setup, Working Calendars, Baseline Versioning & Activity Schedule).
+**Last Updated:** December 15, 2026 (Milestone 2 Complete — Daily Construction Progress Reporting and Expense Capture).
 
 ---
 
@@ -45,21 +45,25 @@ SiteSense has two primary roles:
 - **Domain Services & Routers (`backend/services/project_setup_service.py`, `backend/api/calendars.py`, `backend/api/schedule.py`, updated `projects.py` & `predictions.py`):** Centralizes currency (`INR`, `USD`, ...), unit (`m3`, `m2`, `m`, `kg`, `tonnes`, `numbers`, `units`, `lots`), working calendar weekday/holiday calculations (`count_working_days`), Decimal budget allocation checks (`allocated <= approved`), atomic multi-step creation (`POST /api/projects/setup`), immutable baseline versioning, and Finish-to-Start dependency validation reusing `validate_and_create_dependency()`.
 - **4-Step Wizard & Schedule UI (`ProjectForm.jsx`, `Projects.jsx`, `ProjectDetail.jsx`, `ScheduleManagement.jsx`, `formatters.js`):** Separates Admin setup from daily observations and computed progress/risk values; exposes read-only assigned project schedules to Project Managers without Admin controls.
 
+### Daily Construction Progress Reporting & Expense Capture (Milestone 2 — Implemented & Tested)
+- **Schema & Migration (`alembic/versions/0005_daily_reporting.py`, `backend/models_db.py`):** Adds `daily_reports` (`DRAFT|SUBMITTED|REVIEWED|RETURNED`, optimistic concurrency `version`, unique `(project_id, report_date)`), `daily_activity_progress` (`Numeric(18,4)` + `unit_code_snapshot`), `workforce_observations`, `equipment_observations`, `material_observations`, `delay_events`, and `expense_entries` (`Numeric(18,2)` + project `currency_code`). Live `sitesense.db` upgraded cleanly to `0005_daily_reporting (head)` with pre-M2 backup at `backups/sitesense_pre_m2_20261215.db`.
+- **Domain Service & Routers (`backend/services/daily_report_service.py`, `backend/api/daily_reports.py`, `backend/schemas.py`):** Enforces project-timezone future-date checks (`ZoneInfo`), start-date checks, active PM assignment checks, state locks (`DRAFT`/`RETURNED` editable; `SUBMITTED`/`REVIEWED` locked), `Decimal` backend daily expense totals, Admin review/return workflows, and full audit trails in `audit_events`.
+- **PM & Admin UI (`DailyReporting.jsx`, `DailyReportHistory.jsx`, `AdminDailyReports.jsx`, updated `Sidebar.jsx`, `MainLayout.jsx`, `App.jsx`, `api.js`):** Section-guided daily submission without dataset uploads, history table, and organization-wide Admin inspection/review/return console.
+
 ### Existing Application & Pre-Existing Remaining Items
-- **Active Backend & ML (`backend/`):** FastAPI across 11 routers (`auth`, `admin`, `calendars`, `schedule`, `projects`, `dashboard`, `ingestion`, `predictions`, `simulation`, `insights`, `shap_api`) and 8 ML modules (`backend/ml/`, loading `models/saved/*.pkl`).
-- **Active Frontend (`frontend/`):** React `19.2.4` + Vite `8.0.4` + Tailwind CSS `3.4.19` + Recharts `3.10.1`. `npm run build` passes cleanly (`2551 modules`, `1.64s`); all M1.2 & M1.3 files have 0 ESLint errors/warnings (`npm run lint` reduced from 12 problems in M1.2 to 7 problems [6 errors, 1 warning] strictly in untouched pre-existing M0 files: `EmptyState.jsx`, `AIInsights.jsx`, `Dashboard.jsx`, `ExplainableAI.jsx`, `Predictions.jsx`, `Simulation.jsx`).
+- **Active Backend & ML (`backend/`):** FastAPI across 13 mounted routers (`auth`, `admin`, `daily_reports` [PM + Admin], `calendars`, `schedule`, `projects`, `dashboard`, `ingestion`, `predictions`, `simulation`, `insights`, `shap_api`) and 8 ML modules (`backend/ml/`, loading `models/saved/*.pkl`).
+- **Active Frontend (`frontend/`):** React `19.2.4` + Vite `8.0.4` + Tailwind CSS `3.4.19` + Recharts `3.10.1`. `npm run build` passes cleanly (`2554 modules`, `51.91s`); all M1.2, M1.3, and M2 files have 0 ESLint errors/warnings (`7 problems [6 errors, 1 warning]` remain strictly in untouched pre-existing M0 files: `EmptyState.jsx`, `AIInsights.jsx`, `Dashboard.jsx`, `ExplainableAI.jsx`, `Predictions.jsx`, `Simulation.jsx`).
 - **Legacy Root Prototype (Untouched, Unused):** `app.py`, `main.py`, `models.py`, `data_processor.py`, `confidence_estimator.py`, `recommendation_engine.py`, `sitesense_pipeline.py`, root `construction_progress_dataset.csv`.
 - **Datasets (`data/`):** Audited in `docs/DATA_AUDIT_REPORT.md` — all 4 CSVs are synthetic/transformed and insufficient for real-world ML training.
 
 ### Verified Automated Tests (Executed Dec 15, 2026)
-- `python -m pytest -v` (isolated `tmp_path` DBs; `sitesense.db` SHA-256 verified unchanged before/after) -> **`42 passed, 5 warnings in 47.40s`** (`7` M1.3 tests + `15` M1.2 tests + `14` isolated backend API compatibility tests + `6` M1.1 DB/migration tests).
-- `cd frontend; npm run build` -> **Passed** (`vite build`, `2551 modules`). `npm run lint` -> **0 errors in M1.3 files** (`7 problems (6 errors, 1 warning)` remaining in pre-existing untouched M0 components/pages).
+- `python -m pytest -v` (isolated `tmp_path` DBs; `sitesense.db` SHA-256 verified unchanged before/after) -> **`46 passed, 5 warnings in 91.73s`** (`4` M2 suites + `7` M1.3 suites + `15` M1.2 tests + `14` isolated backend API tests + `6` M1.1 DB/migration tests).
+- `cd frontend; npm run build` -> **Passed** (`vite build`, `2554 modules`, `51.91s`). `npm run lint` -> **0 errors in M2 files** (`7 problems (6 errors, 1 warning)` remaining in pre-existing untouched M0 components/pages).
 
 ---
 
 ## 4. Milestone Roadmap Status
 - **Milestone 0 (Done):** Audit, dataset inspection, gap analysis, and redesign docs.
-- **Milestone 1.1 (Done):** Database portability, Alembic baseline + foundation migration, dependency cycle guard.
-- **Milestone 1.2 (Done):** Password hashing + HttpOnly cookies + CSRF protection, controlled Admin bootstrap, backend RBAC, Admin user & assignment endpoints, and role-aware navigation.
-- **Milestone 1.3 (Done):** Working calendars, 4-step Admin project setup wizard, immutable baseline schedule versioning, activity & FS dependency management, budget allocation validation, and updated project detail/listing views (`docs/MILESTONE_1_3_REPORT.md`, `docs/PROJECT_SETUP_USER_GUIDE.md`).
-- **Next Authorized Step (Awaiting User Approval):** Milestone 2 — Daily Site Reporting (activity progress quantities, workforce/equipment/material observations, interruptions, and categorized daily expenses).
+- **Milestone 1.1–1.3 (Done):** Database portability, Alembic foundations (`0001..0004`), JWT/Argon2id/CSRF RBAC, working calendars, 4-step Admin setup wizard, versioned baselines, activities & dependencies.
+- **Milestone 2 (Done):** Daily reporting tables (`0005_daily_reporting`), resource/interruption/Decimal expense validation, draft/submit/review/return workflow, PM & Admin UIs (`docs/MILESTONE_2_REPORT.md`, `docs/DAILY_REPORT_USER_GUIDE.md`).
+- **Next Authorized Step (Awaiting User Approval):** Milestone 3 — Server-Side Progress, Productivity, Cost Rollups & CPM Schedule Engine.

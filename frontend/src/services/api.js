@@ -124,4 +124,17 @@ export const shapAPI = {
   getGlobalImportance: () => api.get('/shap/global/importance'),
 };
 
+export const dailyReportsAPI = {
+  getMetadata: () => api.get('/daily-reports/metadata'),
+  list: (params) => api.get('/daily-reports', { params }),
+  getById: (id) => api.get(`/daily-reports/${id}`),
+  create: (data) => api.post('/daily-reports', data),
+  update: (id, data) => api.put(`/daily-reports/${id}`, data),
+  submit: (id) => api.post(`/daily-reports/${id}/submit`),
+  adminList: (params) => api.get('/admin/daily-reports', { params }),
+  adminGetById: (id) => api.get(`/admin/daily-reports/${id}`),
+  adminReview: (id, data) => api.post(`/admin/daily-reports/${id}/review`, data),
+  adminReturn: (id, data) => api.post(`/admin/daily-reports/${id}/return`, data),
+};
+
 export default api;

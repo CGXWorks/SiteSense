@@ -73,3 +73,7 @@ B. Site conditions and resources (mostly optional/conditional)
 C. Expenses and notes
 
 Use project defaults and activity units. Do not show model jargon, SHAP fields, planned progress calculations or CPM fields as inputs to the Manager. Show a concise submission summary before submit.
+
+## 11. Implementation Status (Milestone 2)
+- Implemented Alembic `0005_daily_reporting` tables (`daily_reports`, `daily_activity_progress`, `workforce_observations`, `equipment_observations`, `material_observations`, `delay_events`, `expense_entries`), domain validations (`backend/services/daily_report_service.py`), PM/Admin APIs (`backend/api/daily_reports.py`), and guided UI pages ([DailyReporting.jsx](file:///d:/SiteSense_R/frontend/src/pages/DailyReporting.jsx), [DailyReportHistory.jsx](file:///d:/SiteSense_R/frontend/src/pages/DailyReportHistory.jsx), [AdminDailyReports.jsx](file:///d:/SiteSense_R/frontend/src/pages/AdminDailyReports.jsx)).
+- Cumulative progress percentages, earned value, and CPM delay forecasts remain excluded in Milestone 2 and are scheduled for Milestone 3.

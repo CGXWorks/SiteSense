@@ -9,6 +9,9 @@ import Projects from './pages/Projects'
 import ProjectDetail from './pages/ProjectDetail'
 import AdminUsers from './pages/AdminUsers'
 import AdminAssignments from './pages/AdminAssignments'
+import AdminDailyReports from './pages/AdminDailyReports'
+import DailyReporting from './pages/DailyReporting'
+import DailyReportHistory from './pages/DailyReportHistory'
 import ScheduleManagement from './pages/ScheduleManagement'
 import PlaceholderPage from './pages/PlaceholderPage'
 import DataIngestion from './pages/DataIngestion'
@@ -63,6 +66,14 @@ function App() {
               }
             />
             <Route
+              path="admin/daily-reports"
+              element={
+                <ProtectedRoute allowedRoles={['ADMIN']}>
+                  <AdminDailyReports />
+                </ProtectedRoute>
+              }
+            />
+            <Route
               path="schedule"
               element={
                 <ProtectedRoute allowedRoles={['ADMIN']}>
@@ -91,19 +102,24 @@ function App() {
               }
             />
 
-            {/* Project Manager placeholder & project analytics routes */}
+            {/* Project Manager Daily Reporting & History routes */}
             <Route
-              path="daily-reporting"
+              path="daily-reports"
               element={
                 <ProtectedRoute allowedRoles={['PROJECT_MANAGER']}>
-                  <PlaceholderPage
-                    title="Daily Site Reporting"
-                    milestone="Milestone 2"
-                    description="Guided daily activity progress, workforce/equipment/material observations, interruptions, and categorized expense entries will be implemented in Milestone 2."
-                  />
+                  <DailyReporting />
                 </ProtectedRoute>
               }
             />
+            <Route
+              path="daily-reports/history"
+              element={
+                <ProtectedRoute allowedRoles={['PROJECT_MANAGER']}>
+                  <DailyReportHistory />
+                </ProtectedRoute>
+              }
+            />
+            <Route path="daily-reporting" element={<Navigate to="/daily-reports" replace />} />
             <Route path="predictions" element={<Predictions />} />
             <Route path="explainable-ai" element={<ExplainableAI />} />
             <Route path="simulation" element={<Simulation />} />

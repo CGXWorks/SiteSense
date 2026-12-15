@@ -619,7 +619,9 @@ def test_frontend_protected_route_and_security_contract():
     assert "PM_NAV_ITEMS" in sidebar_jsx
     assert "'/admin/users'" in sidebar_jsx
     assert "'/admin/assignments'" in sidebar_jsx
-    assert "'/daily-reporting'" in sidebar_jsx
+    assert "'/admin/daily-reports'" in sidebar_jsx
+    assert "'/daily-reports'" in sidebar_jsx
+    assert "'/daily-reports/history'" in sidebar_jsx
 
     # Cookie + CSRF client config, no localStorage/sessionStorage token persistence
     assert "withCredentials: true" in api_js

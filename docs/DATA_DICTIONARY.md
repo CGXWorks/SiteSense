@@ -1,8 +1,8 @@
-# SiteSense Data Dictionary (Logical MVP & Milestone 1.3 Implemented Schema)
+# SiteSense Data Dictionary (Logical MVP & Milestone 2 Implemented Schema)
 
-IDs are `Integer` autoincrement keys across Milestone 1.1–1.3 migrations (`backend/models_db.py`, `0002_milestone_1_1_foundation.py`, `0003_identity_auth.py`, `0004_admin_project_setup.py`); later tables (`daily_reports`, `expense_entries`, `prediction_runs`, etc.) remain logical design targets for Milestones 2–6. Monetary values use `Numeric(18, 2)` (`Decimal`) plus ISO 4217 currency code. Physical quantities store `Numeric(18, 4)` + `unit_code`.
+IDs are `Integer` autoincrement keys across Milestone 1.1–2 migrations (`backend/models_db.py`, `0002_milestone_1_1_foundation.py`, `0003_identity_auth.py`, `0004_admin_project_setup.py`, `0005_daily_reporting.py`); later analytics tables (`prediction_runs`, `simulation_runs`) remain logical design targets for Milestones 3–6. Monetary values use `Numeric(18, 2)` (`Decimal`) plus ISO 4217 currency code. Physical quantities store `Numeric(18, 4)` + `unit_code`.
 
-> **Implementation Status (Milestone 1.3):** Implemented and migrated in `backend/models_db.py` (`0004_admin_project_setup`): `organizations`, `users`, `project_assignments`, `working_calendars`, `projects` (extended with `description`, `site_address`, `reference_number`, org-scoped unique `uq_org_project_code`), `project_baselines` (`working_calendar_id`, `approval_status`), `activities` (`zone_label`, `sort_order`, `status`), `activity_dependencies` (`override_reason`), `activity_baseline_versions`, `audit_events`, plus preserved legacy tables (`prediction_history` extended with `project_baseline_id`, `simulation_history`, `uploaded_datasets`, `imported_records`). Pending Milestones 2–6: `daily_reports`, `activity_progress_entries`, `workforce_observations`, `equipment_observations`, `material_observations`, `issue_events`, `expense_entries`, `prediction_runs`, `simulation_runs`.
+> **Implementation Status (Milestone 2):** Implemented and migrated in `backend/models_db.py` (`0005_daily_reporting`): `organizations`, `users`, `project_assignments`, `working_calendars`, `projects`, `project_baselines`, `activities`, `activity_dependencies`, `activity_baseline_versions`, `audit_events`, `daily_reports`, `daily_activity_progress`, `workforce_observations`, `equipment_observations`, `material_observations`, `delay_events`, `expense_entries`, plus preserved legacy tables (`prediction_history`, `simulation_history`, `uploaded_datasets`, `imported_records`). Pending Milestones 4–6: `prediction_runs`, `simulation_runs`.
 
 ## Core tables
 
@@ -34,27 +34,26 @@ Role is `ADMIN`, `PROJECT_MANAGER`, or `VIEWER`. Links `project_id` and `user_id
 ### activity_baseline_versions (Implemented M1.1)
 `id`, `activity_id` (FK), `project_baseline_id` (FK), `planned_total_quantity` (`Numeric(18, 4)`), `unit_code`, `baseline_start`, `baseline_finish`, `budget_amount` (`Numeric(18, 2)` nullable), `weight` (`Numeric(8, 4)`), `created_at`, `updated_at`.
 
-### daily_reports
-`id`, `project_id`, `report_date`, `submitted_by`, `status`, `summary`, `submitted_at`, `approved_by`, `approved_at`, `revision_number`, `supersedes_report_id`, timestamps.
-Unique active submission rule should be enforced for project/date/shift or a clearly defined revision key.
+### daily_reports (Implemented M2 via `0005_daily_reporting`)
+`id`, `project_id` (FK `projects.id`), `report_date` (`Date`, unique per `(project_id, report_date)`), `submitted_by_user_id` (FK `users.id`), `status` (`DRAFT` | `SUBMITTED` | `REVIEWED` | `RETURNED`), `version` (optimistic concurrency lock), `general_remarks`, `no_work_performed`, `no_work_reason`, `weather_condition`, `rainfall_mm` (`Numeric(8, 2)`), `weather_stoppage_hours` (`Numeric(6, 2)`), `submitted_at`, `reviewed_by_user_id` (FK `users.id`), `reviewed_at`, `review_note`, `created_at`, `updated_at`.
 
-### activity_progress_entries
-`id`, `daily_report_id`, `activity_id`, `work_completed_quantity`, `accepted_quantity`, `rejected_quantity`, `unit_code`, `work_hours`, `remarks`.
+### daily_activity_progress (Implemented M2 via `0005_daily_reporting`)
+`id`, `daily_report_id` (FK), `activity_id` (FK, unique per `(daily_report_id, activity_id)`), `completed_quantity_today` (`Numeric(18, 4)` >= 0), `unit_code_snapshot`, `work_hours` (`Numeric(6, 2)`), `remarks`, `created_at`, `updated_at`.
 
-### workforce_observations
-`id`, `daily_report_id`, optional `activity_id`, `workers_present`, `skilled_workers`, `unskilled_workers`, `productive_hours`, `overtime_hours`, `idle_hours`.
+### workforce_observations (Implemented M2 via `0005_daily_reporting`)
+`id`, `daily_report_id` (unique FK), `workers_present`, `skilled_workers_present`, `unskilled_workers_present`, `actual_work_hours` (`Numeric(8, 2)`), `overtime_hours` (`Numeric(8, 2)`), `remarks`. Validates `skilled + unskilled <= workers_present`.
 
-### equipment_observations
-`id`, `daily_report_id`, optional `activity_id`, `equipment_type`, `available_count`, `operating_hours`, `downtime_hours`, `downtime_reason`.
+### equipment_observations (Implemented M2 via `0005_daily_reporting`)
+`id`, `daily_report_id` (FK), `equipment_type`, `required_count`, `available_count`, `operating_hours` (`Numeric(8, 2)`), `downtime_hours` (`Numeric(8, 2)`), `breakdown_count`, `remarks`. Validates `available_count <= required_count` and `operating_hours + downtime_hours <= 24`.
 
-### material_observations
-`id`, `daily_report_id`, optional `activity_id`, `material_type`, `opening_stock`, `delivered_quantity`, `consumed_quantity`, `closing_stock`, `unit_code`, `shortage_flag`, `expected_delivery_date`.
+### material_observations (Implemented M2 via `0005_daily_reporting`)
+`id`, `daily_report_id` (FK), `material_name`, `quantity_received` (`Numeric(18, 4)`), `quantity_consumed` (`Numeric(18, 4)`), `closing_stock` (`Numeric(18, 4)` nullable), `unit_code`, `availability_status` (`SUFFICIENT` | `LOW` | `SHORTAGE`), `remarks`.
 
-### issue_events
-`id`, `daily_report_id`, optional `activity_id`, `category`, `description`, `lost_hours`, `started_at`, `ended_at`, `resolution_status`.
+### delay_events (Implemented M2 via `0005_daily_reporting`)
+`id`, `daily_report_id` (FK), `activity_id` (optional FK), `category` (`WORKFORCE_SHORTAGE` | `EQUIPMENT_BREAKDOWN` | `MATERIAL_SHORTAGE` | `WEATHER` | `DESIGN_CHANGE` | `APPROVAL_DELAY` | `SITE_ACCESS` | `REWORK` | `OTHER`), `description`, `duration_hours` (`Numeric(6, 2)` > 0 and <= 24), `start_time`, `end_time`, `resolved`, `created_at`.
 
-### expense_entries
-`id`, `daily_report_id`, optional `activity_id`, `category`, `amount`, `currency_code`, `incurred_or_paid`, `vendor_reference`, `description`, `receipt_file_id`, `created_by`.
+### expense_entries (Implemented M2 via `0005_daily_reporting`)
+`id`, `daily_report_id` (FK), `activity_id` (optional FK), `expense_category` (`LABOUR` | `MATERIALS` | `EQUIPMENT` | `SUBCONTRACTOR` | `TRANSPORTATION` | `OTHER`), `description`, `amount` (`Numeric(18, 2)` > 0), `currency_code` (enforced to match project currency), `vendor_name`, `reference_number`, `expense_date` (matched to `report_date`), `created_at`.
 
 ### prediction_runs
 `id`, `project_id`, optional `activity_id`, `as_of_datetime`, `target_name`, `predicted_remaining_working_days`, `predicted_finish_date`, `forecast_project_finish_date`, `delay_days`, `day_convention`, `risk_level`, `model_version`, `dataset_version`, `baseline_version`, `feature_snapshot_json`, `explanation_json`, `uncertainty_json`.
